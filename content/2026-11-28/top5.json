@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "NousResearch/hermes-agent",
+      "score": 96,
+      "reason": "An advanced, developer-focused AI agent that evolves alongside user needs, showing impressive momentum in the LLM tooling space.",
+      "why_interesting_today": "As developers look beyond basic chat wrappers towards fully autonomous and personalized agents, Hermes Agent stands out by bridging complex reasoning models (like Claude and GPT) with continuous local adaptability.",
+      "why_developers_should_care": "It offers deep integration with state-of-the-art developer tools and models, making it an essential building block for custom coding and workflow automation workflows.",
+      "momentum": "Very high star and fork growth relative to its age, signaling intense community interest.",
+      "novelty": "High; focuses on agent growth and personalization rather than static prompt execution."
+    },
+    {
+      "rank": 2,
+      "name": "anomalyco/opencode",
+      "score": 94,
+      "reason": "An open-source coding agent designed to directly challenge proprietary alternatives in code generation and repository management.",
+      "why_interesting_today": "Open-source developers increasingly demand transparent, hackable AI coding assistants that they can self-host or tightly integrate into custom pipelines without vendor lock-in.",
+      "why_developers_should_care": "Provides an extensible framework for building and customizing automated software engineering agents directly inside your IDE or CI/CD loops.",
+      "momentum": "Rapidly accelerating growth with strong daily activity and fork adoption.",
+      "novelty": "Strong open-source alternative to closed ecosystem coding agents."
+    },
+    {
+      "rank": 3,
+      "name": "trustno1-coder/VIctory-NVIDIA",
+      "score": 89,
+      "reason": "A cutting-edge hardware compatibility and performance layer utilizing Rust, specifically tuned for NVIDIA RTX cards with advanced DLSS frame generation.",
+      "why_interesting_today": "Pushes the boundaries of graphics programming, hardware emulation layers, and real-time upscaling techniques on Windows.",
+      "why_developers_should_care": "Demonstrates advanced systems programming in Rust, DirectX 12 manipulation, and real-time graphics rendering optimizations that appeal to systems and game engine engineers.",
+      "momentum": "Explosive initial star growth (thousands of stars in a short window) driven by systems performance enthusiasts.",
+      "novelty": "Exceptional technical novelty in combining modern frame generation layers with hardware-specific tuning."
+    },
+    {
+      "rank": 4,
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "score": 85,
+      "reason": "A specialized skill package created by a former Cursor engineer designed to transform standard prompts into formally verified code.",
+      "why_interesting_today": "Addresses the industry-wide concern of AI hallucination and correctness by incorporating formal verification directly into AI coding workflows.",
+      "why_developers_should_care": "Integrates with modern AI environments (like Cursor and Claude Code) to enforce rigorous code correctness and production-readiness out of the box.",
+      "momentum": "Strong interest from developers seeking higher reliability in AI-generated software engineering tasks.",
+      "novelty": "Bridges the gap between stochastic LLM output and deterministic formal verification."
+    },
+    {
+      "rank": 5,
+      "name": "Reukix/Reloc",
+      "score": 82,
+      "reason": "An iOS accessory-level location simulator operating over local loopback using iAP2, MFi-v3, and NMEA protocols.",
+      "why_interesting_today": "Provides a robust, low-level testing utility for mobile developers requiring precise hardware-level location simulation without physical travel.",
+      "why_developers_should_care": "Invaluable for QA and mobile engineers testing location-aware applications, routing logic, and geofencing features locally in Swift.",
+      "momentum": "Strong surge in adoption by mobile engineering teams.",
+      "novelty": "Bypasses standard high-level mocks by simulating location at the accessory and protocol layer."
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "snapshot_date": "2026-11-28",
+  "generated_at": "2026-11-28T23:00:57.493056+00:00",
+  "candidate_count": 40,
+  "repositories": [
+    {
+      "name": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "stars": 501904,
+      "forks": 56505,
+      "language": "Python",
+      "created_at": "2016-03-20T23:49:42Z",
+      "updated_at": "2026-11-28T22:50:34Z",
+      "pushed_at": "2026-11-27T19:07:13Z"
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "stars": 482151,
+      "forks": 117017,
+      "language": "TypeScript",
+      "created_at": "2026-04-14T00:51:32Z",
+      "updated_at": "2026-11-28T22:59:58Z",
+      "pushed_at": "2026-11-28T21:17:49Z"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "stars": 459699,
+      "forks": 47348,
+      "language": "TypeScript",
+      "created_at": "2014-12-24T17:49:19Z",
+      "updated_at": "2026-11-28T22:56:46Z",
+      "pushed_at": "2026-11-27T12:00:14Z"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "stars": 402402,
+      "forks": 67280,
+      "language": "Python",
+      "created_at": "2013-10-11T06:50:37Z",
+      "updated_at": "2026-11-28T22:56:53Z",
+      "pushed_at": "2026-11-27T01:01:33Z"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "stars": 395375,
+      "forks": 82999,
+      "language": "TypeScript",
+      "created_at": "2025-11-24T10:16:47Z",
+      "updated_at": "2026-11-28T22:55:46Z",
+      "pushed_at": "2026-11-28T22:59:37Z"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "stars": 372962,
+      "forks": 45517,
+      "language": "TypeScript",
+      "created_at": "2017-03-15T13:45:52Z",
+      "updated_at": "2026-11-28T22:52:38Z",
+      "pushed_at": "2026-11-27T18:47:20Z"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "stars": 341383,
+      "forks": 15974,
+      "language": null,
+      "created_at": "2015-06-01T02:33:17Z",
+      "updated_at": "2026-11-28T22:52:22Z",
+      "pushed_at": "2026-11-28T14:55:37Z"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "stars": 337729,
+      "forks": 29156,
+      "language": "Python",
+      "created_at": "2014-06-27T21:00:06Z",
+      "updated_at": "2026-11-28T22:39:19Z",
+      "pushed_at": "2026-11-28T10:05:54Z"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "stars": 334743,
+      "forks": 28166,
+      "language": "Shell",
+      "created_at": "2026-02-03T11:15:53Z",
+      "updated_at": "2026-11-28T22:57:56Z",
+      "pushed_at": "2026-11-27T17:07:54Z"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "stars": 329083,
+      "forks": 29279,
+      "language": "Shell",
+      "created_at": "2025-10-09T19:45:18Z",
+      "updated_at": "2026-11-28T22:58:27Z",
+      "pushed_at": "2026-11-28T05:13:56Z"
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "stars": 288397,
+      "forks": 36028,
+      "language": "TypeScript",
+      "created_at": "2026-08-13T11:56:32Z",
+      "updated_at": "2026-11-28T22:44:33Z",
+      "pushed_at": "2026-11-28T12:36:09Z"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 266756,
+      "forks": 60578,
+      "language": "Python",
+      "created_at": "2025-07-22T22:22:28Z",
+      "updated_at": "2026-11-28T22:56:53Z",
+      "pushed_at": "2026-11-28T23:00:52Z"
+    },
+    {
+      "name": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "stars": 256973,
+      "forks": 66779,
+      "language": "C",
+      "created_at": "2011-09-04T22:48:12Z",
+      "updated_at": "2026-11-28T22:38:13Z",
+      "pushed_at": "2026-11-28T22:05:42Z"
+    },
+    {
+      "name": "react/react",
+      "url": "https://github.com/react/react",
+      "stars": 252841,
+      "forks": 51886,
+      "language": "JavaScript",
+      "created_at": "2013-05-24T16:15:54Z",
+      "updated_at": "2026-11-28T22:55:30Z",
+      "pushed_at": "2026-11-26T17:11:03Z"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "stars": 229797,
+      "forks": 31301,
+      "language": "TypeScript",
+      "created_at": "2025-04-30T20:08:00Z",
+      "updated_at": "2026-11-28T22:52:46Z",
+      "pushed_at": "2026-11-28T23:00:48Z"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "stars": 212379,
+      "forks": 61678,
+      "language": "TypeScript",
+      "created_at": "2019-06-22T09:24:21Z",
+      "updated_at": "2026-11-28T22:41:01Z",
+      "pushed_at": "2026-11-28T22:00:21Z"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars": 212268,
+      "forks": 11222,
+      "language": "TypeScript",
+      "created_at": "2024-04-15T21:02:29Z",
+      "updated_at": "2026-11-28T23:00:21Z",
+      "pushed_at": "2026-11-28T13:04:53Z"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "stars": 201737,
+      "forks": 77312,
+      "language": "C++",
+      "created_at": "2015-11-07T01:19:20Z",
+      "updated_at": "2026-11-28T22:46:08Z",
+      "pushed_at": "2026-11-28T20:43:25Z"
+    },
+    {
+      "name": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "stars": 196532,
+      "forks": 13778,
+      "language": "Go",
+      "created_at": "2014-07-06T13:42:15Z",
+      "updated_at": "2026-11-28T22:59:24Z",
+      "pushed_at": "2026-11-28T11:51:08Z"
+    },
+    {
+      "name": "microsoft/vscode",
+      "url": "https://github.com/microsoft/vscode",
+      "stars": 195720,
+      "forks": 45167,
+      "language": "TypeScript",
+      "created_at": "2015-09-03T20:23:38Z",
+      "updated_at": "2026-11-28T22:45:11Z",
+      "pushed_at": "2026-11-28T22:53:59Z"
+    },
+    {
+      "name": "Marvisak/VIctory",
+      "url": "https://github.com/Marvisak/VIctory",
+      "stars": 14155,
+      "forks": 2513,
+      "language": "Rust",
+      "created_at": "2026-11-23T21:47:25Z",
+      "updated_at": "2026-11-28T23:00:08Z",
+      "pushed_at": "2026-11-25T23:27:48Z"
+    },
+    {
+      "name": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "stars": 7284,
+      "forks": 221,
+      "language": "JavaScript",
+      "created_at": "2026-11-21T23:16:41Z",
+      "updated_at": "2026-11-28T22:57:22Z",
+      "pushed_at": "2026-11-28T21:59:59Z"
+    },
+    {
+      "name": "trustno1-coder/VIctory-NVIDIA",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "stars": 6790,
+      "forks": 2222,
+      "language": "Rust",
+      "created_at": "2026-11-25T23:35:29Z",
+      "updated_at": "2026-11-28T23:00:27Z",
+      "pushed_at": "2026-11-28T21:34:59Z"
+    },
+    {
+      "name": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "stars": 4695,
+      "forks": 337,
+      "language": "Rust",
+      "created_at": "2026-11-21T14:40:27Z",
+      "updated_at": "2026-11-28T22:50:26Z",
+      "pushed_at": "2026-11-27T19:01:24Z"
+    },
+    {
+      "name": "fxceless/victory-fork",
+      "url": "https://github.com/fxceless/victory-fork",
+      "stars": 3382,
+      "forks": 1011,
+      "language": "Rust",
+      "created_at": "2026-11-24T18:02:37Z",
+      "updated_at": "2026-11-28T22:02:50Z",
+      "pushed_at": "2026-11-28T13:25:51Z"
+    },
+    {
+      "name": "ProjectLeonida/mandy",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "stars": 3253,
+      "forks": 700,
+      "language": "Python",
+      "created_at": "2026-11-23T23:54:39Z",
+      "updated_at": "2026-11-28T23:00:04Z",
+      "pushed_at": "2026-11-28T22:22:10Z"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "stars": 2940,
+      "forks": 451,
+      "language": "TypeScript",
+      "created_at": "2026-11-25T10:35:45Z",
+      "updated_at": "2026-11-28T22:59:58Z",
+      "pushed_at": "2026-11-28T19:58:42Z"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "stars": 2910,
+      "forks": 448,
+      "language": "Assembly",
+      "created_at": "2026-11-25T07:28:51Z",
+      "updated_at": "2026-11-28T23:00:27Z",
+      "pushed_at": "2026-11-28T18:24:45Z"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "stars": 2587,
+      "forks": 552,
+      "language": "Swift",
+      "created_at": "2026-11-25T17:29:48Z",
+      "updated_at": "2026-11-28T22:59:59Z",
+      "pushed_at": "2026-11-28T17:53:35Z"
+    },
+    {
+      "name": "os6/nospeaker",
+      "url": "https://github.com/os6/nospeaker",
+      "stars": 2018,
+      "forks": 111,
+      "language": "Swift",
+      "created_at": "2026-11-22T12:05:54Z",
+      "updated_at": "2026-11-28T22:34:06Z",
+      "pushed_at": "2026-11-24T02:43:05Z"
+    },
+    {
+      "name": "qianyiai/KuroCat",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "stars": 1933,
+      "forks": 269,
+      "language": "TypeScript",
+      "created_at": "2026-11-21T15:49:31Z",
+      "updated_at": "2026-11-28T22:58:04Z",
+      "pushed_at": "2026-11-28T17:23:43Z"
+    },
+    {
+      "name": "crhywun/g1-acq",
+      "url": "https://github.com/crhywun/g1-acq",
+      "stars": 1861,
+      "forks": 428,
+      "language": "JavaScript",
+      "created_at": "2026-11-22T10:53:17Z",
+      "updated_at": "2026-11-28T22:02:10Z",
+      "pushed_at": "2026-11-26T23:51:35Z"
+    },
+    {
+      "name": "omonkeyz/xbox-emulator",
+      "url": "https://github.com/omonkeyz/xbox-emulator",
+      "stars": 1846,
+      "forks": 123,
+      "language": "Rust",
+      "created_at": "2026-11-21T08:08:39Z",
+      "updated_at": "2026-11-28T17:32:13Z",
+      "pushed_at": "2026-11-25T13:47:56Z"
+    },
+    {
+      "name": "Leaf82770/windows-mica-backdrop-customizer",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+      "stars": 1800,
+      "forks": 0,
+      "language": "C#",
+      "created_at": "2026-11-27T15:24:42Z",
+      "updated_at": "2026-11-28T21:12:58Z",
+      "pushed_at": "2026-11-27T15:26:21Z"
+    },
+    {
+      "name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "stars": 1793,
+      "forks": 169,
+      "language": "Rust",
+      "created_at": "2026-11-22T18:50:17Z",
+      "updated_at": "2026-11-28T22:09:54Z",
+      "pushed_at": "2026-11-28T10:25:45Z"
+    },
+    {
+      "name": "quartzdev666/windows-pdf-editor",
+      "url": "https://github.com/quartzdev666/windows-pdf-editor",
+      "stars": 1772,
+      "forks": 0,
+      "language": "Python",
+      "created_at": "2026-11-27T15:09:07Z",
+      "updated_at": "2026-11-28T20:46:28Z",
+      "pushed_at": "2026-11-27T15:09:33Z"
+    },
+    {
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "stars": 1744,
+      "forks": 244,
+      "language": "JavaScript",
+      "created_at": "2026-11-23T11:06:07Z",
+      "updated_at": "2026-11-28T22:59:56Z",
+      "pushed_at": "2026-11-28T20:53:45Z"
+    },
+    {
+      "name": "Codelab781/windows-clipboard-sync-manager",
+      "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+      "stars": 1725,
+      "forks": 0,
+      "language": "C#",
+      "created_at": "2026-11-27T15:29:52Z",
+      "updated_at": "2026-11-28T20:15:03Z",
+      "pushed_at": "2026-11-27T15:31:55Z"
+    },
+    {
+      "name": "hollow-445/windows-keyboard-manager",
+      "url": "https://github.com/hollow-445/windows-keyboard-manager",
+      "stars": 1664,
+      "forks": 0,
+      "language": "Haskell",
+      "created_at": "2026-11-27T15:16:16Z",
+      "updated_at": "2026-11-28T20:15:02Z",
+      "pushed_at": "2026-11-27T15:16:42Z"
+    },
+    {
+      "name": "Quill400/windows-image-viewer",
+      "url": "https://github.com/Quill400/windows-image-viewer",
+      "stars": 1620,
+      "forks": 0,
+      "language": "C++",
+      "created_at": "2026-11-27T15:36:56Z",
+      "updated_at": "2026-11-28T20:23:58Z",
+      "pushed_at": "2026-11-27T15:37:50Z"
+    }
+  ]
+}
