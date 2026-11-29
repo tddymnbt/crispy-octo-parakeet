@@ -44,8 +44,8 @@
       "caption": "Tired of leaving your desk or dealing with brittle proxy tools just to test location-based iOS features? 🗺️\n\nMeet Reloc—the ultimate tool for simulating exact GPS coordinates locally on iOS using native virtual peripherals and iAP2. No PC, no jailbreak, and no VPN required. 🚀\n\nWhether you are building a delivery tracking app, an AR game, or a geo-fenced service, Reloc lets you thoroughly test edge cases, movement velocities, and routing logic right from your device.\n\n✨ Key Features:\n📍 Native On-Device Virtual Accessory Injection: Feeds simulated GPS data directly into the system location daemon using CoreAccessories and iAP2 protocols.\n🎮 Comprehensive Route Simulation & Joystick: Enjoy snap-to-road path planning, freehand track drawing, GPX import/export, and a 360-degree floating virtual joystick for real-time spatial navigation.\n🇨🇳 Advanced Coordinate Systems: Built-in bidirectional WGS-84 and GCJ-02 conversions for mainland China, plus multiple global map sources with zero API keys required.\n⚡ Full Automation Support: Leverage native Apple App Intents and URL schemes to programmatically control routing for your CI/CD pipelines or manual QA cycles via Apple Shortcuts.\n\nSay goodbye to physical travel and external hardware for your testing workflows. \n\nCheck out the repository and level up your mobile QA today:\nhttps://github.com/Reukix/Reloc\n\nDrop a star ⭐ if this helps your dev stack, and let us know in the comments how you plan to automate your location testing!\n\n#iOSDev #MobileDevelopment #SoftwareEngineering #AppTesting #GitHub #LocationBasedServices #OpenSource",
       "image_file": "5_Reukix_Reloc.png",
       "photo_id": "122134602993476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122134745517476221",
+      "published_at": "2026-11-29T23:00:40.717200+08:00"
     }
   ]
 }
