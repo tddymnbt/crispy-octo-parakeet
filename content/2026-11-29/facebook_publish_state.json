@@ -17,8 +17,8 @@
       "caption": "Tired of vendor lock-in with closed-source AI coding assistants? 🛑 Say hello to OpenCode.\n\nMost AI coding tools lock your data into proprietary ecosystems, leaving you with zero transparency and zero control over your codebase. \n\nOpenCode solves this by delivering a powerful, fully open-source, and hackable AI coding agent designed to handle end-to-end repository management and code generation strictly on your terms. \n\nHere is why developers are making the switch:\n\n⚡ Dual-Mode Agent System: Switch instantly between a read-only plan agent for safe code exploration and a full-access build agent for heavy development using just the Tab key.\n🤖 Built-In Subagents: Seamlessly handle complex searches and orchestrate multi-step development tasks right inside your workflow.\n💻 Cross-Platform & Flexible: Available via CLI and desktop apps for macOS, Windows, and Linux, with easy installation via Homebrew, npm, and Arch AUR.\n\nWhether you are safely analyzing an unfamiliar legacy codebase or automating multi-step refactoring pipelines from your terminal, OpenCode gives you total control and absolute data privacy.\n\n👉 Check out the repo and start building on your terms: https://github.com/anomalyco/opencode\n\nDrop a comment below and let us know: are you ready to ditch closed-source assistants for a fully open alternative? 👇\n\n#OpenSource #AI #SoftwareEngineering #Coding #DeveloperTools #TechCommunity",
       "image_file": "2_anomalyco_opencode.png",
       "photo_id": "122134602837476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122134633365476221",
+      "published_at": "2026-11-29T11:00:41.761079+08:00"
     },
     {
       "rank": 3,
