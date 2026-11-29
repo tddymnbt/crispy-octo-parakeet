@@ -3,135 +3,136 @@
   "repositories": [
     {
       "rank": 1,
-      "name": "NousResearch/hermes-agent",
-      "score": 96,
-      "reason": "An advanced, developer-focused AI agent that evolves alongside user needs, showing impressive momentum in the LLM tooling space.",
-      "why_interesting_today": "As developers look beyond basic chat wrappers towards fully autonomous and personalized agents, Hermes Agent stands out by bridging complex reasoning models (like Claude and GPT) with continuous local adaptability.",
-      "why_developers_should_care": "It offers deep integration with state-of-the-art developer tools and models, making it an essential building block for custom coding and workflow automation workflows.",
-      "momentum": "Very high star and fork growth relative to its age, signaling intense community interest.",
-      "novelty": "High; focuses on agent growth and personalization rather than static prompt execution.",
+      "name": "ProjectLeonida/mandy",
+      "score": 94,
+      "reason": "A high-velocity, highly discussed continuation of the Leonida Xbox-to-PC port interface project that captured intense developer and gaming-tech community interest.",
+      "why_interesting_today": "It represents the cutting edge of reverse-engineering and native porting layers for modern console titles onto Windows PCs, pulling impressive star growth right after release.",
+      "why_developers_should_care": "Provides deep technical insight into low-level shader translation, cross-architecture execution, and hardware compatibility layers.",
+      "momentum": "Extremely strong initial star growth (276 star growth) and solid fork traction for a repository created less than a week ago.",
+      "novelty": "High novelty in terms of modern console architecture translation and community-driven port interfaces.",
       "deep_analysis": {
-        "name": "NousResearch/hermes-agent",
-        "headline_hook": "Hermes Agent bridges advanced reasoning models with continuous local adaptability, featuring a built-in learning loop and multi-platform gateway.",
-        "core_functionality": "Hermes Agent is a self-improving, multi-platform AI assistant framework created by Nous Research. It solves the limitation of stateless chat wrappers by providing a closed learning loop that builds long-term user memory, autonomously creates and refines skills from past experiences, and runs seamlessly across local terminals, cloud sandboxes, and chat platforms like Telegram and Discord.",
+        "name": "ProjectLeonida/mandy",
+        "headline_hook": "ProjectLeonida/mandy lets developers run the Xbox Series version of Grand Theft Auto VI natively on Windows PCs by translating system software and graphics programs in real time.",
+        "core_functionality": "This project acts as a native porting layer and reimplemented system software runtime that loads the x86-64 executable and assets of the Xbox Series version of Grand Theft Auto VI, enabling it to execute directly on a Windows PC through a Direct3D 12 translation runtime.",
         "key_features": [
-          "Closed-loop learning and memory that curates agent skills from experience, nudges itself to persist knowledge, and uses FTS5 session search for cross-session recall.",
-          "A unified multi-platform gateway connecting the agent to Telegram, Discord, Slack, WhatsApp, Signal, and CLI from a single process with voice memo transcription.",
-          "Flexible backend infrastructure supporting six terminal backends including local execution, Docker, SSH, Modal, Daytona, and Vercel Sandbox for serverless hibernation.",
-          "Model agnosticism with easy switching between Nous Portal, OpenRouter, OpenAI, and custom endpoints via simple CLI commands without code changes."
+          "Native execution of console x86-64 game binaries on Windows 10 and 11 environments using custom system software reimplementation.",
+          "Real-time Direct3D 12 shader translation and pipeline caching supporting modern features like NVIDIA DLSS and frame generation.",
+          "Built-in support for multiple control schemes including Xbox and PlayStation controllers with matching button prompts, alongside keyboard and mouse layouts.",
+          "Extensible modding infrastructure supporting Lua-based modifications and integrated training tools."
         ],
-        "target_audience": "AI engineers, backend developers, DevOps professionals, and power users seeking fully autonomous, personalized agent workflows rather than basic API wrappers.",
-        "practical_developer_value": "Developers can deploy a persistent autonomous agent that operates unattended using built-in cron schedulers, runs code inside isolated containerized backends like Modal or Daytona, and reduces context overhead by delegating tasks to isolated subagents or calling tools via RPC.",
+        "target_audience": "Game developers, reverse-engineers, and graphics programmers interested in low-level hardware abstraction, binary compatibility layers, and modern console-to-PC porting techniques.",
+        "practical_developer_value": "Developers studying advanced systems programming, shader compilation workflows, and hardware abstraction layers can examine this repository to understand how to bridge disparate console APIs with PC graphics pipelines. It offers practical architectural patterns for building custom runtime environments and handling real-time binary translation.",
         "suggested_use_cases": [
-          "Automating daily system maintenance, repository audits, and infrastructure backups via natural language scheduled cron jobs.",
-          "Managing development workflows and deployment pipelines remotely through secure chat interfaces on Telegram or Discord."
+          "Studying custom Direct3D 12 translation runtimes and shader compilation pipelines for cross-platform porting.",
+          "Experimenting with low-level x86-64 binary execution and system software emulation on Windows."
         ]
       }
     },
     {
       "rank": 2,
-      "name": "anomalyco/opencode",
-      "score": 94,
-      "reason": "An open-source coding agent designed to directly challenge proprietary alternatives in code generation and repository management.",
-      "why_interesting_today": "Open-source developers increasingly demand transparent, hackable AI coding assistants that they can self-host or tightly integrate into custom pipelines without vendor lock-in.",
-      "why_developers_should_care": "Provides an extensible framework for building and customizing automated software engineering agents directly inside your IDE or CI/CD loops.",
-      "momentum": "Rapidly accelerating growth with strong daily activity and fork adoption.",
-      "novelty": "Strong open-source alternative to closed ecosystem coding agents.",
+      "name": "n8n-io/n8n",
+      "score": 91,
+      "reason": "A mature yet fast-growing workflow automation platform featuring native AI capabilities and Model Context Protocol (MCP) support.",
+      "why_interesting_today": "As developers build increasingly complex agentic systems, self-hosted, code-extensible automation engines with MCP support are becoming critical infrastructure.",
+      "why_developers_should_care": "Bridges the gap between low-code visual building and custom TypeScript/Python logic, making it ideal for prototyping AI workflows and system integrations.",
+      "momentum": "Consistent high star momentum (104 growth) and strong fork counts reflecting active production deployment.",
+      "novelty": "Moderate-high due to native MCP client/server integrations and robust AI agent hooks.",
       "deep_analysis": {
-        "name": "anomalyco/opencode",
-        "headline_hook": "Tired of vendor lock-in with closed-source AI coding assistants? OpenCode is a powerful, hackable open-source coding agent designed to handle end-to-end repository management and code generation on your terms.",
-        "core_functionality": "OpenCode solves the problem of vendor lock-in and lack of transparency in proprietary AI coding assistants by providing a fully open-source, extensible AI agent that integrates directly into the terminal and desktop environment to manage codebases, execute multi-step tasks, and generate code.",
+        "name": "n8n-io/n8n",
+        "headline_hook": "Stop writing fragile glue code for agentic systems and start orchestrating complex AI workflows visually with full code extensibility and self-hosted control.",
+        "core_functionality": "n8n is a fair-code, self-hostable workflow automation platform that bridges the gap between low-code visual canvas design and deep developer customizability, allowing engineers to build, deploy, and scale multi-step AI agents and complex system integrations.",
         "key_features": [
-          "Dual-mode agent system featuring a full-access build agent for development and a read-only plan agent for code exploration, switchable instantly via the Tab key.",
-          "Cross-platform availability via CLI, desktop applications for macOS, Windows, and Linux, and diverse package manager support including Homebrew, npm, and Arch AUR.",
-          "Built-in general subagent capable of handling complex searches and orchestrating multi-step development tasks seamlessly."
+          "AI-Native Architecture with Model Flexibility: Seamlessly connect to OpenAI, Anthropic, Google, or open-source models with zero vendor lock-in, building multi-step agents that utilize custom tools and memory.",
+          "Code When You Need It: Combine a visual node-based UI with raw JavaScript, Python, and npm packages to handle advanced data transformations, custom logic, and algorithmic execution.",
+          "Massive Integration Ecosystem: Out-of-the-box support for over 1500 native integrations and 9000+ templates to quickly tie AI pipelines into existing enterprise infrastructure.",
+          "Enterprise-Ready and Self-Hostable: Deploy entirely on your own infrastructure via Docker with support for role-based access control, audit trails, and secure handling of sensitive internal data."
         ],
-        "target_audience": "Full-stack software engineers, open-source developers, and teams looking to self-host or tightly integrate transparent AI coding agents into custom workflows without proprietary dependencies.",
-        "practical_developer_value": "Developers gain a highly flexible, transparent coding companion that can be installed via simple package managers or shell scripts, allowing them to safely plan architectural changes with read-only safety rails or execute heavy refactoring tasks without sacrificing control over their codebase or data privacy.",
+        "target_audience": "AI engineers, backend developers, and DevOps professionals building autonomous agents and automated infrastructure.",
+        "practical_developer_value": "Developers save hundreds of hours writing custom boilerplate code for API wrappers, error handling, retries, and state management in agentic workflows. Instead of reinventing the wheel, you can use n8n as the orchestration backbone, dropping into native JavaScript or Python whenever custom logic is required.",
         "suggested_use_cases": [
-          "Exploring and analyzing unfamiliar legacy codebases safely using the read-only plan agent to prevent unintended file modifications.",
-          "Automating multi-step code generation and refactoring tasks inside custom developer pipelines using the terminal interface."
+          "Building autonomous customer support agents that query internal vector databases, execute business logic, and escalate to human operators via Slack or Jira.",
+          "Automating complex DevOps pipelines that trigger deployment workflows, perform security scans, and notify teams based on custom observability triggers."
         ]
       }
     },
     {
       "rank": 3,
-      "name": "trustno1-coder/VIctory-NVIDIA",
-      "score": 89,
-      "reason": "A cutting-edge hardware compatibility and performance layer utilizing Rust, specifically tuned for NVIDIA RTX cards with advanced DLSS frame generation.",
-      "why_interesting_today": "Pushes the boundaries of graphics programming, hardware emulation layers, and real-time upscaling techniques on Windows.",
-      "why_developers_should_care": "Demonstrates advanced systems programming in Rust, DirectX 12 manipulation, and real-time graphics rendering optimizations that appeal to systems and game engine engineers.",
-      "momentum": "Explosive initial star growth (thousands of stars in a short window) driven by systems performance enthusiasts.",
-      "novelty": "Exceptional technical novelty in combining modern frame generation layers with hardware-specific tuning.",
+      "name": "gary23w/f-ck_data_brokers",
+      "score": 88,
+      "reason": "A practical, privacy-focused open-source Python utility designed to automate opt-out and deletion requests to data brokers.",
+      "why_interesting_today": "Addresses an increasingly urgent consumer and developer pain point regarding digital privacy, featuring built-in MCP integration for AI-driven execution.",
+      "why_developers_should_care": "Demonstrates clean CLI automation design and offers immediate personal utility for developers looking to audit and scrub their digital footprints.",
+      "momentum": "Healthy organic interest and modern tooling design with contemporary privacy framework topics (GDPR, CCPA, MCP).",
+      "novelty": "High utility novelty, combining automated privacy compliance requests with modern developer interfaces.",
       "deep_analysis": {
-        "name": "trustno1-coder/VIctory-NVIDIA",
-        "headline_hook": "Experience cutting-edge Xbox Series title emulation on Windows with native NVIDIA RTX tuning, advanced DLSS frame generation, and automated runtime dependency management.",
-        "core_functionality": "The project serves as a hardware compatibility and performance translation layer written in Rust. It enables users to run Xbox Series game builds natively on Windows using user-supplied dumps, specifically optimizing the rendering pipeline, upscaling, and frame generation for NVIDIA RTX graphics cards.",
+        "name": "gary23w/f-ck_data_brokers",
+        "headline_hook": "Fight back against the thousandfold explosion of AI-powered data scrapers with an open-source Python utility that automates privacy opt-outs and data broker deletion requests.",
+        "core_functionality": "The project solves the tedious and overwhelming problem of removing personal data from hundreds of commercial data brokers. It operates as a zero-dependency Python utility that automates the generation of legally compliant opt-out and deletion requests, tracks correspondence, handles broker pushback, and routes persistent non-compliances to relevant regulatory bodies.",
         "key_features": [
-          "Supports native NVIDIA DLSS upscaling and advanced DLSS frame generation for RTX 40 and RTX 50 series cards, alongside AMD FSR 3 integration and third-party MFG Unlocker support for RTX 20 and 30 series.",
-          "Automates the discovery, secure download via cryptographic verification (SHA-256 and official signatures), and dynamic loading of runtime dependencies including NVIDIA DLSS binaries, AMD FidelityFX SDK, and Microsoft D3D12 Agility SDK.",
-          "Provides a robust interactive in-game overlay menu (triggered via F1) for real-time configuration of frame generation types, performance caps, and diagnostics alongside comprehensive telemetry logging.",
-          "Implements intelligent shader model translation handling for Windows 10 compatibility, ensuring Direct3D 12 Shader Model 6.6 requirements are met cleanly."
+          "Zero-dependency Python architecture that runs locally, keeping personal information entirely on the user's machine without requiring third-party accounts or paid subscriptions.",
+          "Built-in Model Context Protocol server integration that enables AI assistants to execute opt-out workflows, draft correspondence, and parse broker replies safely under human oversight.",
+          "Comprehensive lifecycle tracking that monitors response excuses, flags demands for unnecessary identity documentation, and manages automated follow-ups or quiet period chasing.",
+          "Jurisdiction-aware legal citation engine that automatically integrates regional privacy regulations such as the California Consumer Privacy Act into removal demands."
         ],
-        "target_audience": "Graphics engineers, systems developers working on hardware emulation layers, reverse engineers, and high-performance Rust developers.",
-        "practical_developer_value": "Developers working in graphics programming and hardware emulation can study this repository to see how to architect a complex Rust-based compatibility layer that interfaces with low-level graphics APIs like Direct3D 12. It offers practical patterns for dynamic binary loading, secure third-party dependency downloading with hash verification, and cross-runtime integration for advanced upscaling technologies.",
+        "target_audience": "Privacy-conscious software developers, security engineers, AI practitioners, and power users seeking to reclaim their digital footprint programmatically.",
+        "practical_developer_value": "Developers gain a clean, single-file Python blueprint for building privacy automation workflows, parsing unstructured email correspondence, and implementing Model Context Protocol servers to bridge local utilities with AI agents safely.",
         "suggested_use_cases": [
-          "Analyzing advanced real-time frame generation injection and graphics API hooking pipelines in Rust.",
-          "Studying implementation strategies for automated runtime dependency fetching and cryptographic verification of native binaries."
+          "Integrating the Model Context Protocol server into a local AI coding assistant to fully automate the data removal process via conversational prompts.",
+          "Scheduling regular cron jobs or Windows tasks to execute automated batch check-ins, follow-ups, and stale request tracking across hundreds of data brokers."
         ]
       }
     },
     {
       "rank": 4,
-      "name": "DeadInternetStudios/100x-engineer-skill",
+      "name": "ZigZagBoi1/ScarlettPort",
       "score": 85,
-      "reason": "A specialized skill package created by a former Cursor engineer designed to transform standard prompts into formally verified code.",
-      "why_interesting_today": "Addresses the industry-wide concern of AI hallucination and correctness by incorporating formal verification directly into AI coding workflows.",
-      "why_developers_should_care": "Integrates with modern AI environments (like Cursor and Claude Code) to enforce rigorous code correctness and production-readiness out of the box.",
-      "momentum": "Strong interest from developers seeking higher reliability in AI-generated software engineering tasks.",
-      "novelty": "Bridges the gap between stochastic LLM output and deterministic formal verification.",
+      "reason": "A sophisticated native PC port layer targeting Xbox Series X|S titles via CPU code execution and RDNA2 GPU shader re-compilation.",
+      "why_interesting_today": "Pushes the boundaries of native execution layers over traditional emulation, representing a fascinating shift in hardware compatibility engineering.",
+      "why_developers_should_care": "Offers deep educational value in DirectX 12, DXIL shader translation, and low-level graphics pipeline re-targeting.",
+      "momentum": "Strong foundational fork-to-star ratio indicating active scrutiny and experimentation by low-level systems engineers.",
+      "novelty": "Very high; recompiling console GPU code natively for PC hardware is an advanced and novel approach to compatibility.",
       "deep_analysis": {
-        "name": "DeadInternetStudios/100x-engineer-skill",
-        "headline_hook": "Transform standard AI coding prompts into formally verified, production-ready code by bridging agentic workflows with automated model checking.",
-        "core_functionality": "This project addresses the industry-wide issue of AI hallucinations and incomplete code by incorporating formal verification into AI coding workflows. It breaks down complex feature requests into manageable blocks, defines precise mathematical or logical properties for each, exhaustively checks them, and ensures that different blocks integrate seamlessly without regressions.",
+        "name": "ZigZagBoi1/ScarlettPort",
+        "headline_hook": "ScarlettPort is a sophisticated native PC compatibility layer that executes Xbox Series X|S binaries directly on Windows by combining native x64 CPU execution with on-the-fly RDNA2 GPU shader recompilation.",
+        "core_functionality": "ScarlettPort acts as a bring-your-own-copy native execution layer rather than a traditional emulator, translating and running proprietary Xbox Series X|S console dumps directly on standard Windows PC hardware.",
         "key_features": [
-          "Six-Question Formal Verification Framework: Automatically forces prompts and generated code to address state, transitions, preconditions, postconditions, invariants, and liveness properties.",
-          "Exhaustive Model Checking: Runs real functions against small state-space models to verify correctness, identifying the shortest failing path when bugs occur.",
-          "Multi-Model Review Loops: Implements a second, independent AI model to critically review generated code, tests, and user interfaces before final output generation.",
-          "Verification Ledger (verify/ledger.tsv): Tracks code hashes and verification statuses per branch, marking properties stale when underlying source code changes and blocking completion until synced."
+          "Native x64 CPU execution paired with on-the-fly RDNA2 to D3D12/DirectX graphics shader translation and recompilation.",
+          "Advanced pipeline caching and predictive pre-compilation to aggressively mitigate shader compilation stutters during gameplay.",
+          "Integrated support for AMD FSR 3 frame generation and asynchronous worker threads to offload heavy workloads like memory cleanup and list processing.",
+          "Targeted platform-specific performance optimizations, including bypassing unused ray-tracing BVH generation routines and accelerating instruction emulation on Intel architectures."
         ],
-        "target_audience": "AI engineers, backend developers, and software architects building mission-critical applications where correctness, security, and low failure rates are paramount.",
-        "practical_developer_value": "Developers often struggle with AI coding assistants that generate code that almost works but fails edge cases. By embedding formal verification and dual-model code reviews directly into workflows for tools like Claude Code, Cursor, and Codex, this skill drastically reduces rollback rates, eliminates silent failures, and automates the tedious parts of writing comprehensive correctness invariants.",
+        "target_audience": "Game engine developers, graphics engineers, systems programmers, and reverse engineers interested in low-level hardware abstraction layers, runtime compilation, and translation techniques.",
+        "practical_developer_value": "It serves as a masterclass in building binary translation and runtime compatibility layers, offering real-world architectural patterns for asynchronous thread management, advanced GPU shader translation, memory pressure handling, and pipeline state object caching.",
         "suggested_use_cases": [
-          "Building financial transaction ledgers or billing splits where absolute numerical and state invariant accuracy is required.",
-          "Developing complex multi-step state machines and backend business logic where edge cases frequently cause traditional AI agents to fail."
+          "Studying advanced dynamic binary translation and runtime graphics shader re-compilation architectures.",
+          "Experimenting with cross-platform graphics pipeline mapping from console-specific APIs to standard Direct3D 12."
         ]
       }
     },
     {
       "rank": 5,
-      "name": "Reukix/Reloc",
+      "name": "Codelab781/windows-clipboard-sync-manager",
       "score": 82,
-      "reason": "An iOS accessory-level location simulator operating over local loopback using iAP2, MFi-v3, and NMEA protocols.",
-      "why_interesting_today": "Provides a robust, low-level testing utility for mobile developers requiring precise hardware-level location simulation without physical travel.",
-      "why_developers_should_care": "Invaluable for QA and mobile engineers testing location-aware applications, routing logic, and geofencing features locally in Swift.",
-      "momentum": "Strong surge in adoption by mobile engineering teams.",
-      "novelty": "Bypasses standard high-level mocks by simulating location at the accessory and protocol layer.",
+      "reason": "A well-crafted, open-source Avalonia/C# desktop utility providing cross-device clipboard synchronization and sharing.",
+      "why_interesting_today": "Fills a common gap in cross-platform developer workflows where native, privacy-respecting clipboard syncing between machines is desired.",
+      "why_developers_should_care": "Serves as an excellent reference implementation for building modern, high-performance .NET desktop applications using Avalonia.",
+      "momentum": "Steady growth (35 star growth) right out of the gate with zero maintenance bloat.",
+      "novelty": "Moderate novelty, elevated by clean cross-platform desktop architecture and practical developer utility.",
       "deep_analysis": {
-        "name": "Reukix/Reloc",
-        "headline_hook": "Simulate exact GPS coordinates locally on iOS using native virtual peripherals and iAP2 without a PC, jailbreak, or VPN.",
-        "core_functionality": "Reloc solves the problem of testing location-based iOS applications without requiring physical travel, external hardware, or developer proxy tools. It operates entirely on-device by leveraging CoreAccessories to create a local virtual peripheral endpoint, performing MFi-v3 authentication and streaming NMEA-0183 messages directly into the system location daemon.",
+        "name": "Codelab781/windows-clipboard-sync-manager",
+        "headline_hook": "Stop emailing yourself code snippets and URLs across machines with this open-source Avalonia and C# cross-device clipboard sync utility.",
+        "core_functionality": "It solves the friction of moving text, images, and files across multiple operating systems and devices by providing real-time clipboard synchronization and a persistent history manager packaged as a native desktop utility.",
         "key_features": [
-          "Native On-Device Virtual Accessory Injection: Uses CoreAccessories and iAP2 protocols to feed simulated GPS data natively into the system as an external hardware source.",
-          "Comprehensive Route Simulation & Joystick: Supports snap-to-road path planning, freehand track drawing, GPX import/export, and a 360-degree floating virtual joystick for real-time spatial navigation.",
-          "Advanced Coordinate Systems & Correction: Built-in bidirectional WGS-84 and GCJ-02 conversions for mainland China, alongside multiple global map sources (Esri, OpenStreetMap) without requiring API keys.",
-          "Automation via Shortcuts & URL Schemes: Provides native Apple App Intents and URL schemes for programmatic starting, stopping, and routing via system automation."
+          "Real-time cross-device synchronization supporting text, files, and images across Windows, macOS, Linux, Android, and iOS.",
+          "Built-in image processing and format conversion via Magick.NET to ensure seamless clipboard compatibility across different target applications.",
+          "Persistent local clipboard history manager allowing developers to instantly retrieve previously copied snippets, commands, and configuration text.",
+          "Modern .NET stack leveraging Avalonia UI for native cross-platform rendering alongside Quartz.NET for background task scheduling."
         ],
-        "target_audience": "iOS and Mobile App Developers, QA Automation Engineers, and Location-Based Service Engineers.",
-        "practical_developer_value": "Developers building geo-fenced applications, delivery tracking software, or AR games can thoroughly test edge cases, movement velocities, and routing logic without leaving their desk or relying on brittle proxy-based location spoofers. It allows precise, repeatable automation scenarios driven by native Apple Shortcuts during CI/CD or manual QA cycles.",
+        "target_audience": "Full-stack developers, multi-device power users, and system administrators who frequently context-switch between workstations and remote environments.",
+        "practical_developer_value": "Developers working across hybrid environments (such as a Windows desktop paired with a Linux laptop or macOS machine) can eliminate manual file transfers and messaging apps for sharing configuration strings, log chunks, and SSH snippets. Furthermore, examining the codebase offers a clean architectural reference for building enterprise desktop utilities using C# and Avalonia UI.",
         "suggested_use_cases": [
-          "Testing location-dependent features such as check-ins, geo-fenced push notifications, and route tracking under various movement speeds.",
-          "Automating end-to-end QA testing suites for ride-sharing or delivery applications using native iOS Shortcuts and URL schemes."
+          "Instantly pushing deployment commands, environment variables, or generated tokens copied on a Windows machine directly to a secondary development laptop.",
+          "Maintaining a local, searchable history of frequently referenced terminal commands, code snippets, and API responses."
         ]
       }
     }

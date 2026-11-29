@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "ProjectLeonida/mandy",
+      "score": 94,
+      "reason": "A high-velocity, highly discussed continuation of the Leonida Xbox-to-PC port interface project that captured intense developer and gaming-tech community interest.",
+      "why_interesting_today": "It represents the cutting edge of reverse-engineering and native porting layers for modern console titles onto Windows PCs, pulling impressive star growth right after release.",
+      "why_developers_should_care": "Provides deep technical insight into low-level shader translation, cross-architecture execution, and hardware compatibility layers.",
+      "momentum": "Extremely strong initial star growth (276 star growth) and solid fork traction for a repository created less than a week ago.",
+      "novelty": "High novelty in terms of modern console architecture translation and community-driven port interfaces."
+    },
+    {
+      "rank": 2,
+      "name": "n8n-io/n8n",
+      "score": 91,
+      "reason": "A mature yet fast-growing workflow automation platform featuring native AI capabilities and Model Context Protocol (MCP) support.",
+      "why_interesting_today": "As developers build increasingly complex agentic systems, self-hosted, code-extensible automation engines with MCP support are becoming critical infrastructure.",
+      "why_developers_should_care": "Bridges the gap between low-code visual building and custom TypeScript/Python logic, making it ideal for prototyping AI workflows and system integrations.",
+      "momentum": "Consistent high star momentum (104 growth) and strong fork counts reflecting active production deployment.",
+      "novelty": "Moderate-high due to native MCP client/server integrations and robust AI agent hooks."
+    },
+    {
+      "rank": 3,
+      "name": "gary23w/f-ck_data_brokers",
+      "score": 88,
+      "reason": "A practical, privacy-focused open-source Python utility designed to automate opt-out and deletion requests to data brokers.",
+      "why_interesting_today": "Addresses an increasingly urgent consumer and developer pain point regarding digital privacy, featuring built-in MCP integration for AI-driven execution.",
+      "why_developers_should_care": "Demonstrates clean CLI automation design and offers immediate personal utility for developers looking to audit and scrub their digital footprints.",
+      "momentum": "Healthy organic interest and modern tooling design with contemporary privacy framework topics (GDPR, CCPA, MCP).",
+      "novelty": "High utility novelty, combining automated privacy compliance requests with modern developer interfaces."
+    },
+    {
+      "rank": 4,
+      "name": "ZigZagBoi1/ScarlettPort",
+      "score": 85,
+      "reason": "A sophisticated native PC port layer targeting Xbox Series X|S titles via CPU code execution and RDNA2 GPU shader re-compilation.",
+      "why_interesting_today": "Pushes the boundaries of native execution layers over traditional emulation, representing a fascinating shift in hardware compatibility engineering.",
+      "why_developers_should_care": "Offers deep educational value in DirectX 12, DXIL shader translation, and low-level graphics pipeline re-targeting.",
+      "momentum": "Strong foundational fork-to-star ratio indicating active scrutiny and experimentation by low-level systems engineers.",
+      "novelty": "Very high; recompiling console GPU code natively for PC hardware is an advanced and novel approach to compatibility."
+    },
+    {
+      "rank": 5,
+      "name": "Codelab781/windows-clipboard-sync-manager",
+      "score": 82,
+      "reason": "A well-crafted, open-source Avalonia/C# desktop utility providing cross-device clipboard synchronization and sharing.",
+      "why_interesting_today": "Fills a common gap in cross-platform developer workflows where native, privacy-respecting clipboard syncing between machines is desired.",
+      "why_developers_should_care": "Serves as an excellent reference implementation for building modern, high-performance .NET desktop applications using Avalonia.",
+      "momentum": "Steady growth (35 star growth) right out of the gate with zero maintenance bloat.",
+      "novelty": "Moderate novelty, elevated by clean cross-platform desktop architecture and practical developer utility."
+    }
+  ]
+}
