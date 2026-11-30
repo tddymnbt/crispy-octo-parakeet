@@ -1,0 +1,407 @@
+{
+  "snapshot_date": "2026-11-30",
+  "generated_at": "2026-11-30T23:01:02.359426+00:00",
+  "candidate_count": 40,
+  "repositories": [
+    {
+      "name": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "stars": 502272,
+      "forks": 56618,
+      "language": "Python",
+      "created_at": "2016-03-20T23:49:42Z",
+      "updated_at": "2026-11-30T22:43:28Z",
+      "pushed_at": "2026-11-30T03:49:51Z"
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "stars": 484741,
+      "forks": 117529,
+      "language": "TypeScript",
+      "created_at": "2026-04-14T00:51:32Z",
+      "updated_at": "2026-11-30T23:00:35Z",
+      "pushed_at": "2026-11-30T19:20:18Z"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "stars": 459774,
+      "forks": 47352,
+      "language": "TypeScript",
+      "created_at": "2014-12-24T17:49:19Z",
+      "updated_at": "2026-11-30T22:29:54Z",
+      "pushed_at": "2026-11-30T21:08:05Z"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "stars": 402612,
+      "forks": 67315,
+      "language": "Python",
+      "created_at": "2013-10-11T06:50:37Z",
+      "updated_at": "2026-11-30T22:59:36Z",
+      "pushed_at": "2026-11-30T19:27:03Z"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "stars": 395485,
+      "forks": 83036,
+      "language": "TypeScript",
+      "created_at": "2025-11-24T10:16:47Z",
+      "updated_at": "2026-11-30T22:44:49Z",
+      "pushed_at": "2026-11-30T23:00:10Z"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "stars": 373106,
+      "forks": 45525,
+      "language": "TypeScript",
+      "created_at": "2017-03-15T13:45:52Z",
+      "updated_at": "2026-11-30T23:00:31Z",
+      "pushed_at": "2026-11-30T19:47:11Z"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "stars": 342026,
+      "forks": 16001,
+      "language": null,
+      "created_at": "2015-06-01T02:33:17Z",
+      "updated_at": "2026-11-30T22:59:34Z",
+      "pushed_at": "2026-11-28T14:55:37Z"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "stars": 338195,
+      "forks": 29167,
+      "language": "Python",
+      "created_at": "2014-06-27T21:00:06Z",
+      "updated_at": "2026-11-30T22:58:42Z",
+      "pushed_at": "2026-11-28T23:04:26Z"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "stars": 336388,
+      "forks": 28339,
+      "language": "Shell",
+      "created_at": "2026-02-03T11:15:53Z",
+      "updated_at": "2026-11-30T22:57:32Z",
+      "pushed_at": "2026-11-30T22:42:24Z"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "stars": 330747,
+      "forks": 29479,
+      "language": "Shell",
+      "created_at": "2025-10-09T19:45:18Z",
+      "updated_at": "2026-11-30T23:00:44Z",
+      "pushed_at": "2026-11-28T05:13:56Z"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "stars": 313646,
+      "forks": 46046,
+      "language": "JavaScript",
+      "created_at": "2026-01-18T00:51:51Z",
+      "updated_at": "2026-11-30T22:56:49Z",
+      "pushed_at": "2026-11-30T04:56:54Z"
+    },
+    {
+      "name": "practical-tutorials/project-based-learning",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
+      "stars": 290766,
+      "forks": 36890,
+      "language": "Python",
+      "created_at": "2017-04-12T05:07:46Z",
+      "updated_at": "2026-11-30T22:56:09Z",
+      "pushed_at": "2026-11-30T06:42:34Z"
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "stars": 289233,
+      "forks": 36195,
+      "language": "TypeScript",
+      "created_at": "2026-08-13T11:56:32Z",
+      "updated_at": "2026-11-30T22:50:09Z",
+      "pushed_at": "2026-11-28T12:36:09Z"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 267276,
+      "forks": 60788,
+      "language": "Python",
+      "created_at": "2025-07-22T22:22:28Z",
+      "updated_at": "2026-11-30T22:56:16Z",
+      "pushed_at": "2026-11-30T23:00:54Z"
+    },
+    {
+      "name": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "stars": 257304,
+      "forks": 66808,
+      "language": "C",
+      "created_at": "2011-09-04T22:48:12Z",
+      "updated_at": "2026-11-30T22:55:15Z",
+      "pushed_at": "2026-11-30T21:51:19Z"
+    },
+    {
+      "name": "react/react",
+      "url": "https://github.com/react/react",
+      "stars": 252984,
+      "forks": 51897,
+      "language": "JavaScript",
+      "created_at": "2013-05-24T16:15:54Z",
+      "updated_at": "2026-11-30T21:52:57Z",
+      "pushed_at": "2026-11-30T15:40:06Z"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "stars": 230239,
+      "forks": 31405,
+      "language": "TypeScript",
+      "created_at": "2025-04-30T20:08:00Z",
+      "updated_at": "2026-11-30T23:00:47Z",
+      "pushed_at": "2026-11-30T22:57:52Z"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars": 213725,
+      "forks": 11366,
+      "language": "TypeScript",
+      "created_at": "2024-04-15T21:02:29Z",
+      "updated_at": "2026-11-30T22:57:53Z",
+      "pushed_at": "2026-11-30T21:43:48Z"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "stars": 212623,
+      "forks": 61708,
+      "language": "TypeScript",
+      "created_at": "2019-06-22T09:24:21Z",
+      "updated_at": "2026-11-30T22:58:05Z",
+      "pushed_at": "2026-11-30T22:55:27Z"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "stars": 201880,
+      "forks": 77306,
+      "language": "C++",
+      "created_at": "2015-11-07T01:19:20Z",
+      "updated_at": "2026-11-30T22:43:55Z",
+      "pushed_at": "2026-11-30T22:59:57Z"
+    },
+    {
+      "name": "Marvisak/VIctory",
+      "url": "https://github.com/Marvisak/VIctory",
+      "stars": 14596,
+      "forks": 2693,
+      "language": "Rust",
+      "created_at": "2026-11-23T21:47:25Z",
+      "updated_at": "2026-11-30T22:58:03Z",
+      "pushed_at": "2026-11-25T23:27:48Z"
+    },
+    {
+      "name": "trustno1-coder/VIctory-NVIDIA",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "stars": 10835,
+      "forks": 3213,
+      "language": "Rust",
+      "created_at": "2026-11-25T23:35:29Z",
+      "updated_at": "2026-11-30T23:00:06Z",
+      "pushed_at": "2026-11-30T18:19:28Z"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "stars": 4176,
+      "forks": 637,
+      "language": "Assembly",
+      "created_at": "2026-11-25T07:28:51Z",
+      "updated_at": "2026-11-30T23:01:00Z",
+      "pushed_at": "2026-11-30T22:36:07Z"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "stars": 4094,
+      "forks": 627,
+      "language": "TypeScript",
+      "created_at": "2026-11-25T10:35:45Z",
+      "updated_at": "2026-11-30T22:58:42Z",
+      "pushed_at": "2026-11-30T20:04:29Z"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "stars": 4007,
+      "forks": 1024,
+      "language": "Swift",
+      "created_at": "2026-11-25T17:29:48Z",
+      "updated_at": "2026-11-30T22:46:34Z",
+      "pushed_at": "2026-11-30T07:42:12Z"
+    },
+    {
+      "name": "ProjectLeonida/mandy",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "stars": 3797,
+      "forks": 803,
+      "language": "Python",
+      "created_at": "2026-11-23T23:54:39Z",
+      "updated_at": "2026-11-30T23:00:49Z",
+      "pushed_at": "2026-11-30T22:52:32Z"
+    },
+    {
+      "name": "fxceless/victory-fork",
+      "url": "https://github.com/fxceless/victory-fork",
+      "stars": 3395,
+      "forks": 1010,
+      "language": "Rust",
+      "created_at": "2026-11-24T18:02:37Z",
+      "updated_at": "2026-11-30T22:57:57Z",
+      "pushed_at": "2026-11-28T13:25:51Z"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "stars": 3282,
+      "forks": 333,
+      "language": "Python",
+      "created_at": "2026-11-26T17:53:07Z",
+      "updated_at": "2026-11-30T22:59:41Z",
+      "pushed_at": "2026-11-30T22:08:10Z"
+    },
+    {
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "stars": 2863,
+      "forks": 342,
+      "language": "JavaScript",
+      "created_at": "2026-11-23T11:06:07Z",
+      "updated_at": "2026-11-30T22:53:56Z",
+      "pushed_at": "2026-11-30T22:24:58Z"
+    },
+    {
+      "name": "Leaf82770/windows-mica-backdrop-customizer",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+      "stars": 2117,
+      "forks": 1,
+      "language": "C#",
+      "created_at": "2026-11-27T15:24:42Z",
+      "updated_at": "2026-11-30T23:00:14Z",
+      "pushed_at": "2026-11-27T15:26:21Z"
+    },
+    {
+      "name": "quartzdev666/windows-pdf-editor",
+      "url": "https://github.com/quartzdev666/windows-pdf-editor",
+      "stars": 2081,
+      "forks": 1,
+      "language": "Python",
+      "created_at": "2026-11-27T15:09:07Z",
+      "updated_at": "2026-11-30T23:00:23Z",
+      "pushed_at": "2026-11-27T15:09:33Z"
+    },
+    {
+      "name": "hollow-445/windows-keyboard-manager",
+      "url": "https://github.com/hollow-445/windows-keyboard-manager",
+      "stars": 1997,
+      "forks": 1,
+      "language": "Haskell",
+      "created_at": "2026-11-27T15:16:16Z",
+      "updated_at": "2026-11-30T23:00:51Z",
+      "pushed_at": "2026-11-27T15:16:42Z"
+    },
+    {
+      "name": "Quill400/windows-image-viewer",
+      "url": "https://github.com/Quill400/windows-image-viewer",
+      "stars": 1986,
+      "forks": 1,
+      "language": "C++",
+      "created_at": "2026-11-27T15:36:56Z",
+      "updated_at": "2026-11-30T23:00:14Z",
+      "pushed_at": "2026-11-27T15:37:50Z"
+    },
+    {
+      "name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+      "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+      "stars": 1932,
+      "forks": 2,
+      "language": "C++",
+      "created_at": "2026-11-27T15:27:54Z",
+      "updated_at": "2026-11-30T23:00:14Z",
+      "pushed_at": "2026-11-27T15:28:38Z"
+    },
+    {
+      "name": "riveran0226/windows-explorer-blur-mica",
+      "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+      "stars": 1926,
+      "forks": 2,
+      "language": "C++",
+      "created_at": "2026-11-27T15:22:34Z",
+      "updated_at": "2026-11-30T23:00:23Z",
+      "pushed_at": "2026-11-27T15:23:08Z"
+    },
+    {
+      "name": "ZigZagBoi1/ScarlettPort",
+      "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+      "stars": 1884,
+      "forks": 251,
+      "language": "Rust",
+      "created_at": "2026-11-24T09:36:26Z",
+      "updated_at": "2026-11-30T22:52:28Z",
+      "pushed_at": "2026-11-30T19:23:59Z"
+    },
+    {
+      "name": "flint63-code/gitdesk-windows",
+      "url": "https://github.com/flint63-code/gitdesk-windows",
+      "stars": 1834,
+      "forks": 1,
+      "language": "C#",
+      "created_at": "2026-11-27T15:14:35Z",
+      "updated_at": "2026-11-30T23:00:56Z",
+      "pushed_at": "2026-11-27T15:15:14Z"
+    },
+    {
+      "name": "peak85-sketch/stardew-valley-mod-manager",
+      "url": "https://github.com/peak85-sketch/stardew-valley-mod-manager",
+      "stars": 1808,
+      "forks": 0,
+      "language": "C#",
+      "created_at": "2026-11-23T21:28:46Z",
+      "updated_at": "2026-11-30T23:01:01Z",
+      "pushed_at": "2026-11-23T21:29:15Z"
+    },
+    {
+      "name": "umbradev315/ffmpeg-video-audio-converter",
+      "url": "https://github.com/umbradev315/ffmpeg-video-audio-converter",
+      "stars": 1771,
+      "forks": 1,
+      "language": "Kotlin",
+      "created_at": "2026-11-23T21:37:25Z",
+      "updated_at": "2026-11-30T23:00:29Z",
+      "pushed_at": "2026-11-23T21:37:49Z"
+    },
+    {
+      "name": "nocta1554/windows-video-downloader-gui",
+      "url": "https://github.com/nocta1554/windows-video-downloader-gui",
+      "stars": 1730,
+      "forks": 2,
+      "language": "C++",
+      "created_at": "2026-11-27T15:39:05Z",
+      "updated_at": "2026-11-30T23:00:33Z",
+      "pushed_at": "2026-11-27T15:41:56Z"
+    }
+  ]
+}
