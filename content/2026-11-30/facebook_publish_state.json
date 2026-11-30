@@ -26,8 +26,8 @@
       "caption": "🤖 Tired of AI scrapers harvesting your personal data? Fight back with code.\n\nData brokers are exploding in number, leaving our digital footprints scattered across hundreds of commercial databases. Manually opting out is a nightmare—until now.\n\nCheck out gary23w/f-ck_data_brokers: an open-source Python utility that automates privacy opt-outs and data broker deletion requests locally on your machine. \n\n🔥 Key Features:\n• Zero-Dependency Architecture: Runs entirely local. No third-party accounts, cloud storage, or paid subscriptions required. Your PII stays yours.\n• Model Context Protocol (MCP) Integration: Seamlessly hook AI assistants into your local workflows to draft correspondence, execute requests, and parse broker replies under human oversight.\n• Full Lifecycle Tracking: Monitors response excuses, flags unnecessary ID documentation demands, and automatically manages follow-up schedules.\n• Jurisdiction-Aware: Automatically injects regional privacy laws like the CCPA directly into legal removal demands.\n\nWhether you are a security engineer looking to reclaim your digital footprint or a developer wanting a clean, single-file blueprint for building privacy automation workflows and MCP servers, this tool is built for you. Run it via cron jobs for batch check-ins or automate the whole thing conversationally with your local AI coding assistant.\n\nReclaim your privacy programmatically today:\nhttps://github.com/gary23w/f-ck_data_brokers\n\nDrop a comment below if you are setting up your automated opt-out pipeline this weekend! 👇\n\n#Python #OpenSource #DataPrivacy #CyberSecurity #ArtificialIntelligence #SoftwareEngineering",
       "image_file": "3_gary23w_f-ck_data_brokers.png",
       "photo_id": "122134855071476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122134925433476221",
+      "published_at": "2026-11-30T15:00:39.091672+08:00"
     },
     {
       "rank": 4,
