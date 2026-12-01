@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "sol1560/Captae",
+      "score": 93,
+      "reason": "Combines a cross-platform media downloader/library with both a browser extension and an MCP (Model Context Protocol) server, making local media processing directly accessible to AI assistants.",
+      "why_interesting_today": "Bridges traditional local utilities with modern AI workflows via the rapidly emerging Model Context Protocol (MCP).",
+      "why_developers_should_care": "Shows how desktop applications built with Rust and Tauri can expose tools natively to LLM agents.",
+      "momentum": "Strong early traction with over 1,650 stars despite being created just days ago.",
+      "novelty": "Very high; natively integrating MCP servers into a local media management tool is a cutting-edge design pattern."
+    },
+    {
+      "rank": 2,
+      "name": "gokayfem/glsl-studies",
+      "score": 90,
+      "reason": "An incredible collection of 454 procedural graphics studies in GLSL ES 3.00 for WebGL2, ranging from woven cloth and animal fur to raymarched glacial terrain.",
+      "why_interesting_today": "Serves as an exceptionally thorough, high-performance visual reference for complex procedural generation and fragment shaders.",
+      "why_developers_should_care": "Provides clean shader source code paired with live-rendered previews for advanced rendering techniques like signed distance functions and volume rendering.",
+      "momentum": "Rapidly gaining attention among graphics programmers and web developers.",
+      "novelty": "High depth and breadth for a single-developer educational study repository."
+    },
+    {
+      "rank": 3,
+      "name": "Wangdev0/ebti",
+      "score": 88,
+      "reason": "An open-source market event engine that normalizes multi-source trading data (Solana, Robinhood Chain, file imports) into a uniform, recomputable proof record.",
+      "why_interesting_today": "Addresses the recurring nightmare of unifying disparate financial and blockchain data feeds into a verifiable audit trail.",
+      "why_developers_should_care": "Offers a clean TypeScript architecture for building transparent, reproducible market data pipelines.",
+      "momentum": "Solid initial velocity with over 1,100 stars immediately after launch.",
+      "novelty": "Brings cryptographic verification principles cleanly into general market event logging."
+    },
+    {
+      "rank": 4,
+      "name": "linjiejim/ohmwork",
+      "score": 86,
+      "reason": "An interactive electronic circuit classroom built with React and MDX that lets learners manipulate live circuit simulations directly.",
+      "why_interesting_today": "Combines modern web technologies with hands-on STEM education to make complex electrical concepts intuitive.",
+      "why_developers_should_care": "Demonstrates how React and MDX can be leveraged to build rich, interactive technical learning environments.",
+      "momentum": "Steady early growth and strong engagement from the educational and frontend communities.",
+      "novelty": "Presents a polished, modern approach to browser-based physics and electronics simulation."
+    },
+    {
+      "rank": 5,
+      "name": "readmet3xt-lab/foxhound",
+      "score": 84,
+      "reason": "A compatibility layer designed to run Xbox Series (GDK) console executables, shaders, and APIs on Windows using native Direct3D 12/DXIL translation.",
+      "why_interesting_today": "Pushes the boundaries of low-level graphics translation and reverse engineering between modern console architecture and PC hardware.",
+      "why_developers_should_care": "Fascinating case study in low-level systems programming, graphics API mapping, and memory emulation in Rust.",
+      "momentum": "Gaining fast traction among low-level systems and emulation enthusiasts.",
+      "novelty": "Tackles modern console (Xbox Series GDK) compatibility with direct D3D12 translation."
+    }
+  ]
+}

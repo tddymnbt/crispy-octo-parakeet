@@ -2,53 +2,53 @@
   "top_repositories": [
     {
       "rank": 1,
-      "name": "openclaw/openclaw",
-      "score": 95,
-      "reason": "An exceptionally popular AI assistant framework spanning any OS or platform, capturing strong mindshare among developers building autonomous personal tools.",
-      "why_interesting_today": "It bridges the gap between conversational AI models and actual operating system actions ('the lobster way'), offering a fresh approach to autonomous task execution.",
-      "why_developers_should_care": "Developers looking to build cross-platform agentic workflows with local data ownership will find its architecture and multi-platform design extremely relevant.",
-      "momentum": "Extremely high total adoption (near 400k stars) paired with consistent daily pushes and high engagement.",
-      "novelty": "Brings a uniquely agentic, OS-agnostic execution model to personal AI assistants."
+      "name": "sol1560/Captae",
+      "score": 93,
+      "reason": "Combines a cross-platform media downloader/library with both a browser extension and an MCP (Model Context Protocol) server, making local media processing directly accessible to AI assistants.",
+      "why_interesting_today": "Bridges traditional local utilities with modern AI workflows via the rapidly emerging Model Context Protocol (MCP).",
+      "why_developers_should_care": "Shows how desktop applications built with Rust and Tauri can expose tools natively to LLM agents.",
+      "momentum": "Strong early traction with over 1,650 stars despite being created just days ago.",
+      "novelty": "Very high; natively integrating MCP servers into a local media management tool is a cutting-edge design pattern."
     },
     {
       "rank": 2,
-      "name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
-      "score": 88,
-      "reason": "A breakout open-source utility providing seamless multi-computer keyboard and mouse sharing across Windows, macOS, and Linux with rapid growth.",
-      "why_interesting_today": "It offers an open alternative to proprietary cross-computer KVM software, pulling hundreds of new stars in a short burst of developer discovery.",
-      "why_developers_should_care": "Developers managing multi-OS desk setups get a reliable, open-source tool for hardware input sharing with shared clipboard support.",
-      "momentum": "Outstanding recent star growth (~346 stars) and active community interest for a newly surfaced utility.",
-      "novelty": "Brings clean cross-platform KVM and input-sharing capabilities to an open-source, lightweight desktop utility footprint."
+      "name": "gokayfem/glsl-studies",
+      "score": 90,
+      "reason": "An incredible collection of 454 procedural graphics studies in GLSL ES 3.00 for WebGL2, ranging from woven cloth and animal fur to raymarched glacial terrain.",
+      "why_interesting_today": "Serves as an exceptionally thorough, high-performance visual reference for complex procedural generation and fragment shaders.",
+      "why_developers_should_care": "Provides clean shader source code paired with live-rendered previews for advanced rendering techniques like signed distance functions and volume rendering.",
+      "momentum": "Rapidly gaining attention among graphics programmers and web developers.",
+      "novelty": "High depth and breadth for a single-developer educational study repository."
     },
     {
       "rank": 3,
-      "name": "Leaf82770/windows-mica-backdrop-customizer",
-      "score": 84,
-      "reason": "A targeted Win32/WinUI desktop customization utility enabling advanced Windows 11 acrylic, Mica, and transparency backdrop effects.",
-      "why_interesting_today": "It taps into the developer demand for granular UI customization on modern Windows versions, experiencing a sharp surge in adoption.",
-      "why_developers_should_care": "Desktop app developers and Windows enthusiasts can explore how it integrates custom styling layers into standard Win32 desktop applications.",
-      "momentum": "Rapid momentum with strong daily star velocity (284 star growth) immediately following its release.",
-      "novelty": "Provides fine-grained programmatic control over Windows 11 Fluent Design materials."
+      "name": "Wangdev0/ebti",
+      "score": 88,
+      "reason": "An open-source market event engine that normalizes multi-source trading data (Solana, Robinhood Chain, file imports) into a uniform, recomputable proof record.",
+      "why_interesting_today": "Addresses the recurring nightmare of unifying disparate financial and blockchain data feeds into a verifiable audit trail.",
+      "why_developers_should_care": "Offers a clean TypeScript architecture for building transparent, reproducible market data pipelines.",
+      "momentum": "Solid initial velocity with over 1,100 stars immediately after launch.",
+      "novelty": "Brings cryptographic verification principles cleanly into general market event logging."
     },
     {
       "rank": 4,
-      "name": "hollow-445/windows-keyboard-manager",
-      "score": 82,
-      "reason": "A powerful open-source keyboard remapping and layout management tool written in Haskell, offering custom layers and tap-hold actions.",
-      "why_interesting_today": "Combining advanced keyboard manipulation logic with a robust Haskell core makes it an intriguing project for power users and functional programming fans alike.",
-      "why_developers_should_care": "Engineers who obsess over ergonomic layouts, custom keybindings, and tap-hold modifier configurations will appreciate its deep customizability.",
-      "momentum": "Exceptional early traction with ~303 star growth, signaling strong interest from productivity-focused developers.",
-      "novelty": "Brings sophisticated layer-based keyboard remapping to the Windows desktop ecosystem via Haskell."
+      "name": "linjiejim/ohmwork",
+      "score": 86,
+      "reason": "An interactive electronic circuit classroom built with React and MDX that lets learners manipulate live circuit simulations directly.",
+      "why_interesting_today": "Combines modern web technologies with hands-on STEM education to make complex electrical concepts intuitive.",
+      "why_developers_should_care": "Demonstrates how React and MDX can be leveraged to build rich, interactive technical learning environments.",
+      "momentum": "Steady early growth and strong engagement from the educational and frontend communities.",
+      "novelty": "Presents a polished, modern approach to browser-based physics and electronics simulation."
     },
     {
       "rank": 5,
-      "name": "Quill400/windows-image-viewer",
-      "score": 79,
-      "reason": "A fast, libmpv-backed cross-platform image and media viewer designed to replace sluggish native default image applications.",
-      "why_interesting_today": "It addresses a classic pain point—lightweight, responsive image browsing combined with video/WEBM support via Qt and libmpv.",
-      "why_developers_should_care": "Offers a great reference implementation for building fast, media-heavy desktop applications using C++ and Qt.",
-      "momentum": "Strong initial velocity with 336 star growth and active interest from desktop tool enthusiasts.",
-      "novelty": "Blends snappy photo browsing with integrated multimedia playback in a single lightweight desktop container."
+      "name": "readmet3xt-lab/foxhound",
+      "score": 84,
+      "reason": "A compatibility layer designed to run Xbox Series (GDK) console executables, shaders, and APIs on Windows using native Direct3D 12/DXIL translation.",
+      "why_interesting_today": "Pushes the boundaries of low-level graphics translation and reverse engineering between modern console architecture and PC hardware.",
+      "why_developers_should_care": "Fascinating case study in low-level systems programming, graphics API mapping, and memory emulation in Rust.",
+      "momentum": "Gaining fast traction among low-level systems and emulation enthusiasts.",
+      "novelty": "Tackles modern console (Xbox Series GDK) compatibility with direct D3D12 translation."
     }
   ]
 }
