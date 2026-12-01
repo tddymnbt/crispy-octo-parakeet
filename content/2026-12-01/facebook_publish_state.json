@@ -17,8 +17,8 @@
       "caption": "Tired of constantly reaching across your desk to juggle multiple keyboards and mice just to manage your test servers and build machines? 🖥️⌨️\n\nSay goodbye to expensive hardware switchers. The windows-mouse-keyboard-sharing-kvm project transforms your local network into a unified workstation, letting you seamlessly control Windows, macOS, and Linux machines using a single physical input device.\n\nHere is why developers and power users are adding it to their setups:\n✨ Seamless edge-of-screen cursor transition that automatically jumps input focus to neighboring computers\n🌐 Cross-platform local network connectivity supporting Windows, macOS, and Linux out of the box\n📋 Cross-device clipboard sharing for fast text transfer across different operating systems\n🗺️ Visual screen configuration interface to easily map physical monitor layouts to your software nodes\n\nWhether you are running local Linux test nodes, managing macOS build machines, or splitting time between a personal desktop and a work laptop, this software-based KVM eliminates desk clutter and input friction entirely.\n\nCheck out the repository and streamline your multi-device workflow today:\nhttps://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm\n\nDrop a comment below and let us know how many machines are currently sitting on your desk! 👇\n\n#SoftwareEngineering #DeveloperTools #Linux #Windows #MacOS #DevOps #OpenSource #TechSetup",
       "image_file": "2_mist-8659_windows-mouse-keyboard-sharing-kvm.png",
       "photo_id": "122135079465476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122135116287476221",
+      "published_at": "2026-12-01T11:00:45.850525+08:00"
     },
     {
       "rank": 3,
