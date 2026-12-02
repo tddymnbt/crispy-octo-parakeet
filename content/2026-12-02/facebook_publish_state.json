@@ -26,8 +26,8 @@
       "caption": "Tired of writing custom ETL pipelines just to reconcile your crypto and traditional finance data? \n\nEbti normalizes multi-source trading data from Solana, Robinhood Chain, and spreadsheets into a uniform, cryptographically verifiable event stream. 🚀\n\nDevelopers and quantitative analysts constantly face the headache of unifying disparate financial feeds. Ebti solves this by mapping messy Solana transactions, Robinhood Chain events, and arbitrary CSV files into a single, clean JSONL schema with tamper-evident proof records.\n\nKey features include:\n• Multi-Source Ingestion: Seamlessly parse and unify multiple ledgers and spreadsheets in one place.\n• Cryptographic Verification: Content-hash validation ensures records cannot be covertly edited without breaking the audit trail.\n• Human-Readable Rendering: Automatically handles asset decimals and translates raw ledger noise into plain English event logs.\n\nWhether you are building cross-chain portfolio tracking dashboards or creating verifiable audit trails for compliance, Ebti saves you countless hours of custom scripting. \n\nCheck out the repository and drop a star to support the project:\nhttps://github.com/Wangdev0/ebti\n\nHow do you currently handle data normalization across chains? Let's discuss in the comments! 👇\n\n#Solana #Web3 #FinTech #OpenSource #Blockchain #SoftwareEngineering #DataPipelines",
       "image_file": "3_Wangdev0_ebti.png",
       "photo_id": "122135336625476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122135451333476221",
+      "published_at": "2026-12-02T15:00:40.919260+08:00"
     },
     {
       "rank": 4,
