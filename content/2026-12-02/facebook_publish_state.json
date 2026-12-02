@@ -44,8 +44,8 @@
       "caption": "Ever wanted to run Xbox Series console executables natively on Windows PC hardware? \n\nMeet Foxhound (readmet3xt-lab/foxhound), a powerful low-level compatibility layer that translates Xbox Series GDK executables and APIs directly to native Windows Direct3D 12, complete with built-in NVIDIA DLSS integration! 🚀\n\nFor systems programmers, low-level graphics engineers, and emulation devs, dealing with proprietary console APIs, complex shader pipelines, and console-specific memory management is a massive hurdle. Foxhound solves this by bridging those gaps straight into native Windows constructs using DXIL translation and swapping out console upscaling for NVIDIA DLSS Super Resolution and Frame Generation. 💡\n\nKey Features Built Into the Architecture:\n• Native D3D12 & DXIL Translation: Seamlessly converts Xbox Series GDK graphical pipelines for standard PC hardware.\n• NVIDIA Streamline SDK Integration: Native support for DLSS Super Resolution and DLSS Frame Generation.\n• Advanced PSO Management: Handles both ahead-of-time (AOT) and runtime pipeline state object compilation to eliminate dreaded runtime stutter.\n• Comprehensive Launcher Tooling: Customizable target profiles for Series S, Series X, ultrawide, and 4K displays, plus memory limits and diagnostic frame-capture capabilities.\n\nWhether you are building cross-platform ports, studying proprietary API translation, or looking for an architectural reference for custom runtimes and shader caching, this repository is a goldmine for your next deep dive. 🔬\n\nCheck out the code and start exploring today:\nhttps://github.com/readmet3xt-lab/foxhound\n\nDrop a comment below: What is the toughest console-to-PC translation challenge you have tackled? 👇\n\n#GraphicsProgramming #SystemsProgramming #Direct3D #NVIDIA #DLSS #OpenSource #SoftwareEngineering #GameDev #Emulation",
       "image_file": "5_readmet3xt-lab_foxhound.png",
       "photo_id": "122135336709476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122135561229476221",
+      "published_at": "2026-12-02T23:00:50.028913+08:00"
     }
   ]
 }
