@@ -35,8 +35,8 @@
       "caption": "⚡ Master electronics hands-on with Ohmwork, an interactive browser-based circuit classroom built with React and MDX that turns complex hardware concepts into live, draggable simulations.\n\nBuilding at the intersection of software and hardware is tough when you keep hitting the abstraction barrier in electronics education. Traditional learning forces you to choose between dense theoretical textbooks or expensive physical hardware kits just to test basic concepts. \n\nOhmwork bridges that gap entirely in your browser. It combines a structured curriculum with real-time interactive simulations so you can manipulate parameters, observe wave transformations, and explore hardware without any local setup.\n\n🛠️ Notable Features:\n• Live interactive circuit simulations embedded directly into educational text using React and MDX.\n• Real-time reactive visual feedback where modifying a parameter instantly updates formulas, curves, and signal waveforms.\n• 3D stereoscopic hardware views and animations, including antenna radiation patterns and open-source microcontroller teardowns.\n• A comprehensive curriculum spanning 57 lessons across 13 chapters, ranging from basic Ohm's Law to RF engineering and PCB layout.\n\nWhether you are a software developer transitioning into IoT, a frontend engineer interested in complex simulation engines, or a STEM educator looking for modern tools, this repo serves as both an electronics reference and an architectural blueprint for simulation-heavy React documentation.\n\n🔗 Check it out on GitHub: https://github.com/linjiejim/ohmwork\n\n👇 Drop a comment below if you are building at the hardware-software boundary, and star the repo to support open-source education!\n\n#WebDevelopment #ReactJS #EmbeddedSystems #IoT #OpenSource #TechEducation",
       "image_file": "4_linjiejim_ohmwork.png",
       "photo_id": "122135336667476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122135494065476221",
+      "published_at": "2026-12-02T19:00:42.947652+08:00"
     },
     {
       "rank": 5,
