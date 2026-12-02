@@ -3,136 +3,136 @@
   "repositories": [
     {
       "rank": 1,
-      "name": "sol1560/Captae",
-      "score": 93,
-      "reason": "Combines a cross-platform media downloader/library with both a browser extension and an MCP (Model Context Protocol) server, making local media processing directly accessible to AI assistants.",
-      "why_interesting_today": "Bridges traditional local utilities with modern AI workflows via the rapidly emerging Model Context Protocol (MCP).",
-      "why_developers_should_care": "Shows how desktop applications built with Rust and Tauri can expose tools natively to LLM agents.",
-      "momentum": "Strong early traction with over 1,650 stars despite being created just days ago.",
-      "novelty": "Very high; natively integrating MCP servers into a local media management tool is a cutting-edge design pattern.",
+      "name": "QuixiAI/nvdriver",
+      "score": 96,
+      "reason": "Exceptional early-stage star momentum in low-level Rust systems programming, signaling intense interest in hardware-adjacent development.",
+      "why_interesting_today": "It has captured massive sudden developer attention (over 1,600 growth stars in days) relative to its modest initial size, showing a viral breakout in the systems and hardware tooling niche.",
+      "why_developers_should_care": "Developers working with Rust in performance-critical, hardware-interfacing environments will find its approach to low-level driver architecture deeply relevant and technically compelling.",
+      "momentum": "Extremely strong; massive daily star and fork influx indicating rapid community discovery.",
+      "novelty": "High; bridges modern safe systems programming paradigms with complex hardware management domains.",
       "deep_analysis": {
-        "name": "sol1560/Captae",
-        "headline_hook": "Captae bridges local media downloading and AI workflows by combining a cross-platform media manager with a Model Context Protocol (MCP) server.",
-        "core_functionality": "Captae solves the fragmentation of downloading, organizing, and utilizing media from hundreds of websites by providing a unified local desktop manager, a browser extension for seamless one-click capturing, and a built-in Model Context Protocol server that allows AI assistants like Claude and Cursor to directly interact with, transcribe, and process local media.",
+        "name": "QuixiAI/nvdriver",
+        "headline_hook": "QuixiAI/nvdriver is a clean-room, open-source no_std Rust Linux kernel driver for NVIDIA GPUs that acts as a drop-in replacement for proprietary drivers while removing artificial product-tier locks.",
+        "core_functionality": "It replaces NVIDIA's proprietary closed-source kernel driver with a high-performance, open-source Linux kernel module written in Rust. It provides drop-in compatibility with unmodified userspace stacks like CUDA, PyTorch, cuDNN, and llama.cpp, while completely bypassing vendor-imposed hardware and software restrictions.",
         "key_features": [
-          "Integrated Model Context Protocol (MCP) server that exposes tools for downloading, converting, transcribing, clipping, and querying a local media library directly to AI assistants.",
-          "Comprehensive cross-platform downloading engine powered by yt-dlp, supporting YouTube, Bilibili, X, TikTok, M3U8 streams, authenticated sessions, live stream recording, and section-specific clipping.",
-          "Local AI-powered processing capabilities including offline speech-to-text transcription via faster-whisper and content classification without uploading user data to third-party cloud services.",
-          "Browser extension integration that injects download menus directly into major social and video platforms while capturing page structures and assets for offline archiving."
+          "Clean-room no_std Rust architecture that integrates cleanly with modern Linux kernels while strictly managing memory safety and ABI compliance.",
+          "Unlocks artificial hardware and software constraints, enabling full-featured PCIe and BAR1 P2P, Resizable BAR1, GPUDirect RDMA, and unprivileged hardware profiling.",
+          "Brings specialized performance boosts to legacy and datacenter hardware, such as raising Tesla V100 HBM2 memory clocks to V100S factory specs for a 26.2 percent bandwidth increase.",
+          "Multi-architecture and multi-generation support ranging from legacy pre-GSP architectures like Maxwell and Pascal up to modern Turing, Ampere, Hopper, and Blackwell GSP-RM GPUs."
         ],
-        "target_audience": "AI engineers, content creators, developers building local AI workflows, and power users who want programmatic control over media ingestion via LLMs.",
-        "practical_developer_value": "Developers can leverage Captae as an infrastructural bridge between web media and local AI agents. By exposing native Rust-backed downloading and transcription capabilities through an MCP interface, developers can seamlessly instruct AI coding assistants or custom agents to ingest reference videos, extract transcripts, and utilize multimedia assets programmatically without dealing with fragmented web scrapers or cloud dependencies.",
+        "target_audience": "Systems programmers, AI infrastructure engineers, DevOps professionals managing high-density GPU clusters, and hardware enthusiasts seeking deep control over NVIDIA accelerators.",
+        "practical_developer_value": "Developers and systems administrators can use nvdriver to run unmodified AI training and inference pipelines on consumer or repurposed datacenter hardware without proprietary driver constraints. It enables deep telemetry integration via standard Linux hwmon interfaces, provides deterministic memory safety guarantees through Rust, and maximizes hardware throughput for high-performance computing workloads.",
         "suggested_use_cases": [
-          "Instructing Claude or Cursor via MCP to automatically download a tutorial video, transcribe it locally, and extract code examples or architectural diagrams into an active project.",
-          "Building automated content research pipelines where an AI agent queries a local Captae media library, categorizes raw footage, and compiles clips based on text descriptions."
+          "Building high-performance AI inference and training clusters using cost-effective or repurposed datacenter GPUs without proprietary vendor software limitations.",
+          "Integrating raw hardware telemetry directly into standard Linux monitoring stacks like Prometheus, btop, and nvtop via native hwmon sensors."
         ]
       }
     },
     {
       "rank": 2,
-      "name": "gokayfem/glsl-studies",
-      "score": 90,
-      "reason": "An incredible collection of 454 procedural graphics studies in GLSL ES 3.00 for WebGL2, ranging from woven cloth and animal fur to raymarched glacial terrain.",
-      "why_interesting_today": "Serves as an exceptionally thorough, high-performance visual reference for complex procedural generation and fragment shaders.",
-      "why_developers_should_care": "Provides clean shader source code paired with live-rendered previews for advanced rendering techniques like signed distance functions and volume rendering.",
-      "momentum": "Rapidly gaining attention among graphics programmers and web developers.",
-      "novelty": "High depth and breadth for a single-developer educational study repository.",
+      "name": "microsoft/markitdown",
+      "score": 94,
+      "reason": "A high-utility, rapidly growing Python toolkit from Microsoft that streamlines document preprocessing for AI workflows.",
+      "why_interesting_today": "As developers increasingly feed diverse office documents (PDFs, Word, Excel, PowerPoint) into LLM frameworks like LangChain and AutoGen, clean Markdown conversion is a critical daily bottleneck.",
+      "why_developers_should_care": "It provides a robust, out-of-the-box solution for turning enterprise data formats into LLM-ready text inputs without writing custom parsing boilerplate.",
+      "momentum": "Outstanding star growth, proving high ongoing demand in the AI-adjacent utility space.",
+      "novelty": "Moderate-high; consolidates multiple messy file-conversion challenges into a single, clean developer-centric library.",
       "deep_analysis": {
-        "name": "gokayfem/glsl-studies",
-        "headline_hook": "Master complex procedural generation and fragment shaders with a massive library of 454 high-performance GLSL ES 3.00 graphics studies.",
-        "core_functionality": "The project provides an extensive collection of 454 procedural graphics studies implemented in GLSL ES 3.00 for WebGL2. It bridges the gap between raw mathematical noise functions and hyper-realistic visual textures, covering everything from basic sculpt function modules to advanced raymarched terrains, participating media, animal fur, fluid dynamics, and game visual effects.",
+        "name": "microsoft/markitdown",
+        "headline_hook": "Transform PDFs, Word docs, spreadsheets, and even YouTube URLs into clean, token-efficient Markdown with Microsoft's new open-source utility.",
+        "core_functionality": "MarkItDown solves the daily developer bottleneck of converting heterogeneous office and media files into structured, token-efficient Markdown optimized for consumption by Large Language Models and retrieval-augmented generation pipelines.",
         "key_features": [
-          "454 meticulously organized procedural studies spanning 34 distinct visual categories including materials, volumes, mechanical parts, textiles, and VFX.",
-          "Modular architecture supporting both function modules (composable procedural building blocks) and standalone fragment shaders for full-screen WebGL2 rendering.",
-          "Advanced rendering implementations featuring volumetric media, transient transport, angular optics, and raymarched glacial or terraced terrains.",
-          "Robust integration guidance including GPU geometry checks, compiler compatibility fixes, and specific uniform control configurations for lighting and camera animation."
+          "Supports wide-ranging file modalities including PDF, Word, Excel, PowerPoint, audio transcription, images with EXIF/vision, and YouTube URLs.",
+          "Provides a modular architecture via optional dependencies and third-party plugin support, such as the markitdown-ocr plugin for extracting text from embedded images.",
+          "Integrates cloud-powered services like Azure Document Intelligence and Azure Content Understanding for high-fidelity layout analysis and structured field extraction into YAML front matter.",
+          "Accessible through both a flexible Python programmatic API and a command-line interface supporting file outputs and standard streams."
         ],
-        "target_audience": "Graphics engineers, creative coders, WebGL/Three.js developers, and technical artists building high-performance procedural textures and visual effects.",
-        "practical_developer_value": "Developers can bypass the steep learning curve of writing complex procedural algorithms from scratch by inspecting, composing, and adapting production-ready GLSL modules. These shaders can be dropped directly into WebGL, Three.js, or game engines to achieve rich, dynamic materials—such as woven fabrics, rust, frost dendrites, and fluid surfaces—without relying on heavy image textures.",
+        "target_audience": "AI engineers, backend developers, and RAG pipeline architects building applications that ingest unstructured enterprise documents.",
+        "practical_developer_value": "Instead of writing fragile custom parsing logic for every different office format, developers can drop MarkItDown into their preprocessing scripts to reliably convert messy documents into standardized text structures that mainstream LLMs understand natively and token-efficiently.",
         "suggested_use_cases": [
-          "Integrating procedural material shaders into WebGL or Three.js web experiences to dynamically render textures like leather, scales, or wood end grain.",
-          "Using raymarched terrain and volume modules as a foundation for procedural game environments and atmospheric effects.",
-          "Studying advanced fragment shader math for game visual effects, UI caustics, and specialized post-processing pipelines."
+          "Preprocessing a messy directory of client PDFs and Word reports before loading them into a LangChain or AutoGen vector database.",
+          "Extracting structured metadata and invoice fields using Azure Content Understanding to power automated financial document workflows."
         ]
       }
     },
     {
       "rank": 3,
-      "name": "Wangdev0/ebti",
-      "score": 88,
-      "reason": "An open-source market event engine that normalizes multi-source trading data (Solana, Robinhood Chain, file imports) into a uniform, recomputable proof record.",
-      "why_interesting_today": "Addresses the recurring nightmare of unifying disparate financial and blockchain data feeds into a verifiable audit trail.",
-      "why_developers_should_care": "Offers a clean TypeScript architecture for building transparent, reproducible market data pipelines.",
-      "momentum": "Solid initial velocity with over 1,100 stars immediately after launch.",
-      "novelty": "Brings cryptographic verification principles cleanly into general market event logging.",
+      "name": "baidu/Unlimited-SVG",
+      "score": 91,
+      "reason": "An innovative computer vision and graphics project projecting visual worlds into SVG outputs with strong early velocity.",
+      "why_interesting_today": "Generative AI graphics typically focus on raster images or complex meshes; mapping worlds directly into vector SVG formats opens unique programmatic UI and design use cases.",
+      "why_developers_should_care": "Frontend engineers, UI automation developers, and graphics researchers can leverage programmatic vector generation for scalable, infinitely crisp visual assets.",
+      "momentum": "Strong early traction with nearly 800 new stars and active repository pushes.",
+      "novelty": "Very high; vector-based generative visual outputs represent a refreshing departure from standard diffusion rasters.",
       "deep_analysis": {
-        "name": "Wangdev0/ebti",
-        "headline_hook": "Ebti normalizes multi-source trading data from Solana, Robinhood Chain, and spreadsheets into a uniform, cryptographically verifiable event stream.",
-        "core_functionality": "Ebti solves the challenge of unifying disparate financial and blockchain data feeds into a single, human-readable format with tamper-evident cryptographic proof records.",
+        "name": "baidu/Unlimited-SVG",
+        "headline_hook": "Baidu's Unlimited-SVG bypasses raster limitations by mapping complex visual worlds directly into editable, long-context SVG code using a compact 0.5B active parameter MoE model.",
+        "core_functionality": "Unlimited-SVG solves the token and compute bottleneck of generating full vector graphics from high-resolution images. While traditional models struggle with long-context generation exceeding 10,000 tokens for complex SVGs, this multimodal model utilizes a compressed visual encoder and a sparse Mixture-of-Experts architecture to perform real-time, high-detail image-to-SVG conversion locally.",
         "key_features": [
-          "Multi-source ingestion that normalizes Solana transactions, Robinhood Chain events, and arbitrary CSV spreadsheet files into a single unified JSONL schema.",
-          "Cryptographic content-hash verification that ensures records cannot be covertly edited without breaking the associated proof trail.",
-          "Smart human-readable sentence rendering that automatically handles asset decimals and translates raw ledger data into plain English event logs."
+          "DeepEncoder integration that compresses an entire 2048 by 2048 image into just 1024 vision tokens while preserving fine text, thin strokes, and spatial coordinates.",
+          "Sparse Mixture-of-Experts (MoE) decoder architecture that activates only about 0.5 billion parameters per token to sustain high-speed generation past 10,000 tokens.",
+          "Flexible deployment support for both standard Hugging Face Transformers workflows and high-throughput vLLM serving frameworks.",
+          "Configurable temperature controls to optimize output accuracy for structured CAD and diagrams versus creative variation for natural scenes."
         ],
-        "target_audience": "Financial engineers, blockchain developers, quantitative analysts, and compliance officers who need to audit and reconcile multi-chain and traditional financial data.",
-        "practical_developer_value": "Developers save significant time writing custom ETL pipelines and normalization scripts for different chains and asset classes. Ebti provides a zero-setup command-line tool and JavaScript library to parse, query, report, and verify financial histories reliably.",
+        "target_audience": "AI engineers, computer vision researchers, frontend developers, and UI/UX tool builders seeking programmatic, infinitely scalable vector outputs instead of static raster images.",
+        "practical_developer_value": "Developers can integrate Unlimited-SVG locally using open-weights to build automated asset conversion pipelines, programmatic design tools, or systems that transform wireframes and UI mockups directly into clean, editable SVG code without depending on heavy, expensive frontier cloud APIs.",
         "suggested_use_cases": [
-          "Building cross-chain portfolio tracking dashboards that consolidate decentralized exchange trades and centralized brokerage exports.",
-          "Creating verifiable audit trails for financial compliance and accounting systems."
+          "Automated conversion of legacy raster icons, logos, and UI sketches into scalable, editable vector graphics.",
+          "Programmatic generation of CAD schematics, technical diagrams, and data charts from source images for web applications."
         ]
       }
     },
     {
       "rank": 4,
-      "name": "linjiejim/ohmwork",
-      "score": 86,
-      "reason": "An interactive electronic circuit classroom built with React and MDX that lets learners manipulate live circuit simulations directly.",
-      "why_interesting_today": "Combines modern web technologies with hands-on STEM education to make complex electrical concepts intuitive.",
-      "why_developers_should_care": "Demonstrates how React and MDX can be leveraged to build rich, interactive technical learning environments.",
-      "momentum": "Steady early growth and strong engagement from the educational and frontend communities.",
-      "novelty": "Presents a polished, modern approach to browser-based physics and electronics simulation.",
+      "name": "Nwflower/Reims-Go",
+      "score": 89,
+      "reason": "A clever, portable GPU-accelerated macOS virtual machine launcher for Windows built with Go and Tauri/Wails.",
+      "why_interesting_today": "Cross-platform virtualization with true hardware GPU acceleration (Vulkan/WHPX) bridges a major ergonomic gap for developers needing multi-OS testing workflows on Windows hardware.",
+      "why_developers_should_care": "It offers an open-source, performant blueprint for managing hardware-accelerated QEMU/macOS environments outside of native Apple hardware.",
+      "momentum": "Rapidly accelerating growth in the cross-platform systems and tooling sector.",
+      "novelty": "High; blending Go, QEMU, and Windows Hypervisor Platform for GPU-accelerated macOS VMs is technically ambitious.",
       "deep_analysis": {
-        "name": "linjiejim/ohmwork",
-        "headline_hook": "Master electronics hands-on with Ohmwork, an interactive browser-based circuit classroom built with React and MDX that turns complex hardware concepts into live, draggable simulations.",
-        "core_functionality": "Ohmwork solves the abstraction barrier in hardware and electronics education by combining structured curriculum content with real-time interactive simulations. Built using modern web technologies, it allows learners to manipulate circuit parameters, observe dynamic wave transformations, and explore 3D hardware schematics directly in their browser without requiring local software or physical hardware kits.",
+        "name": "Nwflower/Reims-Go",
+        "headline_hook": "Reims-Go bridges a major ergonomic gap by allowing developers on Windows hardware to run macOS virtual machines with true hardware GPU acceleration.",
+        "core_functionality": "Reims-Go is a portable, community-built Windows desktop application and CLI wrapper for the reims-vgpu project. It provides an all-in-one graphical and command-line interface to download, configure, and manage macOS virtual machines with hardware-accelerated graphics on Windows hosts.",
         "key_features": [
-          "Live interactive circuit simulations embedded directly into educational text using React and MDX.",
-          "Real-time reactive visual feedback where modifying a parameter instantly updates formulas, curves, and signal waveforms.",
-          "3D stereoscopic hardware views and animations, including antenna radiation patterns and open-source microcontroller teardowns.",
-          "A comprehensive curriculum spanning 57 lessons across 13 chapters, ranging from basic Ohm's Law to RF engineering and PCB layout."
+          "True GPU acceleration that maps macOS Metal graphics to discrete Windows GPUs via Vulkan.",
+          "Streamlined installation flows that fetch official installers directly from Apple with minimal user friction.",
+          "Deep Windows interop including shared folders, clipboard sync, drag-and-drop file transfers, IME support, and remote SSH/VS Code integration.",
+          "Comprehensive CLI support and extensible plugin architecture for custom themes, language packs, and VM templates."
         ],
-        "target_audience": "Software developers transitioning into embedded systems or IoT, frontend engineers interested in complex data visualization and simulation engines, and STEM educators looking for modern teaching tools.",
-        "practical_developer_value": "Developers working at the intersection of software and hardware often struggle with the underlying physics of circuits. This repository provides both a reference tool for electronics fundamentals and an architectural blueprint for how to build interactive, simulation-heavy technical documentation platforms using React and MDX.",
+        "target_audience": "Cross-platform developers, full-stack engineers, and mobile/desktop application developers using Windows workstations who need access to macOS environments for testing, building, or debugging.",
+        "practical_developer_value": "Developers often face the hardware restriction of needing an Apple machine solely to test or compile macOS-specific applications. Reims-Go eliminates this bottleneck by letting developers run macOS locally on high-performance Windows rigs with GPU acceleration, enabling smooth local testing, VS Code Remote-SSH workflows, and multi-OS CI/CD verification without buying dedicated Mac hardware.",
         "suggested_use_cases": [
-          "Using the built-in interactive calculators and reference materials to quickly look up formulas and component symbols during hardware prototyping.",
-          "Studying the codebase architecture to learn how to integrate custom mathematical simulation engines with modern React documentation workflows."
+          "Local cross-platform application testing and UI rendering validation for macOS apps on Windows hardware.",
+          "Running macOS-dependent build chains and developer tools alongside a primary Windows development environment."
         ]
       }
     },
     {
       "rank": 5,
-      "name": "readmet3xt-lab/foxhound",
-      "score": 84,
-      "reason": "A compatibility layer designed to run Xbox Series (GDK) console executables, shaders, and APIs on Windows using native Direct3D 12/DXIL translation.",
-      "why_interesting_today": "Pushes the boundaries of low-level graphics translation and reverse engineering between modern console architecture and PC hardware.",
-      "why_developers_should_care": "Fascinating case study in low-level systems programming, graphics API mapping, and memory emulation in Rust.",
-      "momentum": "Gaining fast traction among low-level systems and emulation enthusiasts.",
-      "novelty": "Tackles modern console (Xbox Series GDK) compatibility with direct D3D12 translation.",
+      "name": "beautifulrem/tdl-next",
+      "score": 88,
+      "reason": "A high-performance, resumable Telegram file manager and downloader written entirely in Rust with an impressive Ratatui TUI.",
+      "why_interesting_today": "Combines network efficiency (MTProto) with an exceptionally polished terminal user interface, satisfying the developer preference for fast, keyboard-driven CLI utilities.",
+      "why_developers_should_care": "It serves as an excellent reference implementation for building high-speed network chunk-resuming clients and modern Rust TUI applications.",
+      "momentum": "Solid, steady growth trajectory with active contributions and strong user adoption.",
+      "novelty": "Moderate; refines existing file transfer concepts into a blazing-fast, modern Rust toolset.",
       "deep_analysis": {
-        "name": "readmet3xt-lab/foxhound",
-        "headline_hook": "Foxhound is a low-level compatibility layer that translates Xbox Series GDK executables and APIs to native Windows Direct3D 12, complete with NVIDIA DLSS integration.",
-        "core_functionality": "Foxhound acts as a translation and compatibility layer designed to run Xbox Series console executables natively on Windows PC hardware. It bridges console-specific APIs, shaders, and memory management directly into native Windows constructs utilizing Direct3D 12 and DXIL translation, while swapping out console-native upscaling for NVIDIA DLSS Super Resolution and Frame Generation.",
+        "name": "beautifulrem/tdl-next",
+        "headline_hook": "Transform Telegram into a high-performance, scriptable file store with this Rust-powered, crash-safe terminal manager.",
+        "core_functionality": "tdl-next is a high-performance, resumable Telegram file manager and downloader written in Rust. It serves as a modern rewrite of the popular Go-based tdl utility, combining MTProto network efficiency with a polished Ratatui terminal user interface to handle downloads, uploads, forwarding, exporting, and streaming from the command line.",
         "key_features": [
-          "Native Direct3D 12 and DXIL translation layer converting Xbox Series GDK graphical pipelines for PC hardware.",
-          "Deep integration with NVIDIA Streamline SDK to support DLSS Super Resolution and DLSS Frame Generation.",
-          "Ahead-of-time (AOT) and runtime pipeline state object (PSO) compilation management to cache and handle complex console shader translations.",
-          "Comprehensive launcher tooling providing customizable target profiles (Series S, Series X, ultrawide, 4K), memory limits, and diagnostic frame-capture capabilities."
+          "Parallel multi-DC transfers utilizing dedicated media lanes per data center with automatic backoff and flood-wait recovery.",
+          "Crash-safe resume capabilities backed by SQLite WAL chunk-level progress tracking.",
+          "Dual front ends driven by a single engine, offering shell-friendly CLI commands with JSON outputs and a feature-rich six-view fullscreen TUI.",
+          "Built-in media streaming functionality that exposes allowlisted files on a local HTTP server with token auth and byte-range seeking for media players like mpv."
         ],
-        "target_audience": "Low-level graphics engineers, systems programmers, reverse engineers, and emulation developers interested in cross-platform API translation and hardware abstraction.",
-        "practical_developer_value": "Developers working on graphics APIs, cross-platform porting, or emulation can study Foxhound as a sophisticated reference implementation for translating proprietary console APIs (GDK) to standard PC graphics APIs (Direct3D 12). It provides valuable architectural patterns for handling heavy shader pipeline state compilation, memory footprint monitoring, and integrating upscaling SDKs like NVIDIA Streamline into custom runtimes.",
+        "target_audience": "Systems engineers, backend developers, data hoarders, and power users who prefer fast, keyboard-driven CLI utilities and need to automate or streamline bulk media management via Telegram.",
+        "practical_developer_value": "Developers working with large datasets, automated backups, or media streaming pipelines can leverage tdl-next for its scriptable CLI, deterministic JSON outputs, and extreme performance. Its ability to resume broken downloads down to individual chunks via SQLite and its robust security model keeping auth keys in OS keychains or encrypted vaults make it production-ready for automated server environments.",
         "suggested_use_cases": [
-          "Studying low-level graphics API translation techniques between closed console environments and standard PC hardware.",
-          "Investigating advanced pipeline state object (PSO) caching and ahead-of-time compilation strategies to eliminate runtime stutter."
+          "Automating headless server backups and bulk file ingestion from Telegram channels into local cloud storage using JSON-driven shell scripts.",
+          "Streaming large video or audio files directly from Telegram to local media players without downloading the entire file first."
         ]
       }
     }

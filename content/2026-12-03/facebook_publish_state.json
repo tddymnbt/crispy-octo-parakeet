@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-03",
+  "prepared_at": "2026-12-03T07:01:58.824308+08:00",
+  "posts": [
+    {
+      "rank": 1,
+      "repo_name": "QuixiAI/nvdriver",
+      "caption": "Tired of fighting NVIDIA's proprietary closed-source kernel drivers and artificial product-tier locks? \n\nMeet QuixiAI/nvdriver: a clean-room, open-source no_std Rust Linux kernel driver for NVIDIA GPUs that acts as a true drop-in replacement for proprietary drivers while unlocking the full potential of your hardware!\n\n🔥 The Problem It Solves:\nIt replaces restrictive proprietary modules with a high-performance, open-source Linux kernel module written entirely in Rust. Best of all, it provides drop-in compatibility with unmodified userspace stacks like CUDA, PyTorch, cuDNN, and llama.cpp, completely bypassing vendor-imposed hardware and software restrictions.\n\n🚀 Key Features:\n• Clean-Room Rust Architecture: Built with no_std Rust for strict memory safety, zero-cost abstractions, and clean modern Linux kernel integration.\n• Unleash Hardware Limits: Enables full-featured PCIe and BAR1 P2P, Resizable BAR1, GPUDirect RDMA, and unprivileged hardware profiling.\n• Datacenter Supercharging: Delivers specialized performance boosts, such as raising Tesla V100 HBM2 memory clocks to V100S factory specs for an instant 26.2% bandwidth increase.\n• Broad Generation Support: Seamlessly spans from legacy pre-GSP architectures (Maxwell, Pascal) all the way up to modern Turing, Ampere, Hopper, and Blackwell GSP-RM GPUs.\n• Native Linux Monitoring: Integrates raw hardware telemetry directly into standard monitoring stacks like Prometheus, btop, and nvtop via native hwmon sensors.\n\nWhether you are an AI engineer building cost-effective training clusters using repurposed hardware or a systems programmer demanding deep telemetry and memory safety, nvdriver gives you absolute control over your accelerators.\n\nCheck out the code and drop a star on GitHub today:\nhttps://github.com/QuixiAI/nvdriver\n\nWhat GPU hardware are you running your AI pipelines on? Let us know in the comments below! 👇\n\n#RustLang #LinuxKernel #NVIDIA #ArtificialIntelligence #MachineLearning #OpenSource #DevOps #HPC #DeepLearning #CUDA",
+      "image_file": "1_QuixiAI_nvdriver.png",
+      "photo_id": "122135653815476221",
+      "published_post_id": "1410193715501138_122135654049476221",
+      "published_at": "2026-12-03T07:02:01.663328+08:00"
+    },
+    {
+      "rank": 2,
+      "repo_name": "microsoft/markitdown",
+      "caption": "Stop writing fragile custom parsing logic for every single document format in your RAG pipeline! 🛑\n\nMicrosoft just dropped markitdown, a powerful open-source utility designed to transform PDFs, Word docs, spreadsheets, audio files, and even YouTube URLs into clean, token-efficient Markdown. \n\nIf you are an AI engineer or backend developer building LLM applications, you know the daily bottleneck of ingesting messy enterprise documents. MarkItDown solves this by standardizing heterogeneous files into clean text structures that mainstream models understand natively.\n\n✨ Key features you need to know:\n• Multi-modal support: Handles PDF, Word, Excel, PowerPoint, audio transcription, images with vision, and web/video URLs.\n• Cloud intelligence: Integrates Azure Document Intelligence and Azure Content Understanding for high-fidelity layout analysis and YAML front matter extraction.\n• Extensible: Features a modular architecture with optional dependencies and plugins like markitdown-ocr.\n• Flexible usage: Drop it into your preprocessing scripts using either the clean Python programmatic API or the CLI.\n\nWhether you are prepping a directory of client reports for a vector database or automating financial document workflows, this tool belongs in your stack.\n\nCheck it out on GitHub and star the repo:\nhttps://github.com/microsoft/markitdown\n\nHow do you currently handle document ingestion in your RAG pipelines? Drop your workflow in the comments below! 👇\n\n#ArtificialIntelligence #MachineLearning #Python #OpenSource #RAG #LLM #Microsoft #DeveloperTools",
+      "image_file": "2_microsoft_markitdown.png",
+      "photo_id": "122135653863476221",
+      "published_post_id": null,
+      "published_at": null
+    },
+    {
+      "rank": 3,
+      "repo_name": "baidu/Unlimited-SVG",
+      "caption": "🎨 Say goodbye to blurry raster limits! Baidu just dropped Unlimited-SVG, a game-changing multimodal model that maps complex visual worlds directly into editable, long-context SVG code. \n\n🔥 The Problem:\nTraditional vision models choke when trying to generate full vector graphics from high-resolution images, crashing into massive token and compute bottlenecks when SVG outputs exceed 10,000 tokens. \n\n💡 The Solution:\nUnlimited-SVG solves this by combining a compressed visual encoder with a sparse Mixture-of-Experts (MoE) architecture to perform real-time, high-detail image-to-SVG conversion locally.\n\n🚀 Key Features:\n• DeepEncoder Integration: Compresses 2048x2048 images into just 1024 vision tokens while preserving fine text, thin strokes, and precise spatial coordinates.\n• Sparse MoE Decoder: Activates only ~0.5B parameters per token to sustain high-speed generation past 10,000 tokens.\n• Flexible Deployment: Fully compatible with standard Hugging Face Transformers workflows and high-throughput vLLM serving frameworks.\n• Configurable Controls: Fine-tune output accuracy for structured CAD/diagrams or creative variation for natural scenes.\n\n🛠️ What You Can Build:\nAI engineers and frontend developers can now build automated asset conversion pipelines, programmatic design tools, and systems that transform UI mockups or legacy raster icons directly into clean, editable vector code—all without relying on heavy, expensive cloud APIs.\n\n🔗 Explore the repo and start building locally:\nhttps://github.com/baidu/Unlimited-SVG\n\n💬 Drop a comment below: What automated design pipeline are you going to build first?\n\n#ArtificialIntelligence #MachineLearning #WebDevelopment #OpenSource #GitHub #ComputerVision #UIUX #SoftwareEngineering",
+      "image_file": "3_baidu_Unlimited-SVG.png",
+      "photo_id": "122135653935476221",
+      "published_post_id": null,
+      "published_at": null
+    },
+    {
+      "rank": 4,
+      "repo_name": "Nwflower/Reims-Go",
+      "caption": "Tired of buying expensive Apple hardware just to test, build, or debug macOS-specific applications? \n\nReims-Go is a game-changing, portable Windows desktop application and CLI wrapper that finally bridges a major ergonomic gap: running macOS virtual machines on Windows hardware with true hardware GPU acceleration! \n\nBy mapping macOS Metal graphics directly to discrete Windows GPUs via Vulkan, Reims-Go lets you run macOS locally on your high-performance Windows rig without stuttering or lag. \n\nHere is what makes it an essential tool for your dev stack:\n🚀 True hardware-accelerated graphics via Vulkan\n📥 Streamlined installation flows fetching official installers straight from Apple\n🔗 Deep Windows interop including shared folders, clipboard sync, drag-and-drop, IME support, and remote SSH/VS Code integration\n🔌 Comprehensive CLI support and an extensible plugin architecture for custom themes and VM templates\n\nWhether you are validating UI rendering for cross-platform apps or running macOS-dependent build chains right alongside your primary Windows workspace, this tool eliminates the hardware bottleneck completely.\n\nCheck it out on GitHub:\nhttps://github.com/Nwflower/Reims-Go\n\nDrop a comment below if you are planning to test it out on your rig, and make sure to star the repo to support the project!\n\n#SoftwareEngineering #WebDevelopment #Windows #macOS #DevTools #OpenSource #CodingLife #TechCommunity",
+      "image_file": "4_Nwflower_Reims-Go.png",
+      "photo_id": "122135653977476221",
+      "published_post_id": null,
+      "published_at": null
+    },
+    {
+      "rank": 5,
+      "repo_name": "beautifulrem/tdl-next",
+      "caption": "Transform Telegram into a high-performance, scriptable file store with this Rust-powered, crash-safe terminal manager. 🚀\n\nTired of broken Telegram downloads and clunky file management when dealing with massive datasets or automated backups? Meet tdl-next, a modern, high-performance Telegram file manager and downloader written entirely in Rust. It combines raw MTProto network efficiency with a gorgeous Ratatui terminal UI to supercharge how you handle bulk media from the command line. \n\nHere is what makes it a powerhouse for developers and tech enthusiasts:\n⚡ Parallel multi-DC transfers with dedicated media lanes, automatic backoff, and flood-wait recovery.\n🛡️ Crash-safe resume capabilities backed by SQLite WAL chunk-level progress tracking—never lose progress on a massive file again.\n🖥️ Dual front ends driven by a single engine, offering scriptable CLI commands with JSON outputs and a feature-rich six-view fullscreen TUI.\n🎥 Built-in media streaming that exposes allowlisted files on a local HTTP server with token auth and byte-range seeking for players like mpv.\n\nWhether you are automating headless server backups into local storage using JSON-driven shell scripts or streaming large video files directly from Telegram without downloading them first, tdl-next delivers extreme speed and production-ready reliability. \n\nCheck out the repo and start optimizing your workflow today:\nhttps://github.com/beautifulrem/tdl-next\n\nDrop a comment below and let us know how you plan to use it in your tech stack! 👇\n\n#Rust #DeveloperTools #OpenSource #CLI #Telegram #SystemsEngineering #TechNews",
+      "image_file": "5_beautifulrem_tdl-next.png",
+      "photo_id": "122135654019476221",
+      "published_post_id": null,
+      "published_at": null
+    }
+  ]
+}
