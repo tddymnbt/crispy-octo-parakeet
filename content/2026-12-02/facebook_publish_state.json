@@ -17,8 +17,8 @@
       "caption": "Want to master complex procedural generation and fragment shaders? 🚀\n\nStop writing heavy image textures from scratch. gokayfem/glsl-studies is a massive, production-ready library featuring 454 high-performance GLSL ES 3.00 graphics studies designed for WebGL2. \n\nWhether you are struggling to bridge the gap between raw mathematical noise functions and hyper-realistic visual textures, or you need advanced techniques without the steep learning curve, this repository has you covered.\n\n✨ Key Features:\n• 454 meticulously organized procedural studies spanning 34 distinct visual categories like materials, volumes, textiles, and VFX\n• Modular architecture with composable procedural building blocks and standalone fragment shaders for full-screen WebGL2 rendering\n• Advanced implementations featuring volumetric media, angular optics, and raymarched glacial or terraced terrains\n• Robust integration guidance including GPU geometry checks and uniform control configurations for lighting and camera animation\n\n💡 Use Cases:\n• Drop procedural material shaders directly into WebGL or Three.js to dynamically render leather, scales, or wood grain\n• Use raymarched terrain and volume modules as a foundation for procedural game environments\n• Study advanced fragment shader math for custom game VFX, UI caustics, and post-processing pipelines\n\nReady to level up your graphics and creative coding? Check out the repository and start building rich, dynamic materials today:\nhttps://github.com/gokayfem/glsl-studies\n\nDrop a comment below: What is the most complex shader effect you have ever built? 👇\n\n#WebGL #Shaders #GLSL #CreativeCoding #GraphicsProgramming #ThreeJS #GameDev #WebDevelopment",
       "image_file": "2_gokayfem_glsl-studies.png",
       "photo_id": "122135336583476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122135412945476221",
+      "published_at": "2026-12-02T11:00:44.856378+08:00"
     },
     {
       "rank": 3,
