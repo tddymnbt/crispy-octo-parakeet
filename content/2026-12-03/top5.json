@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "firecrawl/firecrawl",
+      "score": 96,
+      "reason": "Firecrawl addresses the core data ingestion bottleneck for AI applications by converting entire websites into clean Markdown, boasting massive star growth and strong ecosystem utility.",
+      "why_interesting_today": "As LLM agents become more autonomous, their demand for real-time, clean web extraction without boilerplate has exploded, positioning Firecrawl as key agent knowledge infrastructure.",
+      "why_developers_should_care": "It eliminates the nightmare of custom web scrapers, handling proxies, anti-bot mechanisms, and layout parsing out of the box via simple APIs or self-hosted instances.",
+      "momentum": "Exceptionally strong star momentum (857 new stars) with active daily pushes and deep community integration.",
+      "novelty": "High novelty in bridging unstructured web content directly into LLM-ready markdown formats designed for agent consumption."
+    },
+    {
+      "rank": 2,
+      "name": "wrong-nebula/forma",
+      "score": 93,
+      "reason": "A cutting-edge, ultra-lightweight (1.2MB) pure-Rust rewrite of headless Blender built specifically for AI agents, featuring 3D B-rep modeling and an MCP server.",
+      "why_interesting_today": "It bridges generative AI and 3D design pipelines, allowing LLM agents to programmatically generate and manipulate precise CAD models and 3D assets.",
+      "why_developers_should_care": "Traditional 3D software is notoriously heavy and unscriptable for automated agents; Forma provides a fast, memory-safe, headless alternative with native Model Context Protocol support.",
+      "momentum": "Rapidly catching attention as a specialized tool for the next wave of agent-driven engineering and design workflows.",
+      "novelty": "Extremely high novelty—combining a 3D boundary representation (B-rep) engine with MCP for AI agent integration is a pioneering concept."
+    },
+    {
+      "rank": 3,
+      "name": "sherwinvishesh/clara",
+      "score": 90,
+      "reason": "Clara introduces a novel project management paradigm where agile boards live as Markdown files inside repositories, controllable via CLI, web UI, and MCP for coding agents.",
+      "why_interesting_today": "With developers increasingly deploying coding agents (like Claude Code and custom assistants), traditional project management tools (Jira, Linear) suffer from a context gap.",
+      "why_developers_should_care": "It keeps issue tracking tightly coupled to the git repository and lets your AI coding agents read, update, and understand tasks natively through the Model Context Protocol.",
+      "momentum": "Solid early adoption and strong developer chatter as teams experiment with agent-first workflows.",
+      "novelty": "High novelty in merging repository-native Markdown tracking with AI agent task execution."
+    },
+    {
+      "rank": 4,
+      "name": "antfu/img-auto-parallax",
+      "score": 88,
+      "reason": "A drop-in WebComponent created by a prominent community leader that brings static photos to life with depth and parallax effects using WebGPU/WebGL.",
+      "why_interesting_today": "Leveraging modern browser capabilities (WebGPU) for client-side depth estimation and rendering without heavy server-side dependencies is a rising frontend trend.",
+      "why_developers_should_care": "It allows developers to enhance user interfaces and photo galleries effortlessly with a single HTML tag, offering smooth, device-native interactive animations.",
+      "momentum": "Strong organic interest and rapid initial star velocity following its recent release.",
+      "novelty": "High novelty in packaging client-side depth and parallax effects into a frictionless, zero-config WebComponent."
+    },
+    {
+      "rank": 5,
+      "name": "anthropics/skills",
+      "score": 85,
+      "reason": "The official public repository for Anthropic's Agent Skills, providing foundational specifications and templates for extending agent capabilities.",
+      "why_interesting_today": "As agentic architectures standardize around modular skills and tool-use definitions, authoritative repositories like this become blueprint standards for the industry.",
+      "why_developers_should_care": "It offers official best practices, patterns, and reusable code for building robust agent skills that integrate seamlessly with modern LLMs.",
+      "momentum": "Sustained high momentum (396 star growth) reflecting the massive industry-wide focus on AI agent extensibility.",
+      "novelty": "Moderate-to-high novelty as a leading reference implementation for agent ecosystem interoperability."
+    }
+  ]
+}
