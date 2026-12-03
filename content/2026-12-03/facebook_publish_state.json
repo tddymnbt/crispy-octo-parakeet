@@ -44,8 +44,8 @@
       "caption": "Transform Telegram into a high-performance, scriptable file store with this Rust-powered, crash-safe terminal manager. 🚀\n\nTired of broken Telegram downloads and clunky file management when dealing with massive datasets or automated backups? Meet tdl-next, a modern, high-performance Telegram file manager and downloader written entirely in Rust. It combines raw MTProto network efficiency with a gorgeous Ratatui terminal UI to supercharge how you handle bulk media from the command line. \n\nHere is what makes it a powerhouse for developers and tech enthusiasts:\n⚡ Parallel multi-DC transfers with dedicated media lanes, automatic backoff, and flood-wait recovery.\n🛡️ Crash-safe resume capabilities backed by SQLite WAL chunk-level progress tracking—never lose progress on a massive file again.\n🖥️ Dual front ends driven by a single engine, offering scriptable CLI commands with JSON outputs and a feature-rich six-view fullscreen TUI.\n🎥 Built-in media streaming that exposes allowlisted files on a local HTTP server with token auth and byte-range seeking for players like mpv.\n\nWhether you are automating headless server backups into local storage using JSON-driven shell scripts or streaming large video files directly from Telegram without downloading them first, tdl-next delivers extreme speed and production-ready reliability. \n\nCheck out the repo and start optimizing your workflow today:\nhttps://github.com/beautifulrem/tdl-next\n\nDrop a comment below and let us know how you plan to use it in your tech stack! 👇\n\n#Rust #DeveloperTools #OpenSource #CLI #Telegram #SystemsEngineering #TechNews",
       "image_file": "5_beautifulrem_tdl-next.png",
       "photo_id": "122135654019476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122135823057476221",
+      "published_at": "2026-12-03T23:00:42.701231+08:00"
     }
   ]
 }
