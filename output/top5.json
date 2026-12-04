@@ -2,53 +2,53 @@
   "top_repositories": [
     {
       "rank": 1,
-      "name": "firecrawl/firecrawl",
+      "name": "mattpocock/skills",
       "score": 96,
-      "reason": "Firecrawl addresses the core data ingestion bottleneck for AI applications by converting entire websites into clean Markdown, boasting massive star growth and strong ecosystem utility.",
-      "why_interesting_today": "As LLM agents become more autonomous, their demand for real-time, clean web extraction without boilerplate has exploded, positioning Firecrawl as key agent knowledge infrastructure.",
-      "why_developers_should_care": "It eliminates the nightmare of custom web scrapers, handling proxies, anti-bot mechanisms, and layout parsing out of the box via simple APIs or self-hosted instances.",
-      "momentum": "Exceptionally strong star momentum (857 new stars) with active daily pushes and deep community integration.",
-      "novelty": "High novelty in bridging unstructured web content directly into LLM-ready markdown formats designed for agent consumption."
+      "reason": "Exceptional star momentum with over 900 new stars and a high concentration of developer interest around AI coding agent extensions.",
+      "why_interesting_today": "AI coding assistants are increasingly utilizing custom instructions and skill sets; capturing a prominent engineer's raw `.agents` directory provides an immediate template for advanced agent workflows.",
+      "why_developers_should_care": "It offers practical, battle-tested patterns for structuring prompts and skills that improve how AI models interact with real-world codebases.",
+      "momentum": "Extremely strong daily star and fork growth, indicating high social traction.",
+      "novelty": "High novelty in capturing the emerging pattern of dotfile-driven agent configurations."
     },
     {
       "rank": 2,
-      "name": "wrong-nebula/forma",
-      "score": 93,
-      "reason": "A cutting-edge, ultra-lightweight (1.2MB) pure-Rust rewrite of headless Blender built specifically for AI agents, featuring 3D B-rep modeling and an MCP server.",
-      "why_interesting_today": "It bridges generative AI and 3D design pipelines, allowing LLM agents to programmatically generate and manipulate precise CAD models and 3D assets.",
-      "why_developers_should_care": "Traditional 3D software is notoriously heavy and unscriptable for automated agents; Forma provides a fast, memory-safe, headless alternative with native Model Context Protocol support.",
-      "momentum": "Rapidly catching attention as a specialized tool for the next wave of agent-driven engineering and design workflows.",
-      "novelty": "Extremely high novelty—combining a 3D boundary representation (B-rep) engine with MCP for AI agent integration is a pioneering concept."
+      "name": "luka0x12/Lyra",
+      "score": 92,
+      "reason": "An impressive open-source implementation of training a custom 326M-parameter Transformer completely from scratch on modest consumer hardware.",
+      "why_interesting_today": "Democratizes the full LLM lifecycle—from pretraining on 6.4B tokens to SFT and inference—proving what can be achieved with a single RTX 3060 Ti.",
+      "why_developers_should_care": "Provides engineers with a transparent, highly accessible reference pipeline for understanding and executing small language model training without massive cloud infrastructure.",
+      "momentum": "Solid baseline interest for a specialized machine learning repository with high technical depth.",
+      "novelty": "Very high novelty regarding localized, consumer-hardware LLM training pipelines."
     },
     {
       "rank": 3,
-      "name": "sherwinvishesh/clara",
-      "score": 90,
-      "reason": "Clara introduces a novel project management paradigm where agile boards live as Markdown files inside repositories, controllable via CLI, web UI, and MCP for coding agents.",
-      "why_interesting_today": "With developers increasingly deploying coding agents (like Claude Code and custom assistants), traditional project management tools (Jira, Linear) suffer from a context gap.",
-      "why_developers_should_care": "It keeps issue tracking tightly coupled to the git repository and lets your AI coding agents read, update, and understand tasks natively through the Model Context Protocol.",
-      "momentum": "Solid early adoption and strong developer chatter as teams experiment with agent-first workflows.",
-      "novelty": "High novelty in merging repository-native Markdown tracking with AI agent task execution."
+      "name": "finiteloop/truss",
+      "score": 89,
+      "reason": "A pioneering programming language specifically engineered from the ground up for agent-written software.",
+      "why_interesting_today": "As code generation shifts from human-typed scripts to AI-generated systems, traditional syntax optimized for humans may become a bottleneck. Truss explores a new paradigm.",
+      "why_developers_should_care": "It points toward the future of software architecture, where syntax and semantics are designed for LLM parsing efficiency and correctness rather than human readability alone.",
+      "momentum": "Steady early-stage momentum as the concept gains traction across developer communities.",
+      "novelty": "Exceptionally high novelty as one of the first languages targeting AI agents as primary authors."
     },
     {
       "rank": 4,
-      "name": "antfu/img-auto-parallax",
-      "score": 88,
-      "reason": "A drop-in WebComponent created by a prominent community leader that brings static photos to life with depth and parallax effects using WebGPU/WebGL.",
-      "why_interesting_today": "Leveraging modern browser capabilities (WebGPU) for client-side depth estimation and rendering without heavy server-side dependencies is a rising frontend trend.",
-      "why_developers_should_care": "It allows developers to enhance user interfaces and photo galleries effortlessly with a single HTML tag, offering smooth, device-native interactive animations.",
-      "momentum": "Strong organic interest and rapid initial star velocity following its recent release.",
-      "novelty": "High novelty in packaging client-side depth and parallax effects into a frictionless, zero-config WebComponent."
+      "name": "mxhm11cr/WSM",
+      "score": 85,
+      "reason": "Exceptional viral star momentum (>1,000 star growth) for a Windows desktop utility bridging cross-platform application execution.",
+      "why_interesting_today": "Enables running macOS applications natively on Windows desktops via a background runtime and integrated app windows, breaking traditional OS barriers.",
+      "why_developers_should_care": "Showcases complex systems programming in C++ involving runtime virtualization and window management across heterogeneous operating systems.",
+      "momentum": "Viral surge in stars and forks over a very short lifespan.",
+      "novelty": "High novelty for cross-platform desktop integration layers."
     },
     {
       "rank": 5,
-      "name": "anthropics/skills",
-      "score": 85,
-      "reason": "The official public repository for Anthropic's Agent Skills, providing foundational specifications and templates for extending agent capabilities.",
-      "why_interesting_today": "As agentic architectures standardize around modular skills and tool-use definitions, authoritative repositories like this become blueprint standards for the industry.",
-      "why_developers_should_care": "It offers official best practices, patterns, and reusable code for building robust agent skills that integrate seamlessly with modern LLMs.",
-      "momentum": "Sustained high momentum (396 star growth) reflecting the massive industry-wide focus on AI agent extensibility.",
-      "novelty": "Moderate-to-high novelty as a leading reference implementation for agent ecosystem interoperability."
+      "name": "DEEIX-AI/cpui",
+      "score": 82,
+      "reason": "A fresh take on UI frameworks, delivering native desktop applications written in Rust and rendered entirely on the CPU.",
+      "why_interesting_today": "Challenges the heavy GPU/browser dependency of modern desktop frameworks (like Electron or heavy GPU-accelerated toolkits) by focusing on efficient CPU rendering.",
+      "why_developers_should_care": "Offers Rust developers an immediate-mode GUI framework that can run smoothly in constrained resource environments without relying on complex GPU drivers.",
+      "momentum": "Healthy early traction with strong engagement for a low-level systems UI library.",
+      "novelty": "High novelty in reversing the trend toward heavy GPU-bound desktop application rendering."
     }
   ]
 }

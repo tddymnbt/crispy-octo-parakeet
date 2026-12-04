@@ -3,136 +3,136 @@
   "repositories": [
     {
       "rank": 1,
-      "name": "firecrawl/firecrawl",
+      "name": "mattpocock/skills",
       "score": 96,
-      "reason": "Firecrawl addresses the core data ingestion bottleneck for AI applications by converting entire websites into clean Markdown, boasting massive star growth and strong ecosystem utility.",
-      "why_interesting_today": "As LLM agents become more autonomous, their demand for real-time, clean web extraction without boilerplate has exploded, positioning Firecrawl as key agent knowledge infrastructure.",
-      "why_developers_should_care": "It eliminates the nightmare of custom web scrapers, handling proxies, anti-bot mechanisms, and layout parsing out of the box via simple APIs or self-hosted instances.",
-      "momentum": "Exceptionally strong star momentum (857 new stars) with active daily pushes and deep community integration.",
-      "novelty": "High novelty in bridging unstructured web content directly into LLM-ready markdown formats designed for agent consumption.",
+      "reason": "Exceptional star momentum with over 900 new stars and a high concentration of developer interest around AI coding agent extensions.",
+      "why_interesting_today": "AI coding assistants are increasingly utilizing custom instructions and skill sets; capturing a prominent engineer's raw `.agents` directory provides an immediate template for advanced agent workflows.",
+      "why_developers_should_care": "It offers practical, battle-tested patterns for structuring prompts and skills that improve how AI models interact with real-world codebases.",
+      "momentum": "Extremely strong daily star and fork growth, indicating high social traction.",
+      "novelty": "High novelty in capturing the emerging pattern of dotfile-driven agent configurations.",
       "deep_analysis": {
-        "name": "firecrawl/firecrawl",
-        "headline_hook": "Firecrawl transforms entire websites and dynamic web apps into clean Markdown and structured JSON tailored for LLM agents, solving the core data ingestion bottleneck in modern AI development.",
-        "core_functionality": "Firecrawl acts as specialized knowledge infrastructure for AI agents by scraping, crawling, mapping, searching, and interacting with the web. It handles JavaScript-heavy pages, bypasses anti-scraping complexity, and outputs pristine Markdown or validated schema-driven JSON to drastically reduce token usage and parsing overhead for large language models.",
+        "name": "mattpocock/skills",
+        "headline_hook": "Stop vibe coding and bring engineering rigor back to your AI workflows with Matt Pocock's composable agent skills.",
+        "core_functionality": "The project solves the common failure modes of AI coding assistants—such as requirement misalignment, excessive verbosity, brittle code, and architectural entropy—by introducing small, composable, and adaptable instructions and skill sets for agents like Claude Code, Codex, and GitHub Copilot.",
         "key_features": [
-          "Clean LLM-Ready Extraction: Instantly converts complex, JavaScript-heavy web pages into structured JSON or clean Markdown optimized for low token consumption.",
-          "Interactive Agent Web Operations: Allows agents to programmatically scrape, click, navigate, and execute prompts against live pages via an advanced interact API.",
-          "Autonomous Agentic Search: Combines prompt-driven discovery with web crawling to locate hard-to-find data and structured entities without needing hardcoded URLs.",
-          "Comprehensive Ecosystem & SDKs: Offers seamless integration via Python, Node.js, cURL, a CLI, local binaries, Model Context Protocol (MCP) servers, and self-hosted server deployments."
+          "Grilling sessions via grill-me and grill-with-docs that force agents to ask deep clarifying questions before writing code, eliminating alignment gaps.",
+          "Shared domain-specific language generation that helps agents decode project jargon and minimize token waste.",
+          "Strict test-driven development and disciplined bug diagnosis loops that enforce red-green-refactor workflows.",
+          "Automated codebase architecture surveys that identify software entropy and structural deepening opportunities."
         ],
-        "target_audience": "AI Engineers, LLM application developers, and backend developers building autonomous agents, RAG pipelines, or large-scale data ingestion engines.",
-        "practical_developer_value": "Developers building AI-powered assistants or automated market intelligence tools can bypass the immense boilerplate of headless browser management, custom BeautifulSoup parsers, and dynamic DOM rendering. With a single SDK call or CLI command, developers can feed live web knowledge directly into their LLM agents, ensuring reliable data extraction from any website.",
+        "target_audience": "Software developers and engineers who actively use AI coding assistants and want structured, maintainable control over agent behavior rather than relying on fully automated black-box workflows.",
+        "practical_developer_value": "Developers can install these skills to dramatically improve the quality and maintainability of AI-generated code. Instead of accepting generic, verbose, or buggy outputs, engineers can use these repeatable workflows to establish shared team language, enforce TDD loops, and prevent codebases from devolving into unmaintainable balls of mud.",
         "suggested_use_cases": [
-          "Building real-time RAG applications that index dynamic documentation sites and web portals automatically into clean Markdown.",
-          "Creating autonomous market research or competitor monitoring agents that search the web, extract structured pricing schemas, and summarize changes."
+          "Aligning an AI agent with project goals and technical constraints through interactive grilling sessions before starting a major feature.",
+          "Regularly auditing a repository for architectural decay and refactoring opportunities using automated codebase survey skills."
         ]
       }
     },
     {
       "rank": 2,
-      "name": "wrong-nebula/forma",
-      "score": 93,
-      "reason": "A cutting-edge, ultra-lightweight (1.2MB) pure-Rust rewrite of headless Blender built specifically for AI agents, featuring 3D B-rep modeling and an MCP server.",
-      "why_interesting_today": "It bridges generative AI and 3D design pipelines, allowing LLM agents to programmatically generate and manipulate precise CAD models and 3D assets.",
-      "why_developers_should_care": "Traditional 3D software is notoriously heavy and unscriptable for automated agents; Forma provides a fast, memory-safe, headless alternative with native Model Context Protocol support.",
-      "momentum": "Rapidly catching attention as a specialized tool for the next wave of agent-driven engineering and design workflows.",
-      "novelty": "Extremely high novelty—combining a 3D boundary representation (B-rep) engine with MCP for AI agent integration is a pioneering concept.",
+      "name": "luka0x12/Lyra",
+      "score": 92,
+      "reason": "An impressive open-source implementation of training a custom 326M-parameter Transformer completely from scratch on modest consumer hardware.",
+      "why_interesting_today": "Democratizes the full LLM lifecycle—from pretraining on 6.4B tokens to SFT and inference—proving what can be achieved with a single RTX 3060 Ti.",
+      "why_developers_should_care": "Provides engineers with a transparent, highly accessible reference pipeline for understanding and executing small language model training without massive cloud infrastructure.",
+      "momentum": "Solid baseline interest for a specialized machine learning repository with high technical depth.",
+      "novelty": "Very high novelty regarding localized, consumer-hardware LLM training pipelines.",
       "deep_analysis": {
-        "name": "wrong-nebula/forma",
-        "headline_hook": "Forma replaces the bulky 953MB headless Blender desktop stack with an ultra-lightweight, pure-Rust 3D polyhedral modeling engine built specifically for AI agents.",
-        "core_functionality": "Forma solves the problem of resource-heavy, brittle 3D asset generation workflows traditionally handled by scripting headless desktop applications like Blender. By providing a compact, declarative pipe language, strict manifold CSG booleans, and a Model Context Protocol (MCP) server in a single tiny binary, it allows LLM agents to programmatically generate, inspect, and export precise 3D CAD models and assets reliably with drastically lower token usage and resource overhead.",
+        "name": "luka0x12/Lyra",
+        "headline_hook": "A complete 326M-parameter Transformer pre-trained from scratch on 6.4B tokens using just a single RTX 3060 Ti, proving that the full LLM lifecycle is accessible on consumer hardware.",
+        "core_functionality": "Democratizes the end-to-end LLM lifecycle by providing a fully functional, production-ready codebase and weights for training, fine-tuning, and running a custom 326M-parameter decoder-only Transformer entirely on modest consumer hardware.",
         "key_features": [
-          "Declarative Forma-Pipe Language: Chains primitives and operations cleanly using semantic edge and face selectors instead of fragile integer vertex indices.",
-          "Built-in MCP Server and Multi-Format Export: Offers a low-token MCP implementation alongside high-speed imports and exports for GLB, OBJ, STL, 3MF, STEP, and SVG formats.",
-          "Zero-GPU Studio Renderer and Diagnostics: Generates branchless SSAO-lite 4-view PNG previews and vector blueprints natively without requiring a GPU.",
-          "Extreme Resource Efficiency: Delivers cold-start evaluations and exports up to 89 times faster than stock Blender while consuming a fraction of the memory footprint and binary size."
+          "Custom Transformer architecture incorporating modern efficiencies like RMSNorm, SwiGLU, QK-norm, and residual scaling.",
+          "Crash-safe data streaming pipeline featuring zero-copy memmap and crash-resilient checkpointing to handle long-running local pretraining.",
+          "Targeted Supervised Fine-Tuning (SFT) implementation utilizing length-bucketed batches and assistant-only loss masking.",
+          "Ollama-style terminal chat interface equipped with live context gauges and one-shot base model text continuation."
         ],
-        "target_audience": "AI engineers, full-stack developers building generative design tools, robotics software developers, and platform engineers deploying autonomous agent workloads to edge or serverless environments.",
-        "practical_developer_value": "Developers can integrate Forma into cloud functions, edge runtimes, or agent sandboxes to enable reliable, programmatic 3D model generation without managing heavy desktop application binaries, complex python bridge scripts, or expensive GPU infrastructure.",
+        "target_audience": "AI researchers, machine learning engineers, and hobbyist developers interested in understanding the end-to-end mechanics of LLM pretraining, architecture design, and constrained-hardware optimization.",
+        "practical_developer_value": "Provides a transparent, blueprint implementation that demystifies how to build, debug, and train a language model from scratch without relying on massive cloud clusters. Developers can study the architecture, learn how to handle hardware constraints like CUDAGraph collisions and VRAM management, and adapt the codebase for custom local domain-specific models.",
         "suggested_use_cases": [
-          "Empowering LLM agents to autonomously design, validate, and export 3D-printable parts or game assets via MCP integration.",
-          "Running serverless 3D model generation and blueprint rendering pipelines on Cloudflare Workers or AWS Lambda."
+          "Experimenting with custom tokenization, data mixtures, and pretraining schedules on local consumer GPUs.",
+          "Fine-tuning smaller open-source style models for specialized domain tasks using custom instruction datasets."
         ]
       }
     },
     {
       "rank": 3,
-      "name": "sherwinvishesh/clara",
-      "score": 90,
-      "reason": "Clara introduces a novel project management paradigm where agile boards live as Markdown files inside repositories, controllable via CLI, web UI, and MCP for coding agents.",
-      "why_interesting_today": "With developers increasingly deploying coding agents (like Claude Code and custom assistants), traditional project management tools (Jira, Linear) suffer from a context gap.",
-      "why_developers_should_care": "It keeps issue tracking tightly coupled to the git repository and lets your AI coding agents read, update, and understand tasks natively through the Model Context Protocol.",
-      "momentum": "Solid early adoption and strong developer chatter as teams experiment with agent-first workflows.",
-      "novelty": "High novelty in merging repository-native Markdown tracking with AI agent task execution.",
+      "name": "finiteloop/truss",
+      "score": 89,
+      "reason": "A pioneering programming language specifically engineered from the ground up for agent-written software.",
+      "why_interesting_today": "As code generation shifts from human-typed scripts to AI-generated systems, traditional syntax optimized for humans may become a bottleneck. Truss explores a new paradigm.",
+      "why_developers_should_care": "It points toward the future of software architecture, where syntax and semantics are designed for LLM parsing efficiency and correctness rather than human readability alone.",
+      "momentum": "Steady early-stage momentum as the concept gains traction across developer communities.",
+      "novelty": "Exceptionally high novelty as one of the first languages targeting AI agents as primary authors.",
       "deep_analysis": {
-        "name": "sherwinvishesh/clara",
-        "headline_hook": "Clara bridges the context gap for coding agents by turning agile boards into Markdown files inside your repository, controllable via CLI, web UI, and Model Context Protocol.",
-        "core_functionality": "Clara solves the project management context gap between human teams and autonomous coding agents by keeping agile boards as Markdown files directly within the repository. It eliminates external servers, databases, and accounts, providing a unified interface through the command line, a local web board, and Model Context Protocol (MCP) tools.",
+        "name": "finiteloop/truss",
+        "headline_hook": "Truss is a pioneering programming language engineered from the ground up for agent-written software, trading human authoring convenience for provable correctness and enduring performance.",
+        "core_functionality": "Truss solves the challenge of reliability and verification in AI-generated software. Traditional languages optimize for human ergonomics, making them prone to bugs when written at scale by AI agents. Truss shifts the verification burden to author-time by using formal contracts and side-by-side mathematical proofs, allowing complex software to be automatically generated, independently verified, and securely linked without re-running heavy proof generation.",
         "key_features": [
-          "19 MCP tools enabling coding agents to independently find ready tickets, claim them, read context, ask questions, and hand work in for review.",
-          "Git worktree isolation allowing each agent to work tickets on a dedicated branch with mandatory project checks before human review.",
-          "A self-updating second brain that links notes, tickets, sprints, labels, project documents, and code files into a single navigable graph.",
-          "Zero external dependencies, running entirely locally with no telemetry, servers, or cloud accounts required."
+          "Contract-based architecture where packages declare strict inputs, outputs, memory access, state changes, and termination conditions.",
+          "Decoupled providers and proofs, allowing implementers to generate a package.proof file once so downstream users can validate conformance instantly.",
+          "Comprehensive formal verification baked into core operations, covering edge cases like buffer overflows, parser boundaries, and memory buffer safety.",
+          "Advanced compiler tooling with built-in commands for proof generation, updating, checking, and independent verification."
         ],
-        "target_audience": "AI engineers, full-stack developers, and solo founders who frequently utilize coding agents like Claude Code, Cursor, or Copilot for software development.",
-        "practical_developer_value": "Developers working with AI coding assistants often struggle with lost context between chat sessions and traditional external project tools like Jira or Linear. Clara embeds project management directly into the repository structure alongside the source code, giving AI agents native memory and guardrails. Developers can spin up automated workflows, orchestrate autonomous ticket resolution in isolated git worktrees, and maintain a historical project knowledge base that persists across chat sessions.",
+        "target_audience": "AI engineers, systems architects, and software developers building autonomous agent coding systems or high-assurance, secure software infrastructure.",
+        "practical_developer_value": "Developers working with AI code generation tools often struggle with silent bugs, security holes, and lack of correctness guarantees. Truss provides a framework where AI agents spend tokens at authoring time to generate mathematically verifiable code. Developers can safely integrate these packages into production systems, knowing the underlying contracts and proofs have been pre-validated for safety and performance.",
         "suggested_use_cases": [
-          "Orchestrating background coding agent swarms to automatically process backlog tickets, run test suites, and open pull requests.",
-          "Maintaining a local, zero-config project management board and searchable second-brain documentation wiki for offline or security-sensitive codebases."
+          "Building high-assurance, secure networking and parsing modules generated entirely by AI coding agents.",
+          "Developing modular software libraries where AI agents author and prove complex data structures that downstream consumers can safely bind to without manual auditing."
         ]
       }
     },
     {
       "rank": 4,
-      "name": "antfu/img-auto-parallax",
-      "score": 88,
-      "reason": "A drop-in WebComponent created by a prominent community leader that brings static photos to life with depth and parallax effects using WebGPU/WebGL.",
-      "why_interesting_today": "Leveraging modern browser capabilities (WebGPU) for client-side depth estimation and rendering without heavy server-side dependencies is a rising frontend trend.",
-      "why_developers_should_care": "It allows developers to enhance user interfaces and photo galleries effortlessly with a single HTML tag, offering smooth, device-native interactive animations.",
-      "momentum": "Strong organic interest and rapid initial star velocity following its recent release.",
-      "novelty": "High novelty in packaging client-side depth and parallax effects into a frictionless, zero-config WebComponent.",
+      "name": "mxhm11cr/WSM",
+      "score": 85,
+      "reason": "Exceptional viral star momentum (>1,000 star growth) for a Windows desktop utility bridging cross-platform application execution.",
+      "why_interesting_today": "Enables running macOS applications natively on Windows desktops via a background runtime and integrated app windows, breaking traditional OS barriers.",
+      "why_developers_should_care": "Showcases complex systems programming in C++ involving runtime virtualization and window management across heterogeneous operating systems.",
+      "momentum": "Viral surge in stars and forks over a very short lifespan.",
+      "novelty": "High novelty for cross-platform desktop integration layers.",
       "deep_analysis": {
-        "name": "antfu/img-auto-parallax",
-        "headline_hook": "Transform static images into immersive, depth-mapped parallax experiences entirely on-device using WebGPU and a drop-in WebComponent.",
-        "core_functionality": "The project solves the complexity of adding rich 2.5D depth, motion-driven parallax, and depth-of-field effects to static website photos. It encapsulates client-side depth estimation and rendering into a simple HTML custom element that acts as a drop-in replacement for standard image tags.",
+        "name": "mxhm11cr/WSM",
+        "headline_hook": "WSM brings macOS applications natively to Windows desktops by running a virtualized background runtime that isolates and projects apps into dedicated Windows taskbar windows.",
+        "core_functionality": "WSM solves the cross-platform application barrier for Windows users who need access to macOS-exclusive software. Instead of forcing users to navigate a bulky, full-screen virtual machine interface, it operates a background virtualized macOS runtime and uses a custom compositor to stream and render individual macOS application windows natively onto the Windows desktop, complete with taskbar integration.",
         "key_features": [
-          "Drop-in WebComponent architecture that requires minimal boilerplate—just register the component and replace standard img tags.",
-          "On-device depth estimation powered by WebGPU, eliminating the need for heavy server-side processing pipelines.",
-          "Graceful fallback handling that supports WebGL via precompiled depth maps and falls back to standard images or scroll-based triggers on unsupported devices.",
-          "Interactive motion and scroll support, utilizing device gyroscopes on mobile and scroll position on desktop to drive realistic parallax movement."
+          "Individual app window composition that maps macOS app frames directly to native Windows taskbar icons and controls.",
+          "Hardware-accelerated virtual GPU integration exposing Metal support to the underlying macOS runtime for smoother application rendering.",
+          "Deep desktop integration including shared system clipboards, keyboard mapping, Start menu shortcuts, and direct host drive mounting.",
+          "An intelligent background lifecycle management system that can pause the macOS runtime when idle and rapidly resume it upon user request."
         ],
-        "target_audience": "Frontend developers, UI/UX engineers, and creative technologists looking to build immersive web experiences without complex graphics programming.",
-        "practical_developer_value": "Developers save significant time by avoiding the manual setup of Three.js or custom WebGL shaders for depth effects. It allows them to inject modern, high-end visual polish into marketing pages, portfolios, and blogs with a single HTML tag while keeping compute entirely client-side.",
+        "target_audience": "Full-stack and cross-platform software developers, Windows power users, and multi-platform QA engineers who require access to macOS-native tools without switching physical hardware.",
+        "practical_developer_value": "Developers working in mixed-OS environments can test macOS-specific builds, check browser rendering engines, or run platform-specific developer utilities directly on their primary Windows machine. It eliminates the friction of maintaining a dual-boot setup or a separate Mac device solely for light macOS application workflows.",
         "suggested_use_cases": [
-          "Enhancing photography portfolios and digital art galleries with immersive depth-of-field effects.",
-          "Creating high-impact hero sections and landing page banners that react dynamically to user scrolling and device tilting."
+          "Testing and debugging web applications inside macOS Safari directly from a Windows development workstation.",
+          "Running macOS-exclusive productivity tools and utilities side-by-side with native Windows IDEs and terminal applications."
         ]
       }
     },
     {
       "rank": 5,
-      "name": "anthropics/skills",
-      "score": 85,
-      "reason": "The official public repository for Anthropic's Agent Skills, providing foundational specifications and templates for extending agent capabilities.",
-      "why_interesting_today": "As agentic architectures standardize around modular skills and tool-use definitions, authoritative repositories like this become blueprint standards for the industry.",
-      "why_developers_should_care": "It offers official best practices, patterns, and reusable code for building robust agent skills that integrate seamlessly with modern LLMs.",
-      "momentum": "Sustained high momentum (396 star growth) reflecting the massive industry-wide focus on AI agent extensibility.",
-      "novelty": "Moderate-to-high novelty as a leading reference implementation for agent ecosystem interoperability.",
+      "name": "DEEIX-AI/cpui",
+      "score": 82,
+      "reason": "A fresh take on UI frameworks, delivering native desktop applications written in Rust and rendered entirely on the CPU.",
+      "why_interesting_today": "Challenges the heavy GPU/browser dependency of modern desktop frameworks (like Electron or heavy GPU-accelerated toolkits) by focusing on efficient CPU rendering.",
+      "why_developers_should_care": "Offers Rust developers an immediate-mode GUI framework that can run smoothly in constrained resource environments without relying on complex GPU drivers.",
+      "momentum": "Healthy early traction with strong engagement for a low-level systems UI library.",
+      "novelty": "High novelty in reversing the trend toward heavy GPU-bound desktop application rendering.",
       "deep_analysis": {
-        "name": "anthropics/skills",
-        "headline_hook": "Anthropic's official repository provides foundational templates and specifications for building modular, file-based skills that dynamically extend Claude's agentic capabilities.",
-        "core_functionality": "This project solves the challenge of modularizing and standardizing agent instructions, scripts, and resources. It allows AI models to dynamically load specialized packages of instructions to execute complex workflows in a repeatable way, bridging the gap between general-purpose LLMs and domain-specific enterprise requirements.",
+        "name": "DEEIX-AI/cpui",
+        "headline_hook": "Tired of Electron bloat? CPUI is a native Rust UI framework that renders entirely on the CPU, using just 27MB of RAM and launching in under 100ms.",
+        "core_functionality": "CPUI is a native desktop and mobile user interface framework written in Rust that bypasses the GPU and heavy browser runtimes completely. It provides an immediate-mode API and over 40 built-in widgets, rendering directly via the CPU to deliver ultra-lightweight, high-performance native applications.",
         "key_features": [
-          "Self-contained skill folders structured around a SKILL.md file with simple YAML frontmatter and markdown instructions.",
-          "Native integration pathways for Claude Code via plugin marketplaces, Claude.ai, and the Claude API.",
-          "Open source production-grade reference implementations for complex document manipulation including DOCX, PDF, PPTX, and XLSX generation and editing.",
-          "An open Agent Skills specification hosted at agentskills.io establishing a modular standard for agent architectures."
+          "Pure CPU rendering with zero GPU dependency, resulting in an idle 800x600 window consuming only 27 MB of memory and drawing a full frame in roughly 0.1 ms.",
+          "Immediate-mode paradigm where the UI is a direct function of application state, removing the need for manual data synchronization or complex state management boilerplate.",
+          "Comprehensive widget catalog featuring over 40 native UI components including virtualized lists, sortable tables, trees, and color pickers.",
+          "Cross-platform out-of-the-box support leveraging native OS interfaces for input methods, clipboards, file dialogs, and accessibility."
         ],
-        "target_audience": "AI engineers, LLM application developers, and software architects building advanced agentic workflows and tool-use systems.",
-        "practical_developer_value": "Developers can use this repository as a blueprint for designing custom agent plugins rather than hardcoding complex system prompts. By structuring proprietary workflows, brand guidelines, or tool integrations into isolated skill packages, teams can version-control, share, and dynamically invoke specialized capabilities across multiple Claude interfaces and API calls.",
+        "target_audience": "Rust developers, systems engineers, and desktop software architects looking to build lightning-fast, resource-efficient native applications without the heavy overhead of Electron or GPU-accelerated toolkits.",
+        "practical_developer_value": "Developers can dramatically reduce binary sizes, lower memory consumption, and eliminate startup lag when building desktop utilities. The immediate-mode design combined with chained styling methods makes UI construction exceptionally fast and intuitive, letting teams ship native software that feels instantly responsive even on constrained hardware.",
         "suggested_use_cases": [
-          "Building automated document generation pipelines that leverage official DOCX and PDF manipulation patterns.",
-          "Extending Claude Code with internal company workflows, custom testing suites, and proprietary SDK documentation as installable plugins."
+          "Building lightweight developer toolings, CLI companion apps, and system monitors that must consume minimal memory and CPU resources.",
+          "Developing high-performance desktop dashboards or data-heavy applications requiring smooth rendering of massive lists and tables."
         ]
       }
     }

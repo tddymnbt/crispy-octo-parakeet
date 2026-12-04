@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "mattpocock/skills",
+      "score": 96,
+      "reason": "Exceptional star momentum with over 900 new stars and a high concentration of developer interest around AI coding agent extensions.",
+      "why_interesting_today": "AI coding assistants are increasingly utilizing custom instructions and skill sets; capturing a prominent engineer's raw `.agents` directory provides an immediate template for advanced agent workflows.",
+      "why_developers_should_care": "It offers practical, battle-tested patterns for structuring prompts and skills that improve how AI models interact with real-world codebases.",
+      "momentum": "Extremely strong daily star and fork growth, indicating high social traction.",
+      "novelty": "High novelty in capturing the emerging pattern of dotfile-driven agent configurations."
+    },
+    {
+      "rank": 2,
+      "name": "luka0x12/Lyra",
+      "score": 92,
+      "reason": "An impressive open-source implementation of training a custom 326M-parameter Transformer completely from scratch on modest consumer hardware.",
+      "why_interesting_today": "Democratizes the full LLM lifecycle—from pretraining on 6.4B tokens to SFT and inference—proving what can be achieved with a single RTX 3060 Ti.",
+      "why_developers_should_care": "Provides engineers with a transparent, highly accessible reference pipeline for understanding and executing small language model training without massive cloud infrastructure.",
+      "momentum": "Solid baseline interest for a specialized machine learning repository with high technical depth.",
+      "novelty": "Very high novelty regarding localized, consumer-hardware LLM training pipelines."
+    },
+    {
+      "rank": 3,
+      "name": "finiteloop/truss",
+      "score": 89,
+      "reason": "A pioneering programming language specifically engineered from the ground up for agent-written software.",
+      "why_interesting_today": "As code generation shifts from human-typed scripts to AI-generated systems, traditional syntax optimized for humans may become a bottleneck. Truss explores a new paradigm.",
+      "why_developers_should_care": "It points toward the future of software architecture, where syntax and semantics are designed for LLM parsing efficiency and correctness rather than human readability alone.",
+      "momentum": "Steady early-stage momentum as the concept gains traction across developer communities.",
+      "novelty": "Exceptionally high novelty as one of the first languages targeting AI agents as primary authors."
+    },
+    {
+      "rank": 4,
+      "name": "mxhm11cr/WSM",
+      "score": 85,
+      "reason": "Exceptional viral star momentum (>1,000 star growth) for a Windows desktop utility bridging cross-platform application execution.",
+      "why_interesting_today": "Enables running macOS applications natively on Windows desktops via a background runtime and integrated app windows, breaking traditional OS barriers.",
+      "why_developers_should_care": "Showcases complex systems programming in C++ involving runtime virtualization and window management across heterogeneous operating systems.",
+      "momentum": "Viral surge in stars and forks over a very short lifespan.",
+      "novelty": "High novelty for cross-platform desktop integration layers."
+    },
+    {
+      "rank": 5,
+      "name": "DEEIX-AI/cpui",
+      "score": 82,
+      "reason": "A fresh take on UI frameworks, delivering native desktop applications written in Rust and rendered entirely on the CPU.",
+      "why_interesting_today": "Challenges the heavy GPU/browser dependency of modern desktop frameworks (like Electron or heavy GPU-accelerated toolkits) by focusing on efficient CPU rendering.",
+      "why_developers_should_care": "Offers Rust developers an immediate-mode GUI framework that can run smoothly in constrained resource environments without relying on complex GPU drivers.",
+      "momentum": "Healthy early traction with strong engagement for a low-level systems UI library.",
+      "novelty": "High novelty in reversing the trend toward heavy GPU-bound desktop application rendering."
+    }
+  ]
+}
