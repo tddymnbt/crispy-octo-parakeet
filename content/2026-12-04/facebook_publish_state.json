@@ -26,8 +26,8 @@
       "caption": "Tired of your AI coding assistant losing context between sessions because your project management lives trapped in Jira or Linear? 🤖📉\n\nMeet Clara—the tool that bridges the context gap for coding agents by turning your agile boards into Markdown files stored directly inside your repository. No external servers, no databases, no cloud accounts, and zero telemetry. Just pure, local control controllable via CLI, a local web UI, and Model Context Protocol (MCP). 🚀\n\nHere is why AI engineers and full-stack devs are adding Clara to their stacks:\n\n🧠 Self-Updating Second Brain: Links notes, tickets, sprints, labels, docs, and code files into a single navigable graph that persists across chat sessions.\n🛠️ 19 Native MCP Tools: Enables coding agents like Claude Code, Cursor, or Copilot to independently find ready tickets, claim them, read context, ask questions, and hand work in for review.\n🌿 Git Worktree Isolation: Lets each agent work tickets on a dedicated branch with mandatory project checks before human review.\n🔒 100% Local & Private: Runs entirely on your machine with zero external dependencies.\n\nImagine orchestrating background coding agent swarms to automatically process backlog tickets, run test suites, and open PRs—all while maintaining a zero-config local project board and searchable wiki. \n\nReady to give your AI coding agent native memory and guardrails? \n\n👉 Check it out on GitHub: https://github.com/sherwinvishesh/clara\n\nDrop a comment below and tell us how you currently manage context for your AI coding workflows! 👇\n\n#AI #CodingAgents #SoftwareEngineering #DeveloperTools #OpenSource #ClaudeCode #Cursor #MachineLearning",
       "image_file": "3_sherwinvishesh_clara.png",
       "photo_id": "122135895195476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122135959923476221",
+      "published_at": "2026-12-04T15:00:39.545053+08:00"
     },
     {
       "rank": 4,
