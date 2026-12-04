@@ -17,8 +17,8 @@
       "caption": "Tired of spinning up a bloated 953MB headless Blender stack just to let your AI agents generate 3D assets? \n\nMeet Forma: an ultra-lightweight, pure-Rust 3D polyhedral modeling engine built specifically for AI agents. 🚀\n\nTraditional generative 3D workflows rely on scripting brittle desktop applications, leading to massive resource overhead, fragile vertex index bugs, and sky-high token usage. \n\nForma replaces all of that with a tiny single binary designed for precision, speed, and autonomous reliability. \n\nKey Features:\n• Declarative Forma-Pipe Language: Chain primitives cleanly using semantic edge and face selectors instead of fragile integer vertex indices.\n• Built-in MCP Server & Multi-Format Export: Native Model Context Protocol implementation with high-speed support for GLB, OBJ, STL, 3MF, STEP, and SVG.\n• Zero-GPU Studio Renderer: Generate branchless SSAO-lite 4-view PNG previews and vector blueprints natively without needing a GPU.\n• Extreme Efficiency: Cold-start evaluations and exports run up to 89x faster than stock Blender while using a fraction of the memory.\n\nWhether you are building autonomous generative design tools, robotics pipelines, or running serverless 3D generation on AWS Lambda, Forma gives your LLMs the lightweight engine they need.\n\nCheck out the repo and drop a star to support pure-Rust 3D tooling:\nhttps://github.com/wrong-nebula/forma\n\nHow are you currently handling 3D asset generation in your AI pipelines? Let us know in the comments below! 👇\n\n#AI #RustLang #3DModeling #MachineLearning #SoftwareEngineering #OpenSource",
       "image_file": "2_wrong-nebula_forma.png",
       "photo_id": "122135895153476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122135928279476221",
+      "published_at": "2026-12-04T11:00:43.626947+08:00"
     },
     {
       "rank": 3,
