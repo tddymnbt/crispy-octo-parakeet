@@ -35,8 +35,8 @@
       "caption": "Want to turn flat, static website photos into stunning 2.5D depth-mapped experiences without writing hundreds of lines of complex WebGL shaders? \n\nMeet antfu/img-auto-parallax, the open-source toolkit that brings immersive, motion-driven parallax effects directly to your web projects. \n\nBuilding modern, high-end visual polish usually means wrestling with heavy server-side processing or complex Three.js setups. This project solves that by encapsulating client-side depth estimation and rendering into a simple HTML custom element that acts as a drop-in replacement for your standard image tags. \n\nHere is why frontend engineers and creative technologists are loving it:\n- Drop-In WebComponent: Minimal boilerplate required. Just register the component and swap out your standard img tags.\n- On-Device WebGPU Power: Real-time depth estimation runs right in the browser, completely eliminating the need for server-side processing pipelines.\n- Smart Fallbacks: Seamlessly supports WebGL via precompiled depth maps, and gracefully falls back to standard images or scroll triggers on unsupported devices.\n- Interactive Motion: Utilize device gyroscopes on mobile and scroll position on desktop to drive realistic, responsive parallax movement.\n\nWhether you are building high-impact landing page hero sections, photography portfolios, or digital art galleries, this lets you add serious visual engagement while keeping all compute entirely client-side.\n\nCheck out the repository and give it a star:\nhttps://github.com/antfu/img-auto-parallax\n\nDrop a comment below: Are you using WebGPU in your projects yet, or sticking to WebGL for now? Let us discuss!\n\n#WebDevelopment #WebGPU #Frontend #OpenSource #UIUX #WebComponents #JavaScript",
       "image_file": "4_antfu_img-auto-parallax.png",
       "photo_id": "122135895237476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122135993661476221",
+      "published_at": "2026-12-04T19:00:41.649274+08:00"
     },
     {
       "rank": 5,
