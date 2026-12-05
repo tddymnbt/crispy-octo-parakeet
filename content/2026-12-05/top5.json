@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "seeARMS/keystone",
+      "score": 94,
+      "reason": "Keystone brings open-source virtual AI keys and local model search capabilities to UniFi Protect NVR setups, bridging the gap between home surveillance and local AI processing.",
+      "why_interesting_today": "Self-hosted local AI camera workflows are gaining massive traction as users seek privacy-first alternatives to commercial cloud NVR offerings.",
+      "why_developers_should_care": "It integrates smoothly with Home Assistant, Ollama, and pgvector, providing a modular blueprint for adding local computer vision and plain-English search to existing home security setups.",
+      "momentum": "Strong organic interest and consistent activity for a freshly launched project in the home automation and local AI space.",
+      "novelty": "Combines local LLMs, vector search, and UniFi Protect streams into an open-source virtual AI key system."
+    },
+    {
+      "rank": 2,
+      "name": "NebuSec/ArtexPot",
+      "score": 91,
+      "reason": "ArtexPot flips standard cybersecurity defense on its head by implementing honeypots designed to actively counter and hack back automated hacking agents.",
+      "why_interesting_today": "With the rise of autonomous AI-driven penetration testing and malicious scanning agents, active defense strategies are becoming critically relevant.",
+      "why_developers_should_care": "Security engineers and developers studying threat intelligence gain a fascinating look into aggressive defensive architectures and counter-offensive security concepts.",
+      "momentum": "Rapidly accumulating stars and forks as cybersecurity researchers test and review its counter-agent mechanics.",
+      "novelty": "Shifts honeypot design from passive logging to active countermeasures directed at autonomous attacker frameworks."
+    },
+    {
+      "rank": 3,
+      "name": "openai/mcpfs",
+      "score": 88,
+      "reason": "Official Model Context Protocol (MCP) filesystem tools released by OpenAI, streamlining how LLMs interact with local filesystems in a standardized manner.",
+      "why_interesting_today": "The Model Context Protocol ecosystem is experiencing explosive expansion as the standard glue layer connecting AI agents to developer environments.",
+      "why_developers_should_care": "Provides a clean, official reference implementation for secure and structured filesystem access within AI agent workflows.",
+      "momentum": "High developer attention and immediate ecosystem integration out of the gate.",
+      "novelty": "Represents official tooling standardizing context provisioning for file-based agent tasks."
+    },
+    {
+      "rank": 4,
+      "name": "yt-dlp/yt-dlp",
+      "score": 85,
+      "reason": "A powerhouse media extraction tool that continues to maintain exceptional momentum and continuous updates to handle constant web changes.",
+      "why_interesting_today": "Consistently ranks among the highest velocity utility tools on GitHub due to relentless maintenance and a massive feature set.",
+      "why_developers_should_care": "Serves as an exemplar of robust Python CLI engineering, complex web scraping resilience, and community-driven maintenance.",
+      "momentum": "Sustained high star growth and frequent commits reflecting active utility.",
+      "novelty": "Continues to pioneer edge-case video extraction and sponsor-blocking features far beyond its predecessor."
+    },
+    {
+      "rank": 5,
+      "name": "Futureppo/fuck_baidunetdisk",
+      "score": 82,
+      "reason": "A high-velocity Go-based utility targeting cloud storage bandwidth throttles, drawing significant developer fascination for its reverse-engineered protocol approach.",
+      "why_interesting_today": "High interest among regional developer communities dealing with proprietary cloud client speed limitations.",
+      "why_developers_should_care": "Demonstrates advanced API reverse engineering and network traffic manipulation techniques implemented efficiently in Go.",
+      "momentum": "Strong, sudden star growth and high fork counts highlighting immediate practical utility among end-users.",
+      "novelty": "Cleverly bypasses artificial cloud client bottlenecks through efficient protocol handling."
+    }
+  ]
+}

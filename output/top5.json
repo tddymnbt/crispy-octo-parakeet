@@ -2,53 +2,53 @@
   "top_repositories": [
     {
       "rank": 1,
-      "name": "mattpocock/skills",
-      "score": 96,
-      "reason": "Exceptional star momentum with over 900 new stars and a high concentration of developer interest around AI coding agent extensions.",
-      "why_interesting_today": "AI coding assistants are increasingly utilizing custom instructions and skill sets; capturing a prominent engineer's raw `.agents` directory provides an immediate template for advanced agent workflows.",
-      "why_developers_should_care": "It offers practical, battle-tested patterns for structuring prompts and skills that improve how AI models interact with real-world codebases.",
-      "momentum": "Extremely strong daily star and fork growth, indicating high social traction.",
-      "novelty": "High novelty in capturing the emerging pattern of dotfile-driven agent configurations."
+      "name": "seeARMS/keystone",
+      "score": 94,
+      "reason": "Keystone brings open-source virtual AI keys and local model search capabilities to UniFi Protect NVR setups, bridging the gap between home surveillance and local AI processing.",
+      "why_interesting_today": "Self-hosted local AI camera workflows are gaining massive traction as users seek privacy-first alternatives to commercial cloud NVR offerings.",
+      "why_developers_should_care": "It integrates smoothly with Home Assistant, Ollama, and pgvector, providing a modular blueprint for adding local computer vision and plain-English search to existing home security setups.",
+      "momentum": "Strong organic interest and consistent activity for a freshly launched project in the home automation and local AI space.",
+      "novelty": "Combines local LLMs, vector search, and UniFi Protect streams into an open-source virtual AI key system."
     },
     {
       "rank": 2,
-      "name": "luka0x12/Lyra",
-      "score": 92,
-      "reason": "An impressive open-source implementation of training a custom 326M-parameter Transformer completely from scratch on modest consumer hardware.",
-      "why_interesting_today": "Democratizes the full LLM lifecycle—from pretraining on 6.4B tokens to SFT and inference—proving what can be achieved with a single RTX 3060 Ti.",
-      "why_developers_should_care": "Provides engineers with a transparent, highly accessible reference pipeline for understanding and executing small language model training without massive cloud infrastructure.",
-      "momentum": "Solid baseline interest for a specialized machine learning repository with high technical depth.",
-      "novelty": "Very high novelty regarding localized, consumer-hardware LLM training pipelines."
+      "name": "NebuSec/ArtexPot",
+      "score": 91,
+      "reason": "ArtexPot flips standard cybersecurity defense on its head by implementing honeypots designed to actively counter and hack back automated hacking agents.",
+      "why_interesting_today": "With the rise of autonomous AI-driven penetration testing and malicious scanning agents, active defense strategies are becoming critically relevant.",
+      "why_developers_should_care": "Security engineers and developers studying threat intelligence gain a fascinating look into aggressive defensive architectures and counter-offensive security concepts.",
+      "momentum": "Rapidly accumulating stars and forks as cybersecurity researchers test and review its counter-agent mechanics.",
+      "novelty": "Shifts honeypot design from passive logging to active countermeasures directed at autonomous attacker frameworks."
     },
     {
       "rank": 3,
-      "name": "finiteloop/truss",
-      "score": 89,
-      "reason": "A pioneering programming language specifically engineered from the ground up for agent-written software.",
-      "why_interesting_today": "As code generation shifts from human-typed scripts to AI-generated systems, traditional syntax optimized for humans may become a bottleneck. Truss explores a new paradigm.",
-      "why_developers_should_care": "It points toward the future of software architecture, where syntax and semantics are designed for LLM parsing efficiency and correctness rather than human readability alone.",
-      "momentum": "Steady early-stage momentum as the concept gains traction across developer communities.",
-      "novelty": "Exceptionally high novelty as one of the first languages targeting AI agents as primary authors."
+      "name": "openai/mcpfs",
+      "score": 88,
+      "reason": "Official Model Context Protocol (MCP) filesystem tools released by OpenAI, streamlining how LLMs interact with local filesystems in a standardized manner.",
+      "why_interesting_today": "The Model Context Protocol ecosystem is experiencing explosive expansion as the standard glue layer connecting AI agents to developer environments.",
+      "why_developers_should_care": "Provides a clean, official reference implementation for secure and structured filesystem access within AI agent workflows.",
+      "momentum": "High developer attention and immediate ecosystem integration out of the gate.",
+      "novelty": "Represents official tooling standardizing context provisioning for file-based agent tasks."
     },
     {
       "rank": 4,
-      "name": "mxhm11cr/WSM",
+      "name": "yt-dlp/yt-dlp",
       "score": 85,
-      "reason": "Exceptional viral star momentum (>1,000 star growth) for a Windows desktop utility bridging cross-platform application execution.",
-      "why_interesting_today": "Enables running macOS applications natively on Windows desktops via a background runtime and integrated app windows, breaking traditional OS barriers.",
-      "why_developers_should_care": "Showcases complex systems programming in C++ involving runtime virtualization and window management across heterogeneous operating systems.",
-      "momentum": "Viral surge in stars and forks over a very short lifespan.",
-      "novelty": "High novelty for cross-platform desktop integration layers."
+      "reason": "A powerhouse media extraction tool that continues to maintain exceptional momentum and continuous updates to handle constant web changes.",
+      "why_interesting_today": "Consistently ranks among the highest velocity utility tools on GitHub due to relentless maintenance and a massive feature set.",
+      "why_developers_should_care": "Serves as an exemplar of robust Python CLI engineering, complex web scraping resilience, and community-driven maintenance.",
+      "momentum": "Sustained high star growth and frequent commits reflecting active utility.",
+      "novelty": "Continues to pioneer edge-case video extraction and sponsor-blocking features far beyond its predecessor."
     },
     {
       "rank": 5,
-      "name": "DEEIX-AI/cpui",
+      "name": "Futureppo/fuck_baidunetdisk",
       "score": 82,
-      "reason": "A fresh take on UI frameworks, delivering native desktop applications written in Rust and rendered entirely on the CPU.",
-      "why_interesting_today": "Challenges the heavy GPU/browser dependency of modern desktop frameworks (like Electron or heavy GPU-accelerated toolkits) by focusing on efficient CPU rendering.",
-      "why_developers_should_care": "Offers Rust developers an immediate-mode GUI framework that can run smoothly in constrained resource environments without relying on complex GPU drivers.",
-      "momentum": "Healthy early traction with strong engagement for a low-level systems UI library.",
-      "novelty": "High novelty in reversing the trend toward heavy GPU-bound desktop application rendering."
+      "reason": "A high-velocity Go-based utility targeting cloud storage bandwidth throttles, drawing significant developer fascination for its reverse-engineered protocol approach.",
+      "why_interesting_today": "High interest among regional developer communities dealing with proprietary cloud client speed limitations.",
+      "why_developers_should_care": "Demonstrates advanced API reverse engineering and network traffic manipulation techniques implemented efficiently in Go.",
+      "momentum": "Strong, sudden star growth and high fork counts highlighting immediate practical utility among end-users.",
+      "novelty": "Cleverly bypasses artificial cloud client bottlenecks through efficient protocol handling."
     }
   ]
 }

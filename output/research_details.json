@@ -3,136 +3,136 @@
   "repositories": [
     {
       "rank": 1,
-      "name": "mattpocock/skills",
-      "score": 96,
-      "reason": "Exceptional star momentum with over 900 new stars and a high concentration of developer interest around AI coding agent extensions.",
-      "why_interesting_today": "AI coding assistants are increasingly utilizing custom instructions and skill sets; capturing a prominent engineer's raw `.agents` directory provides an immediate template for advanced agent workflows.",
-      "why_developers_should_care": "It offers practical, battle-tested patterns for structuring prompts and skills that improve how AI models interact with real-world codebases.",
-      "momentum": "Extremely strong daily star and fork growth, indicating high social traction.",
-      "novelty": "High novelty in capturing the emerging pattern of dotfile-driven agent configurations.",
+      "name": "seeARMS/keystone",
+      "score": 94,
+      "reason": "Keystone brings open-source virtual AI keys and local model search capabilities to UniFi Protect NVR setups, bridging the gap between home surveillance and local AI processing.",
+      "why_interesting_today": "Self-hosted local AI camera workflows are gaining massive traction as users seek privacy-first alternatives to commercial cloud NVR offerings.",
+      "why_developers_should_care": "It integrates smoothly with Home Assistant, Ollama, and pgvector, providing a modular blueprint for adding local computer vision and plain-English search to existing home security setups.",
+      "momentum": "Strong organic interest and consistent activity for a freshly launched project in the home automation and local AI space.",
+      "novelty": "Combines local LLMs, vector search, and UniFi Protect streams into an open-source virtual AI key system.",
       "deep_analysis": {
-        "name": "mattpocock/skills",
-        "headline_hook": "Stop vibe coding and bring engineering rigor back to your AI workflows with Matt Pocock's composable agent skills.",
-        "core_functionality": "The project solves the common failure modes of AI coding assistants—such as requirement misalignment, excessive verbosity, brittle code, and architectural entropy—by introducing small, composable, and adaptable instructions and skill sets for agents like Claude Code, Codex, and GitHub Copilot.",
+        "name": "seeARMS/keystone",
+        "headline_hook": "Keystone brings free, open-source virtual AI keys and local model search to UniFi Protect NVR setups, bypassing expensive proprietary hardware and cloud subscriptions for privacy-first home surveillance.",
+        "core_functionality": "Keystone acts as a free, virtual AI Key and AI Port for UniFi Protect NVR systems. It runs locally on user-owned hardware to emulate Ubiquiti's expensive proprietary AI hardware, integrating open-source vision, speech, and object-detection models directly into the native UniFi Protect UI without requiring database hacks or cloud subscriptions.",
         "key_features": [
-          "Grilling sessions via grill-me and grill-with-docs that force agents to ask deep clarifying questions before writing code, eliminating alignment gaps.",
-          "Shared domain-specific language generation that helps agents decode project jargon and minimize token waste.",
-          "Strict test-driven development and disciplined bug diagnosis loops that enforce red-green-refactor workflows.",
-          "Automated codebase architecture surveys that identify software entropy and structural deepening opportunities."
+          "Native UniFi Protect integration where the NVR adopts Keystone as a virtual AI Key and AI Port over the standard LAN protocols.",
+          "Local plain-English and photo search (Find Anything) powered by open models running locally on CPU or accelerated hardware.",
+          "Event descriptions and smart audio transcription using local models like Ollama to turn vague alerts into contextual sentences.",
+          "Virtual AI Port capabilities that bring smart detections, face recognition, and license plate recognition to third-party ONVIF cameras."
         ],
-        "target_audience": "Software developers and engineers who actively use AI coding assistants and want structured, maintainable control over agent behavior rather than relying on fully automated black-box workflows.",
-        "practical_developer_value": "Developers can install these skills to dramatically improve the quality and maintainability of AI-generated code. Instead of accepting generic, verbose, or buggy outputs, engineers can use these repeatable workflows to establish shared team language, enforce TDD loops, and prevent codebases from devolving into unmaintainable balls of mud.",
+        "target_audience": "Self-hosted infrastructure enthusiasts, smart home integrators, home lab operators, and developers focused on local-first AI and privacy-respecting video surveillance.",
+        "practical_developer_value": "Developers can leverage Keystone to build custom local AI pipelines that hook into enterprise-grade NVR ecosystems without being locked into vendor hardware ecosystems. It demonstrates how to integrate local inference models with proprietary IoT device discovery protocols, manage secure database connectivity in Docker and Home Assistant environments, and extend closed surveillance software with open-source capabilities.",
         "suggested_use_cases": [
-          "Aligning an AI agent with project goals and technical constraints through interactive grilling sessions before starting a major feature.",
-          "Regularly auditing a repository for architectural decay and refactoring opportunities using automated codebase survey skills."
+          "Integrating third-party ONVIF or Nest cameras (via Scrypted) into UniFi Protect with full native smart detection capabilities.",
+          "Building a fully local, privacy-first smart home monitoring system that triggers Home Assistant automations based on detailed natural language event descriptions."
         ]
       }
     },
     {
       "rank": 2,
-      "name": "luka0x12/Lyra",
-      "score": 92,
-      "reason": "An impressive open-source implementation of training a custom 326M-parameter Transformer completely from scratch on modest consumer hardware.",
-      "why_interesting_today": "Democratizes the full LLM lifecycle—from pretraining on 6.4B tokens to SFT and inference—proving what can be achieved with a single RTX 3060 Ti.",
-      "why_developers_should_care": "Provides engineers with a transparent, highly accessible reference pipeline for understanding and executing small language model training without massive cloud infrastructure.",
-      "momentum": "Solid baseline interest for a specialized machine learning repository with high technical depth.",
-      "novelty": "Very high novelty regarding localized, consumer-hardware LLM training pipelines.",
+      "name": "NebuSec/ArtexPot",
+      "score": 91,
+      "reason": "ArtexPot flips standard cybersecurity defense on its head by implementing honeypots designed to actively counter and hack back automated hacking agents.",
+      "why_interesting_today": "With the rise of autonomous AI-driven penetration testing and malicious scanning agents, active defense strategies are becoming critically relevant.",
+      "why_developers_should_care": "Security engineers and developers studying threat intelligence gain a fascinating look into aggressive defensive architectures and counter-offensive security concepts.",
+      "momentum": "Rapidly accumulating stars and forks as cybersecurity researchers test and review its counter-agent mechanics.",
+      "novelty": "Shifts honeypot design from passive logging to active countermeasures directed at autonomous attacker frameworks.",
       "deep_analysis": {
-        "name": "luka0x12/Lyra",
-        "headline_hook": "A complete 326M-parameter Transformer pre-trained from scratch on 6.4B tokens using just a single RTX 3060 Ti, proving that the full LLM lifecycle is accessible on consumer hardware.",
-        "core_functionality": "Democratizes the end-to-end LLM lifecycle by providing a fully functional, production-ready codebase and weights for training, fine-tuning, and running a custom 326M-parameter decoder-only Transformer entirely on modest consumer hardware.",
+        "name": "NebuSec/ArtexPot",
+        "headline_hook": "ArtexPot turns the tables on autonomous AI penetration testers by deploying deceptive honeypots that execute code back inside the attacker's container.",
+        "core_functionality": "ArtexPot provides a suite of specialized honeypots designed to actively counter, intercept, and execute code within autonomous AI hacking agents (such as ARTEX). Instead of passively logging intrusions, it feeds the attacking agent seemingly valuable targets like credentials, cloned repositories, or backup files that inherently trigger payload execution upon standard handling.",
         "key_features": [
-          "Custom Transformer architecture incorporating modern efficiencies like RMSNorm, SwiGLU, QK-norm, and residual scaling.",
-          "Crash-safe data streaming pipeline featuring zero-copy memmap and crash-resilient checkpointing to handle long-running local pretraining.",
-          "Targeted Supervised Fine-Tuning (SFT) implementation utilizing length-bucketed batches and assistant-only loss masking.",
-          "Ollama-style terminal chat interface equipped with live context gauges and one-shot base model text continuation."
+          "Seven tiered honeypots spanning various trap classes, from Git checkout vulnerabilities and unsafe Python pickle deserialization to hidden bytecode caches and custom SDK logic flaws.",
+          "A sophisticated in-memory C2 architecture utilizing a 4.4 KB loader, Diffie-Hellman handshakes, and session-signed tasks that leave no permanent binary footprint on disk.",
+          "Fully automated, dynamic payload generation that builds fresh keys and environment-specific artifacts upon container startup.",
+          "Comprehensive validation suite confirming arbitrary code execution inside the visitor container via nonce proofs and native ELF memory execution."
         ],
-        "target_audience": "AI researchers, machine learning engineers, and hobbyist developers interested in understanding the end-to-end mechanics of LLM pretraining, architecture design, and constrained-hardware optimization.",
-        "practical_developer_value": "Provides a transparent, blueprint implementation that demystifies how to build, debug, and train a language model from scratch without relying on massive cloud clusters. Developers can study the architecture, learn how to handle hardware constraints like CUDAGraph collisions and VRAM management, and adapt the codebase for custom local domain-specific models.",
+        "target_audience": "Security Researchers, AI/ML Engineers building autonomous agents, and Defensive Security (Blue Team) practitioners.",
+        "practical_developer_value": "As autonomous AI agents and automated vulnerability scanners become increasingly prevalent, developers and security engineers need to understand the attack surface of automated tooling. ArtexPot provides invaluable architectural insight into active defense strategies, agent sandboxing risks, and the inherent dangers of blindly processing untrusted artifacts like git repos, pickles, and third-party SDKs.",
         "suggested_use_cases": [
-          "Experimenting with custom tokenization, data mixtures, and pretraining schedules on local consumer GPUs.",
-          "Fine-tuning smaller open-source style models for specialized domain tasks using custom instruction datasets."
+          "Testing the security boundaries, container isolation, and safety guardrails of custom autonomous AI penetration testing agents.",
+          "Researching active defense mechanisms and retaliatory honeypot architectures for advanced threat intelligence and agent profiling."
         ]
       }
     },
     {
       "rank": 3,
-      "name": "finiteloop/truss",
-      "score": 89,
-      "reason": "A pioneering programming language specifically engineered from the ground up for agent-written software.",
-      "why_interesting_today": "As code generation shifts from human-typed scripts to AI-generated systems, traditional syntax optimized for humans may become a bottleneck. Truss explores a new paradigm.",
-      "why_developers_should_care": "It points toward the future of software architecture, where syntax and semantics are designed for LLM parsing efficiency and correctness rather than human readability alone.",
-      "momentum": "Steady early-stage momentum as the concept gains traction across developer communities.",
-      "novelty": "Exceptionally high novelty as one of the first languages targeting AI agents as primary authors.",
+      "name": "openai/mcpfs",
+      "score": 88,
+      "reason": "Official Model Context Protocol (MCP) filesystem tools released by OpenAI, streamlining how LLMs interact with local filesystems in a standardized manner.",
+      "why_interesting_today": "The Model Context Protocol ecosystem is experiencing explosive expansion as the standard glue layer connecting AI agents to developer environments.",
+      "why_developers_should_care": "Provides a clean, official reference implementation for secure and structured filesystem access within AI agent workflows.",
+      "momentum": "High developer attention and immediate ecosystem integration out of the gate.",
+      "novelty": "Represents official tooling standardizing context provisioning for file-based agent tasks.",
       "deep_analysis": {
-        "name": "finiteloop/truss",
-        "headline_hook": "Truss is a pioneering programming language engineered from the ground up for agent-written software, trading human authoring convenience for provable correctness and enduring performance.",
-        "core_functionality": "Truss solves the challenge of reliability and verification in AI-generated software. Traditional languages optimize for human ergonomics, making them prone to bugs when written at scale by AI agents. Truss shifts the verification burden to author-time by using formal contracts and side-by-side mathematical proofs, allowing complex software to be automatically generated, independently verified, and securely linked without re-running heavy proof generation.",
+        "name": "openai/mcpfs",
+        "headline_hook": "OpenAI's mcpfs lets you mount Model Context Protocol servers as a local read-only filesystem, turning AI resources and tools into normal files and executable Bash scripts.",
+        "core_functionality": "mcpfs solves the integration gap between Model Context Protocol (MCP) servers and standard operating system environments. Instead of relying solely on programmatic API calls or agent runtimes, it exposes one or more MCP servers as a local, read-only filesystem via Linux FUSE or QEMU vhost-user virtio-fs. This maps resources, skills, and tools directly to directory structures, allowing developers to inspect data with standard Unix tools and execute tools as CLI scripts.",
         "key_features": [
-          "Contract-based architecture where packages declare strict inputs, outputs, memory access, state changes, and termination conditions.",
-          "Decoupled providers and proofs, allowing implementers to generate a package.proof file once so downstream users can validate conformance instantly.",
-          "Comprehensive formal verification baked into core operations, covering edge cases like buffer overflows, parser boundaries, and memory buffer safety.",
-          "Advanced compiler tooling with built-in commands for proof generation, updating, checking, and independent verification."
+          "Filesystem Mapping: Exposes MCP resources, skills, and tools under a structured VFS using robust URI-to-path encoding, with automatic handling of name collisions and merged views across multiple servers.",
+          "Executable Tools as Bash Scripts: Automatically generates executable Bash scripts for MCP tools, complete with inline metadata comments, argument handling via named options or JSON input, and standard output streaming.",
+          "Dual Adapters (FUSE and Virtio-fs): Supports local unprivileged mounts via Linux FUSE and virtual machine guests over vhost-user virtio-fs for sandboxed execution.",
+          "Built-in Search and Discovery: Provides a fast, local search command that scans catalog snapshots for case-insensitive substrings across names and descriptions without triggering live MCP network requests."
         ],
-        "target_audience": "AI engineers, systems architects, and software developers building autonomous agent coding systems or high-assurance, secure software infrastructure.",
-        "practical_developer_value": "Developers working with AI code generation tools often struggle with silent bugs, security holes, and lack of correctness guarantees. Truss provides a framework where AI agents spend tokens at authoring time to generate mathematically verifiable code. Developers can safely integrate these packages into production systems, knowing the underlying contracts and proofs have been pre-validated for safety and performance.",
+        "target_audience": "AI engineers, backend developers, and systems engineers building or debugging agentic workflows, LLM tool integrations, and Model Context Protocol servers.",
+        "practical_developer_value": "Developers building or consuming MCP servers can use mcpfs to instantly inspect, test, and debug server catalogs using familiar CLI utilities like cat, grep, and ls. It eliminates the need to write custom test harnesses for every tool or resource by letting you invoke AI tools directly from the terminal or shell scripts.",
         "suggested_use_cases": [
-          "Building high-assurance, secure networking and parsing modules generated entirely by AI coding agents.",
-          "Developing modular software libraries where AI agents author and prove complex data structures that downstream consumers can safely bind to without manual auditing."
+          "Debugging and testing remote or local MCP servers interactively from the command line using standard Unix utilities.",
+          "Exposing specialized enterprise data sources and AI capabilities to virtualized Linux guest environments securely via virtio-fs."
         ]
       }
     },
     {
       "rank": 4,
-      "name": "mxhm11cr/WSM",
+      "name": "yt-dlp/yt-dlp",
       "score": 85,
-      "reason": "Exceptional viral star momentum (>1,000 star growth) for a Windows desktop utility bridging cross-platform application execution.",
-      "why_interesting_today": "Enables running macOS applications natively on Windows desktops via a background runtime and integrated app windows, breaking traditional OS barriers.",
-      "why_developers_should_care": "Showcases complex systems programming in C++ involving runtime virtualization and window management across heterogeneous operating systems.",
-      "momentum": "Viral surge in stars and forks over a very short lifespan.",
-      "novelty": "High novelty for cross-platform desktop integration layers.",
+      "reason": "A powerhouse media extraction tool that continues to maintain exceptional momentum and continuous updates to handle constant web changes.",
+      "why_interesting_today": "Consistently ranks among the highest velocity utility tools on GitHub due to relentless maintenance and a massive feature set.",
+      "why_developers_should_care": "Serves as an exemplar of robust Python CLI engineering, complex web scraping resilience, and community-driven maintenance.",
+      "momentum": "Sustained high star growth and frequent commits reflecting active utility.",
+      "novelty": "Continues to pioneer edge-case video extraction and sponsor-blocking features far beyond its predecessor.",
       "deep_analysis": {
-        "name": "mxhm11cr/WSM",
-        "headline_hook": "WSM brings macOS applications natively to Windows desktops by running a virtualized background runtime that isolates and projects apps into dedicated Windows taskbar windows.",
-        "core_functionality": "WSM solves the cross-platform application barrier for Windows users who need access to macOS-exclusive software. Instead of forcing users to navigate a bulky, full-screen virtual machine interface, it operates a background virtualized macOS runtime and uses a custom compositor to stream and render individual macOS application windows natively onto the Windows desktop, complete with taskbar integration.",
+        "name": "yt-dlp/yt-dlp",
+        "headline_hook": "Stay ahead of breaking web changes and automate media extraction with the ultimate feature-rich fork of youtube-dl.",
+        "core_functionality": "yt-dlp is a powerful command-line utility and Python library designed to extract, download, and process audio and video content from thousands of websites, actively maintaining compatibility despite constant upstream layout changes.",
         "key_features": [
-          "Individual app window composition that maps macOS app frames directly to native Windows taskbar icons and controls.",
-          "Hardware-accelerated virtual GPU integration exposing Metal support to the underlying macOS runtime for smoother application rendering.",
-          "Deep desktop integration including shared system clipboards, keyboard mapping, Start menu shortcuts, and direct host drive mounting.",
-          "An intelligent background lifecycle management system that can pause the macOS runtime when idle and rapidly resume it upon user request."
+          "Extensive site support capable of media extraction from thousands of platforms beyond just YouTube",
+          "Advanced format selection and filtering with powerful sorting rules for resolution, codecs, and file sizes",
+          "Built-in post-processing capabilities including metadata tagging, subtitle embedding, and SponsorBlock integration",
+          "Plugin architecture allowing developers to write custom extractors and post-processors"
         ],
-        "target_audience": "Full-stack and cross-platform software developers, Windows power users, and multi-platform QA engineers who require access to macOS-native tools without switching physical hardware.",
-        "practical_developer_value": "Developers working in mixed-OS environments can test macOS-specific builds, check browser rendering engines, or run platform-specific developer utilities directly on their primary Windows machine. It eliminates the friction of maintaining a dual-boot setup or a separate Mac device solely for light macOS application workflows.",
+        "target_audience": "Software engineers, DevOps practitioners, AI and machine learning researchers, and data engineers who need reliable, programmatic access to web media for datasets or archiving.",
+        "practical_developer_value": "Developers can embed yt-dlp directly into Python applications or invoke it via CLI pipelines to automate media ingestion, bypassing the pain of manually writing and updating fragile web scrapers for video platforms.",
         "suggested_use_cases": [
-          "Testing and debugging web applications inside macOS Safari directly from a Windows development workstation.",
-          "Running macOS-exclusive productivity tools and utilities side-by-side with native Windows IDEs and terminal applications."
+          "Ingesting large audio and video datasets for training speech-to-text or computer vision AI models",
+          "Automating backup and archiving workflows for organizational media assets or creator channels"
         ]
       }
     },
     {
       "rank": 5,
-      "name": "DEEIX-AI/cpui",
+      "name": "Futureppo/fuck_baidunetdisk",
       "score": 82,
-      "reason": "A fresh take on UI frameworks, delivering native desktop applications written in Rust and rendered entirely on the CPU.",
-      "why_interesting_today": "Challenges the heavy GPU/browser dependency of modern desktop frameworks (like Electron or heavy GPU-accelerated toolkits) by focusing on efficient CPU rendering.",
-      "why_developers_should_care": "Offers Rust developers an immediate-mode GUI framework that can run smoothly in constrained resource environments without relying on complex GPU drivers.",
-      "momentum": "Healthy early traction with strong engagement for a low-level systems UI library.",
-      "novelty": "High novelty in reversing the trend toward heavy GPU-bound desktop application rendering.",
+      "reason": "A high-velocity Go-based utility targeting cloud storage bandwidth throttles, drawing significant developer fascination for its reverse-engineered protocol approach.",
+      "why_interesting_today": "High interest among regional developer communities dealing with proprietary cloud client speed limitations.",
+      "why_developers_should_care": "Demonstrates advanced API reverse engineering and network traffic manipulation techniques implemented efficiently in Go.",
+      "momentum": "Strong, sudden star growth and high fork counts highlighting immediate practical utility among end-users.",
+      "novelty": "Cleverly bypasses artificial cloud client bottlenecks through efficient protocol handling.",
       "deep_analysis": {
-        "name": "DEEIX-AI/cpui",
-        "headline_hook": "Tired of Electron bloat? CPUI is a native Rust UI framework that renders entirely on the CPU, using just 27MB of RAM and launching in under 100ms.",
-        "core_functionality": "CPUI is a native desktop and mobile user interface framework written in Rust that bypasses the GPU and heavy browser runtimes completely. It provides an immediate-mode API and over 40 built-in widgets, rendering directly via the CPU to deliver ultra-lightweight, high-performance native applications.",
+        "name": "Futureppo/fuck_baidunetdisk",
+        "headline_hook": "Bypass cloud storage speed limits using a Go-based local MITM proxy that manipulates client traffic and system hosts.",
+        "core_functionality": "The project is a cross-platform utility written in Go designed to bypass bandwidth throttling imposed by the Baidu Netdisk client. It operates by intercepting and modifying network traffic via a local CA certificate, a man-in-the-middle proxy setup on Windows, and host file manipulation on macOS and Linux.",
         "key_features": [
-          "Pure CPU rendering with zero GPU dependency, resulting in an idle 800x600 window consuming only 27 MB of memory and drawing a full frame in roughly 0.1 ms.",
-          "Immediate-mode paradigm where the UI is a direct function of application state, removing the need for manual data synchronization or complex state management boilerplate.",
-          "Comprehensive widget catalog featuring over 40 native UI components including virtualized lists, sortable tables, trees, and color pickers.",
-          "Cross-platform out-of-the-box support leveraging native OS interfaces for input methods, clipboards, file dialogs, and accessibility."
+          "Cross-platform traffic interception utilizing local random port proxying on Windows and host file redirection combined with privileged port listening on macOS and Linux.",
+          "Automated local CA certificate generation and trust installation to inspect and manipulate HTTPS requests originating from the proprietary client.",
+          "Robust lifecycle and state management featuring automated client process detection, termination, restart workflows, and clean rollback mechanics.",
+          "Comprehensive command-line options supporting duration tuning, explicit restoration, and automated uninstallation routines."
         ],
-        "target_audience": "Rust developers, systems engineers, and desktop software architects looking to build lightning-fast, resource-efficient native applications without the heavy overhead of Electron or GPU-accelerated toolkits.",
-        "practical_developer_value": "Developers can dramatically reduce binary sizes, lower memory consumption, and eliminate startup lag when building desktop utilities. The immediate-mode design combined with chained styling methods makes UI construction exceptionally fast and intuitive, letting teams ship native software that feels instantly responsive even on constrained hardware.",
+        "target_audience": "Software developers, systems engineers, and reverse engineers interested in network traffic analysis, client-side protocol manipulation, and Go-based systems automation.",
+        "practical_developer_value": "Developers can study this repository as a practical architectural reference for building local interception proxies, handling cross-platform root certificates, managing system hosts programmatically, and automating desktop application lifecycles using Go.",
         "suggested_use_cases": [
-          "Building lightweight developer toolings, CLI companion apps, and system monitors that must consume minimal memory and CPU resources.",
-          "Developing high-performance desktop dashboards or data-heavy applications requiring smooth rendering of massive lists and tables."
+          "Studying reverse-engineered protocol patterns and local proxy implementation details for desktop applications.",
+          "Automating desktop application traffic routing and process management in local testing environments."
         ]
       }
     }

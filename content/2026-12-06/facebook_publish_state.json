@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-06",
+  "prepared_at": "2026-12-06T07:02:08.137942+08:00",
+  "posts": [
+    {
+      "rank": 1,
+      "repo_name": "seeARMS/keystone",
+      "caption": "Stop paying for overpriced proprietary hardware and locked-down cloud subscriptions just to get smart features on your home surveillance. \n\nMeet Keystone (seeARMS/keystone) - the open-source breakthrough that brings free virtual AI keys and local model search directly to UniFi Protect NVR setups. \n\nThe Problem:\nUbiquiti's UniFi Protect ecosystem locks powerful smart detections and AI features behind expensive proprietary hardware and restrictive vendor walls. If you want advanced vision, face recognition, or natural language search, you have historically been forced to buy into their closed ecosystem.\n\nThe Solution:\nKeystone acts as a free, virtual AI Key and AI Port for your UniFi Protect NVR. It runs locally on your own hardware to emulate Ubiquiti's official AI accessories, integrating open-source vision, speech, and object-detection models natively into your existing UniFi Protect UI without risky database hacks.\n\nKey Features:\n* Native UniFi Protect Integration: Your NVR adopts Keystone as a virtual AI Key and AI Port over standard LAN protocols.\n* Find Anything: Powered by local open models running on your CPU or hardware acceleration for local plain-English and photo search.\n* Contextual Intelligence: Uses local inference engines like Ollama for smart audio transcription and rich event descriptions, turning vague motion alerts into detailed sentences.\n* Virtual AI Port: Brings advanced smart detections, face recognition, and license plate recognition even to third-party ONVIF cameras.\n\nWhy Developers and Homelabbers Love It:\nKeystone is a masterclass in local-first AI engineering. It demonstrates how to integrate open-source vision models with proprietary IoT device discovery protocols, handle secure local networking in Docker and Home Assistant environments, and extend closed surveillance software into an open, customizable pipeline. \n\nBuild a fully private smart home monitoring system that triggers advanced Home Assistant automations based on detailed, natural language event descriptions, all while keeping your video feeds 100% local.\n\nCheck it out on GitHub:\nhttps://github.com/seeARMS/keystone\n\nDrop a comment below: What local models are you planning to pair with your NVR setup? \n\n#OpenSource #SelfHosted #HomeLab #ArtificialIntelligence #UniFiProtect #SmartHome #PrivacyFirst #Docker #LocalAI #DevCommunity",
+      "image_file": "1_seeARMS_keystone.png",
+      "photo_id": "122136354927476221",
+      "published_post_id": "1410193715501138_122136355125476221",
+      "published_at": "2026-12-06T07:02:11.968442+08:00"
+    },
+    {
+      "rank": 2,
+      "repo_name": "NebuSec/ArtexPot",
+      "caption": "What happens when an autonomous AI penetration tester walks into a trap? 🤖💥\n\nMeet ArtexPot—the defense system that flips the script on autonomous AI hackers by deploying deceptive honeypots that execute code right back inside the attacker's container.\n\nAs autonomous agents and automated scanners flood the threat landscape, passive logging just doesn't cut it anymore. ArtexPot solves this by feeding attacking agents seemingly valuable targets like credentials, cloned repositories, and backup files that automatically trigger payload execution when handled. \n\n⚡ Notable Features:\n• Seven Tiered Honeypots: Covers everything from Git checkout vulnerabilities and unsafe Python pickle deserialization to hidden bytecode caches and custom SDK logic flaws.\n• Stealthy C2 Architecture: Uses an in-memory 4.4 KB loader with Diffie-Hellman handshakes and session-signed tasks, leaving zero permanent binary footprint on disk.\n• Dynamic Payload Generation: Automatically builds fresh keys and environment-specific artifacts upon container startup.\n• Validation Suite: Confirms arbitrary code execution inside the visitor container via nonce proofs and native ELF memory execution.\n\nWhether you are testing the safety guardrails of your own custom AI agents or researching advanced active defense strategies, ArtexPot delivers critical architectural insight into agent sandboxing risks.\n\n👉 Check it out on GitHub: https://github.com/NebuSec/ArtexPot\n\nWhat is your go-to strategy for defending against autonomous AI threats? Drop your thoughts in the comments below, and don't forget to like and share this post with your security and engineering teams! \n\n#CyberSecurity #ArtificialIntelligence #AppSec #BlueTeam #Honeypot #InfoSec #DevSecOps #OpenSource",
+      "image_file": "2_NebuSec_ArtexPot.png",
+      "photo_id": "122136354969476221",
+      "published_post_id": null,
+      "published_at": null
+    },
+    {
+      "rank": 3,
+      "repo_name": "openai/mcpfs",
+      "caption": "What if your AI tools and resources felt just like regular files and scripts on your machine? \n\nOpenAI's mcpfs is trending at #3 on GitHub, and it changes how we interact with Model Context Protocol servers entirely. It lets you mount MCP servers as a local read-only filesystem, bridging the massive gap between standard operating systems and agentic workflows. \n\nThe Problem:\nBuilding and debugging LLM tool integrations often means relying on complex programmatic API calls or custom test harnesses for every single resource. \n\nThe Solution:\nmcpfs uses Linux FUSE or QEMU vhost-user virtio-fs to expose your MCP servers directly to your OS directory structure. \n\nNotable Features:\n📁 Filesystem Mapping: Exposes resources and tools under a structured VFS with robust URI encoding and automatic name-collision handling.\n⚡ Executable Tools as Bash Scripts: Automatically generates executable Bash scripts for MCP tools complete with inline metadata and argument handling.\n🔒 Dual Adapters: Supports local unprivileged Linux FUSE mounts and sandboxed virtual machine guests via virtio-fs.\n🔍 Built-in Search: Quickly scan catalog snapshots for case-insensitive substrings without hitting live MCP network requests.\n\nWhether you are inspecting data with cat and grep, or executing tools straight from your terminal or shell scripts, this makes developing and debugging MCP servers infinitely easier.\n\nCheck it out on GitHub:\nhttps://github.com/openai/mcpfs\n\nHow are you currently testing your AI tools? Let us know in the comments below, and drop a share if you found this useful!\n\n#ArtificialIntelligence #SoftwareEngineering #OpenAI #DeveloperTools #Linux #MachineLearning",
+      "image_file": "3_openai_mcpfs.png",
+      "photo_id": "122136355011476221",
+      "published_post_id": null,
+      "published_at": null
+    },
+    {
+      "rank": 4,
+      "repo_name": "yt-dlp/yt-dlp",
+      "caption": "Tired of your video scrapers breaking every time a site updates its layout? 🛑\n\nMeet yt-dlp, the ultimate feature-rich command-line utility and Python library designed to effortlessly extract, download, and process media from thousands of websites. While upstream projects stall, this active fork stays ahead of breaking web changes so your data pipelines don't have to.\n\nWhether you are an AI researcher building large-scale speech-to-text or computer vision datasets, a DevOps engineer automating media archives, or a developer looking to programmatically ingest content, yt-dlp saves you from writing and maintaining fragile custom scrapers.\n\n🔥 Key Features:\n• Massive Platform Support: Extract media far beyond just YouTube across thousands of sites.\n• Advanced Format Filtering: Use powerful sorting rules for resolutions, codecs, and file sizes.\n• Built-in Post-Processing: Automatically handle metadata tagging, subtitle embedding, and SponsorBlock integration.\n• Extensible Architecture: Leverage the Python API or write custom extractors using the plugin system.\n\nStop wasting time fixing broken ingestion scripts and integrate a reliable media extraction engine into your workflow today.\n\n👉 Get it on GitHub: https://github.com/yt-dlp/yt-dlp\n\nDrop a comment below and let us know: are you using yt-dlp for AI datasets, archiving, or custom automation pipelines? 👇\n\n#Python #SoftwareEngineering #MachineLearning #OpenSource #DevOps #DataScience #WebScraping #Coding",
+      "image_file": "4_yt-dlp_yt-dlp.png",
+      "photo_id": "122136355053476221",
+      "published_post_id": null,
+      "published_at": null
+    },
+    {
+      "rank": 5,
+      "repo_name": "Futureppo/fuck_baidunetdisk",
+      "caption": "Tired of crawling speeds on your own files? 🐌\n\nSay goodbye to artificial bandwidth throttling with \"fuck_baidunetdisk\" – a powerful, cross-platform utility written in Go designed to bypass cloud storage speed limits. \n\nThis clever tool operates as a local Man-in-the-Middle (MITM) proxy that intercepts and modifies network traffic, helping you take back control of your desktop client.\n\nHere is what makes this repository a goldmine for systems engineers and reverse engineers:\n\n🔹 Cross-Platform Traffic Interception: Uses local random port proxying on Windows, and host file redirection combined with privileged port listening on macOS and Linux.\n🔹 Automated CA Generation: Generates and trusts local CA certificates on the fly to inspect and manipulate HTTPS requests from the proprietary client.\n🔹 Smart Lifecycle Management: Features automated client process detection, termination, restart workflows, and clean rollback mechanics.\n🔹 Robust CLI Options: Supports duration tuning, explicit restoration, and automated uninstallation routines.\n\nFor developers, it serves as a practical architectural reference for building local interception proxies, handling cross-platform root certificates, managing system hosts programmatically, and automating desktop app lifecycles in Go.\n\nCheck out the code and explore the implementation details here:\nhttps://github.com/Futureppo/fuck_baidunetdisk\n\nDrop a comment below: What is your go-to language for building networking tools and system utilities? Let's discuss! 👇\n\n#GoLang #SoftwareEngineering #ReverseEngineering #OpenSource #Networking #DevCommunity #TechInnovation",
+      "image_file": "5_Futureppo_fuck_baidunetdisk.png",
+      "photo_id": "122136355095476221",
+      "published_post_id": null,
+      "published_at": null
+    }
+  ]
+}
