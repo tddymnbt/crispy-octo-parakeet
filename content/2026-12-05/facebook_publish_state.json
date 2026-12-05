@@ -44,8 +44,8 @@
       "caption": "Tired of Electron bloat? Say hello to CPUI—a native Rust UI framework that renders entirely on the CPU, using just 27MB of RAM and launching in under 100ms! 🚀\n\nFor too long, building desktop and mobile apps meant dealing with heavy browser runtimes and mandatory GPU dependencies. \n\nCPUI solves this by bypassing the GPU completely and rendering directly via the CPU. It gives developers an immediate-mode API and over 40 built-in widgets to build ultra-lightweight, high-performance native applications.\n\n✨ Key Features:\n• Pure CPU Rendering: Zero GPU dependency, an idle 800x600 window consuming only 27MB of memory, and full frames drawn in ~0.1 ms.\n• Immediate-Mode Paradigm: UI as a direct function of application state—say goodbye to manual data synchronization and boilerplate.\n• Comprehensive Widget Catalog: Over 40 native UI components including virtualized lists, sortable tables, trees, and color pickers.\n• Cross-Platform: Out-of-the-box support for native OS interfaces, clipboards, file dialogs, and accessibility.\n\nWhether you are building lightweight developer tooling, CLI companion apps, resource-efficient system monitors, or heavy data dashboards, CPUI delivers instant responsiveness even on constrained hardware.\n\nCheck out the repository and drop a star if you love lightweight systems:\nhttps://github.com/DEEIX-AI/cpui\n\nWhat is the most bloated desktop app you use daily? Let us know in the comments! 👇\n\n#Rust #SoftwareEngineering #WebDev #OpenSource #DeveloperTools #Programming #TechNews",
       "image_file": "5_DEEIX-AI_cpui.png",
       "photo_id": "122136135027476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122136267657476221",
+      "published_at": "2026-12-05T23:00:40.573356+08:00"
     }
   ]
 }
