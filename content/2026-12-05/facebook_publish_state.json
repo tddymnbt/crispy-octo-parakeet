@@ -35,8 +35,8 @@
       "caption": "Tired of maintaining a bulky dual-boot setup or a separate Mac just to run a single macOS app on your Windows rig? \n\nWSM bridges the ultimate cross-platform divide by bringing macOS applications natively to Windows desktops. Instead of forcing you to navigate a clunky, full-screen virtual machine, WSM runs a virtualized background runtime and uses a custom compositor to stream and render individual macOS application windows directly onto your Windows desktop, complete with full taskbar integration.\n\nHere is why developers and power users are adding it to their workflow:\n- Native App Composition: Maps macOS app frames directly to native Windows taskbar icons and controls.\n- Hardware-Accelerated vGPU: Exposes Metal support to the underlying macOS runtime for butter-smooth rendering.\n- Deep Desktop Integration: Enjoy shared system clipboards, custom keyboard mappings, Start menu shortcuts, and direct host drive mounting.\n- Smart Lifecycle Management: Automatically pauses the macOS runtime when idle and rapidly resumes it on demand.\n\nWhether you are testing web apps in macOS Safari straight from your Windows dev workstation or running macOS-exclusive productivity tools side-by-side with your favorite native IDEs, WSM eliminates hardware friction for good.\n\nCheck out the repository and drop a star to support the project:\nhttps://github.com/mxhm11cr/WSM\n\nWhat is your go-to workaround for running cross-platform tools? Let us know in the comments below!\n\n#SoftwareDevelopment #Windows #MacOS #DevTools #OpenSource #Virtualization #WebDev",
       "image_file": "4_mxhm11cr_WSM.png",
       "photo_id": "122136134973476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122136223209476221",
+      "published_at": "2026-12-05T19:00:41.465138+08:00"
     },
     {
       "rank": 5,
