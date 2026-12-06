@@ -44,8 +44,8 @@
       "caption": "Tired of crawling speeds on your own files? 🐌\n\nSay goodbye to artificial bandwidth throttling with \"fuck_baidunetdisk\" – a powerful, cross-platform utility written in Go designed to bypass cloud storage speed limits. \n\nThis clever tool operates as a local Man-in-the-Middle (MITM) proxy that intercepts and modifies network traffic, helping you take back control of your desktop client.\n\nHere is what makes this repository a goldmine for systems engineers and reverse engineers:\n\n🔹 Cross-Platform Traffic Interception: Uses local random port proxying on Windows, and host file redirection combined with privileged port listening on macOS and Linux.\n🔹 Automated CA Generation: Generates and trusts local CA certificates on the fly to inspect and manipulate HTTPS requests from the proprietary client.\n🔹 Smart Lifecycle Management: Features automated client process detection, termination, restart workflows, and clean rollback mechanics.\n🔹 Robust CLI Options: Supports duration tuning, explicit restoration, and automated uninstallation routines.\n\nFor developers, it serves as a practical architectural reference for building local interception proxies, handling cross-platform root certificates, managing system hosts programmatically, and automating desktop app lifecycles in Go.\n\nCheck out the code and explore the implementation details here:\nhttps://github.com/Futureppo/fuck_baidunetdisk\n\nDrop a comment below: What is your go-to language for building networking tools and system utilities? Let's discuss! 👇\n\n#GoLang #SoftwareEngineering #ReverseEngineering #OpenSource #Networking #DevCommunity #TechInnovation",
       "image_file": "5_Futureppo_fuck_baidunetdisk.png",
       "photo_id": "122136355095476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122136528987476221",
+      "published_at": "2026-12-06T23:00:43.500581+08:00"
     }
   ]
 }
