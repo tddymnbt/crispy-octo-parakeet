@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "gamingwithhomie/larp",
+      "score": 95,
+      "reason": "Exceptional viral velocity with massive star and fork growth right out of the gate for an Xbox Series to Windows D3D12 compatibility layer.",
+      "why_interesting_today": "Brings high-performance hardware translation and compatibility research directly into the developer spotlight, fueling massive engagement.",
+      "why_developers_should_care": "Offers deep insights into graphics API translation layers, low-level HLSL work, and cross-platform hardware emulation techniques.",
+      "momentum": "Explosive, recording thousands of stars and hundreds of forks in an extraordinarily short window.",
+      "novelty": "High novelty in tackling complex modern console-to-PC rendering architecture emulation."
+    },
+    {
+      "rank": 2,
+      "name": "okimesem1983/blender-ai-mcp-addon",
+      "score": 91,
+      "reason": "Combines cutting-edge Model Context Protocol (MCP) tooling with 3D design software automation via Blender and Python scripting.",
+      "why_interesting_today": "Extends LLMs and multi-agent workflows into spatial computing and 3D asset generation pipelines.",
+      "why_developers_should_care": "Provides an immediate template for integrating AI assistants and MCP servers into desktop creative applications using bpy scripting.",
+      "momentum": "Strong and rapid adoption rate, capturing significant attention from the AI agent developer community.",
+      "novelty": "Very high, bridging the gap between chat-based LLM architectures and native 3D software manipulation."
+    },
+    {
+      "rank": 3,
+      "name": "google-deepmind/formal-papers",
+      "score": 88,
+      "reason": "An authoritative open collection of machine-checked mathematical and computer science formalizations in Lean 4 from Google DeepMind.",
+      "why_interesting_today": "Highlights the intersection of advanced AI research and rigorous, formally verified mathematical proofs.",
+      "why_developers_should_care": "Essential for engineers and researchers working on automated reasoning, formal verification, and the future of mathematically secure software.",
+      "momentum": "Steady and prestigious, drawing interest from researchers and language purists alike.",
+      "novelty": "High novelty in systematically opening up machine-checked formalizations for complex CS and math papers."
+    },
+    {
+      "rank": 4,
+      "name": "deepseek-ai/deepseek-harness",
+      "score": 85,
+      "reason": "Maintains phenomenal daily star growth and deep architectural focus with its plugin-based harness design ('Everything is a Plugin').",
+      "why_interesting_today": "Continues to be a cornerstone project for developers exploring modular AI agent frameworks and extensible harnesses.",
+      "why_developers_should_care": "Demonstrates a robust, highly extensible architectural pattern for building complex AI agent ecosystems.",
+      "momentum": "Extremely robust with hundreds of daily star additions and active repository updates.",
+      "novelty": "Moderate-to-high modular design approach tailored specifically for modern AI workloads."
+    },
+    {
+      "rank": 5,
+      "name": "ibelick/skills",
+      "score": 82,
+      "reason": "A targeted, highly practical exploration of creating things with autonomous AI agents.",
+      "why_interesting_today": "Captures the zeitgeist of developer experimentation around agentic workflows and practical prompt/execution skills.",
+      "why_developers_should_care": "Provides concise blueprints and design patterns for building functional applications leveraging LLM agents.",
+      "momentum": "Solid organic interest within the modern web dev and agent engineering circles.",
+      "novelty": "High practical focus on the emerging paradigm of agent-driven creation."
+    }
+  ]
+}

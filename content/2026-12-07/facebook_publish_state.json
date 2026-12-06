@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-07",
+  "prepared_at": "2026-12-07T07:01:53.182530+08:00",
+  "posts": [
+    {
+      "rank": 1,
+      "repo_name": "gamingwithhomie/larp",
+      "caption": "Ever wanted to run Xbox Series titles natively on Windows? 🎮✨\n\nMeet `larp`, a powerful community-enhanced compatibility layer designed to execute Xbox Series software titles directly on Windows environments through advanced D3D12 translation, shader pipeline caching, and strict memory budget optimization.\n\nFor systems developers, graphics engineers, and reverse-engineering enthusiasts, this project is a goldmine. It tackles the massive hurdle of translating proprietary console graphics APIs to standard Windows runtimes while eliminating performance bottlenecks.\n\n🚀 Key Features to Explore:\n• Hot Drawn-Pipeline Residency Optimization: Tracks pipeline usage dynamically to eliminate first-use hitches and control memory consumption on standard hardware configurations.\n• Cross-Platform Support: Targets Windows NVIDIA systems, Linux/Proton environments, and includes dedicated AMD driver branches.\n• Built-In Diagnostic Utilities: Features sanitized log archival via command-line switches and comprehensive VRAM/shader heap tuning parameters.\n\nWhether you are researching low-level graphics API translation strategies or studying pipeline state object (PSO) caching mechanisms to mitigate stutter and memory overhead in demanding rendering pipelines, `larp` offers invaluable real-world architectural insights for custom game engines and hardware abstraction work.\n\n🔗 Check out the repository and dive into the source code here:\nhttps://github.com/gamingwithhomie/larp\n\n👇 Drop a comment below: What is your favorite graphics API translation technique, and how do you handle PSO stutter in your custom engines? Make sure to star the repo if you find it useful!\n\n#GameDev #GraphicsEngineering #DirectX12 #OpenSource #ReverseEngineering #SystemsProgramming #SoftwareArchitecture",
+      "image_file": "1_gamingwithhomie_larp.png",
+      "photo_id": "122136617145476221",
+      "published_post_id": "1410193715501138_122136617367476221",
+      "published_at": "2026-12-07T07:01:56.873806+08:00"
+    },
+    {
+      "rank": 2,
+      "repo_name": "okimesem1983/blender-ai-mcp-addon",
+      "caption": "Transform natural language briefs and multi-agent workflows into automated 3D scene creation, material editing, and asset pipelines directly inside Blender! 🚀\n\nTired of tedious, manual DCC workflows slowing down your spatial computing projects? \n\nThe blender-ai-mcp-addon bridges LLMs and 3D design by combining an in-memory Model Context Protocol (MCP) server with a visual chat workspace right inside Blender. It effortlessly translates natural language prompts and multi-agent instructions into programmatic 3D scene operations, asset searches, and Python script executions via the bpy API.\n\n✨ Key Features You Need to Know:\n- Built-in MCP Server: Exposes 21 distinct Blender scene tools for external and internal AI clients using authenticated Streamable HTTP.\n- Multi-Agent Team Chain: Divides tasks between a Manager, Workers, and Reviewers with sequential execution, automated attempts, and review feedback loops.\n- Visual Studio Companion Workspace: Features real-time viewport screenshot feedback, scene object inspection, task boards, and named undo checkpoints.\n- Flexible Model Connectivity: Supports OpenAI, Anthropic Claude, Google Gemini, OpenRouter, OpenCode Zen, local Ollama models, and custom tool-calling endpoints.\n\nWhether you are automating product-display scene setups from simple text prompts or connecting external coding environments like OpenCode to inspect structures and run custom Python scripts, this toolkit is a game-changer for AI engineers and technical 3D artists.\n\nCheck out the repository and start building your automated 3D pipelines today:\nhttps://github.com/okimesem1983/blender-ai-mcp-addon\n\n👇 Drop a comment below: What kind of automated 3D asset workflow are you building first? Don't forget to like and share with your fellow devs and creative technologists!\n\n#Blender #AI #SpatialComputing #ModelContextProtocol #Python #SoftwareEngineering #GenerativeAI",
+      "image_file": "2_okimesem1983_blender-ai-mcp-addon.png",
+      "photo_id": "122136617187476221",
+      "published_post_id": null,
+      "published_at": null
+    },
+    {
+      "rank": 3,
+      "repo_name": "google-deepmind/formal-papers",
+      "caption": "🧠 What if centuries of breakthrough mathematics and computer science papers were translated into strictly machine-checked proofs using AI? \n\nGoogle DeepMind just open-sourced `formal-papers`, an expansive collection of AI-generated and machine-checked Lean 4 formalizations spanning historical and modern research literature! \n\nHistorically, bridging the gap between informal academic papers and mathematically rigorous verification has been a massive bottleneck. This repository solves that challenge by providing an open library of fully verified formalizations—backed entirely by the Lean kernel without requiring those pesky `sorry` placeholders. \n\n🚀 Key Features to Explore:\n• PaperLib Infrastructure: A shared library providing reusable definitions, structures, and theorems built on top of Mathlib across diverse domains.\n• Megatheorem Tracking System: Transparently audits and records dependency trees per paper using private Lean axioms and tools like `lake exe axioms`.\n• Deep Historical Coverage: Sharded repository structure spanning modern arXiv preprints all the way back to pre-1500 texts.\n\nWhether you are a formal verification researcher, mathematician, or AI engineer working at the intersection of automated theorem proving and machine learning, this gives you a goldmine of verified definitions and proofs to accelerate your own Lean 4 projects. \n\n🔗 Dive into the code and inspect the machine-checked proofs today:\nhttps://github.com/google-deepmind/formal-papers\n\n👇 How are you using Lean 4 in your current workflow? Drop a comment below and let's discuss!\n\n#Lean4 #FormalVerification #ArtificialIntelligence #GoogleDeepMind #MachineLearning #SoftwareEngineering #Mathematics #OpenSource",
+      "image_file": "3_google-deepmind_formal-papers.png",
+      "photo_id": "122136617235476221",
+      "published_post_id": null,
+      "published_at": null
+    },
+    {
+      "rank": 4,
+      "repo_name": "deepseek-ai/deepseek-harness",
+      "caption": "Tired of wrestling with rigid, monolithic AI agent architectures? \n\nDeepSeek-AI just dropped deepseek-harness, an open-source agent runtime that completely redefines modular AI agent development. 🚀\n\nThe Problem: Building custom agents usually means getting locked into inflexible frameworks where adding new tools, behaviors, or UI overlays requires rewriting core logic from scratch.\n\nThe Solution: DeepSeek Harness leverages an innovative \"everything-is-a-plugin\" architecture powered by Cordis. Every single component functions as a plug-and-play plugin, giving you ultimate modularity and spatiotemporal composability. \n\n🔥 Key Features:\n• Fully modular architecture where everything is a plugin\n• Out-of-the-box local Web UI accessible via npx or source checkout\n• Rapidly evolving developer preview for cutting-edge agent composition\n• Comprehensive tooling with pnpm and make targets for seamless local builds and live client reloading\n\nWhether you are building custom multi-agent workflows or extending runtimes with specialized tool-use capabilities, this framework lets you assemble, test, and deploy custom behaviors with zero friction. Stop reinventing the wheel.\n\nCheck out the repo and start building today:\nhttps://github.com/deepseek-ai/deepseek-harness\n\n👇 How are you structuring your AI agent runtimes? Drop a comment below and let us know your favorite architectural patterns!\n\n#DeepSeek #AIEngineering #LLMs #ArtificialIntelligence #OpenSource #SoftwareDevelopment #MachineLearning",
+      "image_file": "4_deepseek-ai_deepseek-harness.png",
+      "photo_id": "122136617283476221",
+      "published_post_id": null,
+      "published_at": null
+    },
+    {
+      "rank": 5,
+      "repo_name": "ibelick/skills",
+      "caption": "Stop writing boilerplate agent prompts and level up your AI coding workflows with ibelick/skills, a curated library of modular instructions for building production-grade UI, design systems, and product videos using autonomous agents.\n\nTired of vague AI outputs when building frontends? The struggle is real: getting autonomous coding agents to match high design standards usually takes endless trial and error. ibelick/skills bridges the gap between vague human intent and precise agent execution by standardizing complex frontend, design, and product creation workflows.\n\nHere is what makes it a game-changer for your workflow:\n\n🧩 Modular Skill Architecture: Easily add, manage, and execute targeted agent workflows via simple CLI commands like npx skills add.\n🎨 Deep UI Automation: Use extract-taste to turn reference sites into real code canvases, and create-design-md to standardize product design tokens instantly.\n🎥 Specialized Creative Execution: Leverage filming-software and photographing-software to let agents produce professional product videos and mockups with realistic camera moves and device frames.\n🛠️ Frontend Health & Compliance: Run built-in skills for fixing accessibility issues, diagnosing motion performance bottlenecks, and auditing UI surfaces.\n\nStop wasting time on prompt engineering and start shipping polished, production-ready interfaces with your coding agents.\n\nCheck it out on GitHub:\nhttps://github.com/ibelick/skills\n\nWhat is your biggest pain point when using AI coding agents for frontend design? Drop a comment below and let us know!\n\n#ArtificialIntelligence #WebDevelopment #Frontend #AIDev #OpenSource #CodingAgents",
+      "image_file": "5_ibelick_skills.png",
+      "photo_id": "122136617337476221",
+      "published_post_id": null,
+      "published_at": null
+    }
+  ]
+}

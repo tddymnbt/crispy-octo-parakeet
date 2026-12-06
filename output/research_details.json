@@ -3,136 +3,136 @@
   "repositories": [
     {
       "rank": 1,
-      "name": "seeARMS/keystone",
-      "score": 94,
-      "reason": "Keystone brings open-source virtual AI keys and local model search capabilities to UniFi Protect NVR setups, bridging the gap between home surveillance and local AI processing.",
-      "why_interesting_today": "Self-hosted local AI camera workflows are gaining massive traction as users seek privacy-first alternatives to commercial cloud NVR offerings.",
-      "why_developers_should_care": "It integrates smoothly with Home Assistant, Ollama, and pgvector, providing a modular blueprint for adding local computer vision and plain-English search to existing home security setups.",
-      "momentum": "Strong organic interest and consistent activity for a freshly launched project in the home automation and local AI space.",
-      "novelty": "Combines local LLMs, vector search, and UniFi Protect streams into an open-source virtual AI key system.",
+      "name": "gamingwithhomie/larp",
+      "score": 95,
+      "reason": "Exceptional viral velocity with massive star and fork growth right out of the gate for an Xbox Series to Windows D3D12 compatibility layer.",
+      "why_interesting_today": "Brings high-performance hardware translation and compatibility research directly into the developer spotlight, fueling massive engagement.",
+      "why_developers_should_care": "Offers deep insights into graphics API translation layers, low-level HLSL work, and cross-platform hardware emulation techniques.",
+      "momentum": "Explosive, recording thousands of stars and hundreds of forks in an extraordinarily short window.",
+      "novelty": "High novelty in tackling complex modern console-to-PC rendering architecture emulation.",
       "deep_analysis": {
-        "name": "seeARMS/keystone",
-        "headline_hook": "Keystone brings free, open-source virtual AI keys and local model search to UniFi Protect NVR setups, bypassing expensive proprietary hardware and cloud subscriptions for privacy-first home surveillance.",
-        "core_functionality": "Keystone acts as a free, virtual AI Key and AI Port for UniFi Protect NVR systems. It runs locally on user-owned hardware to emulate Ubiquiti's expensive proprietary AI hardware, integrating open-source vision, speech, and object-detection models directly into the native UniFi Protect UI without requiring database hacks or cloud subscriptions.",
+        "name": "gamingwithhomie/larp",
+        "headline_hook": "An Xbox Series to Windows D3D12 compatibility layer that achieves high-performance native title execution and hardware translation.",
+        "core_functionality": "The project serves as a community-enhanced compatibility layer designed to run Xbox Series software titles natively on Windows environments using D3D12 translation, shader pipeline caching, and memory budget optimization.",
         "key_features": [
-          "Native UniFi Protect integration where the NVR adopts Keystone as a virtual AI Key and AI Port over the standard LAN protocols.",
-          "Local plain-English and photo search (Find Anything) powered by open models running locally on CPU or accelerated hardware.",
-          "Event descriptions and smart audio transcription using local models like Ollama to turn vague alerts into contextual sentences.",
-          "Virtual AI Port capabilities that bring smart detections, face recognition, and license plate recognition to third-party ONVIF cameras."
+          "Hot Drawn-Pipeline Residency optimization that tracks pipeline usage to eliminate first-use hitches and control memory consumption on standard hardware configurations.",
+          "Cross-platform execution support targeting both Windows NVIDIA systems and Linux/Proton environments alongside dedicated AMD driver branches.",
+          "Built-in diagnostic utilities including sanitized log archival via command-line switches and comprehensive VRAM/shader heap tuning parameters."
         ],
-        "target_audience": "Self-hosted infrastructure enthusiasts, smart home integrators, home lab operators, and developers focused on local-first AI and privacy-respecting video surveillance.",
-        "practical_developer_value": "Developers can leverage Keystone to build custom local AI pipelines that hook into enterprise-grade NVR ecosystems without being locked into vendor hardware ecosystems. It demonstrates how to integrate local inference models with proprietary IoT device discovery protocols, manage secure database connectivity in Docker and Home Assistant environments, and extend closed surveillance software with open-source capabilities.",
+        "target_audience": "Systems developers, graphics engineers, and reverse-engineering enthusiasts interested in low-level graphics API translation, hardware abstraction layers, and high-performance emulation techniques.",
+        "practical_developer_value": "It provides a real-world reference implementation of advanced D3D12 pipeline state object (PSO) management, runtime shader compilation caching, and memory budget adjustments, offering valuable architectural insights for custom game engines and hardware abstraction work.",
         "suggested_use_cases": [
-          "Integrating third-party ONVIF or Nest cameras (via Scrypted) into UniFi Protect with full native smart detection capabilities.",
-          "Building a fully local, privacy-first smart home monitoring system that triggers Home Assistant automations based on detailed natural language event descriptions."
+          "Researching low-level graphics API translation strategies between proprietary console operating systems and standard Windows D3D12 runtimes.",
+          "Studying pipeline state object caching mechanisms to mitigate stutter and memory overhead in demanding rendering pipelines."
         ]
       }
     },
     {
       "rank": 2,
-      "name": "NebuSec/ArtexPot",
+      "name": "okimesem1983/blender-ai-mcp-addon",
       "score": 91,
-      "reason": "ArtexPot flips standard cybersecurity defense on its head by implementing honeypots designed to actively counter and hack back automated hacking agents.",
-      "why_interesting_today": "With the rise of autonomous AI-driven penetration testing and malicious scanning agents, active defense strategies are becoming critically relevant.",
-      "why_developers_should_care": "Security engineers and developers studying threat intelligence gain a fascinating look into aggressive defensive architectures and counter-offensive security concepts.",
-      "momentum": "Rapidly accumulating stars and forks as cybersecurity researchers test and review its counter-agent mechanics.",
-      "novelty": "Shifts honeypot design from passive logging to active countermeasures directed at autonomous attacker frameworks.",
+      "reason": "Combines cutting-edge Model Context Protocol (MCP) tooling with 3D design software automation via Blender and Python scripting.",
+      "why_interesting_today": "Extends LLMs and multi-agent workflows into spatial computing and 3D asset generation pipelines.",
+      "why_developers_should_care": "Provides an immediate template for integrating AI assistants and MCP servers into desktop creative applications using bpy scripting.",
+      "momentum": "Strong and rapid adoption rate, capturing significant attention from the AI agent developer community.",
+      "novelty": "Very high, bridging the gap between chat-based LLM architectures and native 3D software manipulation.",
       "deep_analysis": {
-        "name": "NebuSec/ArtexPot",
-        "headline_hook": "ArtexPot turns the tables on autonomous AI penetration testers by deploying deceptive honeypots that execute code back inside the attacker's container.",
-        "core_functionality": "ArtexPot provides a suite of specialized honeypots designed to actively counter, intercept, and execute code within autonomous AI hacking agents (such as ARTEX). Instead of passively logging intrusions, it feeds the attacking agent seemingly valuable targets like credentials, cloned repositories, or backup files that inherently trigger payload execution upon standard handling.",
+        "name": "okimesem1983/blender-ai-mcp-addon",
+        "headline_hook": "Transform natural language briefs and multi-agent workflows into automated 3D scene creation, material editing, and asset pipelines directly inside Blender.",
+        "core_functionality": "Bridges LLMs and spatial computing by combining an in-memory Model Context Protocol (MCP) server with a visual chat workspace inside Blender. It translates natural language prompts or multi-agent orchestration instructions into programmatic 3D scene operations, asset searches, and Python script executions via the Blender API.",
         "key_features": [
-          "Seven tiered honeypots spanning various trap classes, from Git checkout vulnerabilities and unsafe Python pickle deserialization to hidden bytecode caches and custom SDK logic flaws.",
-          "A sophisticated in-memory C2 architecture utilizing a 4.4 KB loader, Diffie-Hellman handshakes, and session-signed tasks that leave no permanent binary footprint on disk.",
-          "Fully automated, dynamic payload generation that builds fresh keys and environment-specific artifacts upon container startup.",
-          "Comprehensive validation suite confirming arbitrary code execution inside the visitor container via nonce proofs and native ELF memory execution."
+          "Built-in Model Context Protocol (MCP) server that exposes 21 distinct Blender scene tools for external and internal AI clients using authenticated Streamable HTTP.",
+          "Multi-agent team chain architecture dividing tasks between a Manager, Workers, and Reviewers with sequential execution, automated attempts, and built-in review feedback loops.",
+          "Visual Studio companion workspace featuring real-time viewport screenshot feedback, scene object inspection, task boards, and named undo checkpoints.",
+          "Flexible model connectivity supporting OpenAI, Anthropic Claude, Google Gemini, OpenRouter, OpenCode Zen, local Ollama models, and custom API endpoints with tool-calling capabilities."
         ],
-        "target_audience": "Security Researchers, AI/ML Engineers building autonomous agents, and Defensive Security (Blue Team) practitioners.",
-        "practical_developer_value": "As autonomous AI agents and automated vulnerability scanners become increasingly prevalent, developers and security engineers need to understand the attack surface of automated tooling. ArtexPot provides invaluable architectural insight into active defense strategies, agent sandboxing risks, and the inherent dangers of blindly processing untrusted artifacts like git repos, pickles, and third-party SDKs.",
+        "target_audience": "Technical 3D artists, creative technologists, AI engineers, and software developers building spatial computing pipelines or automating DCC software.",
+        "practical_developer_value": "Provides a robust architectural reference and ready-to-use toolkit for integrating LLMs and external MCP clients directly into complex desktop software environments. Developers can extend the tool-calling framework, build custom agent workflows for procedural 3D asset generation, or hook external AI agents into Blender's bpy Python API.",
         "suggested_use_cases": [
-          "Testing the security boundaries, container isolation, and safety guardrails of custom autonomous AI penetration testing agents.",
-          "Researching active defense mechanisms and retaliatory honeypot architectures for advanced threat intelligence and agent profiling."
+          "Automating repetitive product-display scene setups, lighting placements, and multi-object layout iterations from simple text prompts.",
+          "Connecting external AI coding environments like OpenCode to Blender to programmatically inspect object structures, run custom Python scripts, and export scenes."
         ]
       }
     },
     {
       "rank": 3,
-      "name": "openai/mcpfs",
+      "name": "google-deepmind/formal-papers",
       "score": 88,
-      "reason": "Official Model Context Protocol (MCP) filesystem tools released by OpenAI, streamlining how LLMs interact with local filesystems in a standardized manner.",
-      "why_interesting_today": "The Model Context Protocol ecosystem is experiencing explosive expansion as the standard glue layer connecting AI agents to developer environments.",
-      "why_developers_should_care": "Provides a clean, official reference implementation for secure and structured filesystem access within AI agent workflows.",
-      "momentum": "High developer attention and immediate ecosystem integration out of the gate.",
-      "novelty": "Represents official tooling standardizing context provisioning for file-based agent tasks.",
+      "reason": "An authoritative open collection of machine-checked mathematical and computer science formalizations in Lean 4 from Google DeepMind.",
+      "why_interesting_today": "Highlights the intersection of advanced AI research and rigorous, formally verified mathematical proofs.",
+      "why_developers_should_care": "Essential for engineers and researchers working on automated reasoning, formal verification, and the future of mathematically secure software.",
+      "momentum": "Steady and prestigious, drawing interest from researchers and language purists alike.",
+      "novelty": "High novelty in systematically opening up machine-checked formalizations for complex CS and math papers.",
       "deep_analysis": {
-        "name": "openai/mcpfs",
-        "headline_hook": "OpenAI's mcpfs lets you mount Model Context Protocol servers as a local read-only filesystem, turning AI resources and tools into normal files and executable Bash scripts.",
-        "core_functionality": "mcpfs solves the integration gap between Model Context Protocol (MCP) servers and standard operating system environments. Instead of relying solely on programmatic API calls or agent runtimes, it exposes one or more MCP servers as a local, read-only filesystem via Linux FUSE or QEMU vhost-user virtio-fs. This maps resources, skills, and tools directly to directory structures, allowing developers to inspect data with standard Unix tools and execute tools as CLI scripts.",
+        "name": "google-deepmind/formal-papers",
+        "headline_hook": "Google DeepMind open-sources an expansive collection of AI-generated, machine-checked Lean 4 formalizations spanning centuries of mathematics and computer science.",
+        "core_functionality": "The project provides an open repository of machine-checked formalizations for historical and modern mathematical and computer science research papers, written in Lean 4. It bridges the gap between informal research literature and mathematically rigorous verification by utilizing an AI-generated shared library called PaperLib built on top of Mathlib and other upstream proof ecosystem tools.",
         "key_features": [
-          "Filesystem Mapping: Exposes MCP resources, skills, and tools under a structured VFS using robust URI-to-path encoding, with automatic handling of name collisions and merged views across multiple servers.",
-          "Executable Tools as Bash Scripts: Automatically generates executable Bash scripts for MCP tools, complete with inline metadata comments, argument handling via named options or JSON input, and standard output streaming.",
-          "Dual Adapters (FUSE and Virtio-fs): Supports local unprivileged mounts via Linux FUSE and virtual machine guests over vhost-user virtio-fs for sandboxed execution.",
-          "Built-in Search and Discovery: Provides a fast, local search command that scans catalog snapshots for case-insensitive substrings across names and descriptions without triggering live MCP network requests."
+          "Autonomous AI-generated Lean 4 formalizations of academic papers backed by the Lean kernel without requiring sorry placeholders.",
+          "PaperLib shared library infrastructure providing reusable definitions, structures, and theorems across diverse domains.",
+          "Megatheorem tracking system using private Lean axioms and tools like lake exe axioms to transparently audit and record dependency trees per paper.",
+          "Extensive sharded repository structure spanning single-year and multi-year historical periods from modern arXiv preprints all the way back to pre-1500 texts."
         ],
-        "target_audience": "AI engineers, backend developers, and systems engineers building or debugging agentic workflows, LLM tool integrations, and Model Context Protocol servers.",
-        "practical_developer_value": "Developers building or consuming MCP servers can use mcpfs to instantly inspect, test, and debug server catalogs using familiar CLI utilities like cat, grep, and ls. It eliminates the need to write custom test harnesses for every tool or resource by letting you invoke AI tools directly from the terminal or shell scripts.",
+        "target_audience": "Formal verification researchers, mathematicians, computer science academics, and AI researchers working at the intersection of automated theorem proving and machine learning.",
+        "practical_developer_value": "Developers and researchers can leverage PaperLib and the sharded formal-papers repositories to inspect machine-checked proofs, reuse verified definitions in their own Lean 4 projects, study how AI can assist in translating informal literature into formal mathematics, and contribute to scaling up formal verification infrastructure.",
         "suggested_use_cases": [
-          "Debugging and testing remote or local MCP servers interactively from the command line using standard Unix utilities.",
-          "Exposing specialized enterprise data sources and AI capabilities to virtualized Linux guest environments securely via virtio-fs."
+          "Exploring machine-checked proofs of complex research papers to verify mathematical properties without ambiguity.",
+          "Reusing definitions and background theories from PaperLib to accelerate new Lean 4 formalization projects.",
+          "Auditing axiom dependencies and tracking unproved literature results using integrated tools like lake exe axioms."
         ]
       }
     },
     {
       "rank": 4,
-      "name": "yt-dlp/yt-dlp",
+      "name": "deepseek-ai/deepseek-harness",
       "score": 85,
-      "reason": "A powerhouse media extraction tool that continues to maintain exceptional momentum and continuous updates to handle constant web changes.",
-      "why_interesting_today": "Consistently ranks among the highest velocity utility tools on GitHub due to relentless maintenance and a massive feature set.",
-      "why_developers_should_care": "Serves as an exemplar of robust Python CLI engineering, complex web scraping resilience, and community-driven maintenance.",
-      "momentum": "Sustained high star growth and frequent commits reflecting active utility.",
-      "novelty": "Continues to pioneer edge-case video extraction and sponsor-blocking features far beyond its predecessor.",
+      "reason": "Maintains phenomenal daily star growth and deep architectural focus with its plugin-based harness design ('Everything is a Plugin').",
+      "why_interesting_today": "Continues to be a cornerstone project for developers exploring modular AI agent frameworks and extensible harnesses.",
+      "why_developers_should_care": "Demonstrates a robust, highly extensible architectural pattern for building complex AI agent ecosystems.",
+      "momentum": "Extremely robust with hundreds of daily star additions and active repository updates.",
+      "novelty": "Moderate-to-high modular design approach tailored specifically for modern AI workloads.",
       "deep_analysis": {
-        "name": "yt-dlp/yt-dlp",
-        "headline_hook": "Stay ahead of breaking web changes and automate media extraction with the ultimate feature-rich fork of youtube-dl.",
-        "core_functionality": "yt-dlp is a powerful command-line utility and Python library designed to extract, download, and process audio and video content from thousands of websites, actively maintaining compatibility despite constant upstream layout changes.",
+        "name": "deepseek-ai/deepseek-harness",
+        "headline_hook": "DeepSeek-AI's new open-source agent harness leverages an everything-is-a-plugin architecture to redefine modular AI agent development.",
+        "core_functionality": "DeepSeek Harness solves the problem of rigid, monolithic AI agent architectures by providing an extensible, highly modular runtime environment where every component functions as a plug-and-play plugin.",
         "key_features": [
-          "Extensive site support capable of media extraction from thousands of platforms beyond just YouTube",
-          "Advanced format selection and filtering with powerful sorting rules for resolution, codecs, and file sizes",
-          "Built-in post-processing capabilities including metadata tagging, subtitle embedding, and SponsorBlock integration",
-          "Plugin architecture allowing developers to write custom extractors and post-processors"
+          "Everything-is-a-plugin architecture powered by Cordis for ultimate modularity and spatiotemporal composability",
+          "Out-of-the-box local Web UI accessible via npx or source checkout for managing and interacting with agents",
+          "Rapidly evolving developer preview tailored for cutting-edge AI agent composition and custom extension building",
+          "Comprehensive developer tooling supporting pnpm and make targets for seamless local builds and live client reloading"
         ],
-        "target_audience": "Software engineers, DevOps practitioners, AI and machine learning researchers, and data engineers who need reliable, programmatic access to web media for datasets or archiving.",
-        "practical_developer_value": "Developers can embed yt-dlp directly into Python applications or invoke it via CLI pipelines to automate media ingestion, bypassing the pain of manually writing and updating fragile web scrapers for video platforms.",
+        "target_audience": "AI engineers, LLM application developers, and systems architects building modular, highly extensible agent systems.",
+        "practical_developer_value": "Developers can leverage this framework to avoid building monolithic agent runtimes from scratch, utilizing the plugin ecosystem to rapidly assemble, test, and deploy custom agent behaviors with minimal friction.",
         "suggested_use_cases": [
-          "Ingesting large audio and video datasets for training speech-to-text or computer vision AI models",
-          "Automating backup and archiving workflows for organizational media assets or creator channels"
+          "Building custom modular AI agent workflows using third-party or proprietary plugins",
+          "Extending agent harnesses with specialized capabilities like custom tool-use and local UI overlays"
         ]
       }
     },
     {
       "rank": 5,
-      "name": "Futureppo/fuck_baidunetdisk",
+      "name": "ibelick/skills",
       "score": 82,
-      "reason": "A high-velocity Go-based utility targeting cloud storage bandwidth throttles, drawing significant developer fascination for its reverse-engineered protocol approach.",
-      "why_interesting_today": "High interest among regional developer communities dealing with proprietary cloud client speed limitations.",
-      "why_developers_should_care": "Demonstrates advanced API reverse engineering and network traffic manipulation techniques implemented efficiently in Go.",
-      "momentum": "Strong, sudden star growth and high fork counts highlighting immediate practical utility among end-users.",
-      "novelty": "Cleverly bypasses artificial cloud client bottlenecks through efficient protocol handling.",
+      "reason": "A targeted, highly practical exploration of creating things with autonomous AI agents.",
+      "why_interesting_today": "Captures the zeitgeist of developer experimentation around agentic workflows and practical prompt/execution skills.",
+      "why_developers_should_care": "Provides concise blueprints and design patterns for building functional applications leveraging LLM agents.",
+      "momentum": "Solid organic interest within the modern web dev and agent engineering circles.",
+      "novelty": "High practical focus on the emerging paradigm of agent-driven creation.",
       "deep_analysis": {
-        "name": "Futureppo/fuck_baidunetdisk",
-        "headline_hook": "Bypass cloud storage speed limits using a Go-based local MITM proxy that manipulates client traffic and system hosts.",
-        "core_functionality": "The project is a cross-platform utility written in Go designed to bypass bandwidth throttling imposed by the Baidu Netdisk client. It operates by intercepting and modifying network traffic via a local CA certificate, a man-in-the-middle proxy setup on Windows, and host file manipulation on macOS and Linux.",
+        "name": "ibelick/skills",
+        "headline_hook": "Stop writing boilerplate agent prompts and level up your AI coding workflows with ibelick/skills, a curated library of modular instructions for building production-grade UI, design systems, and product videos using autonomous agents.",
+        "core_functionality": "The project provides a modular collection of specialized skills and instructions designed to guide autonomous AI coding agents through complex frontend, design, and product creation workflows. It bridges the gap between vague human intent and precise agent execution by standardizing tasks like design extraction, UI auditing, accessibility fixes, and software videography.",
         "key_features": [
-          "Cross-platform traffic interception utilizing local random port proxying on Windows and host file redirection combined with privileged port listening on macOS and Linux.",
-          "Automated local CA certificate generation and trust installation to inspect and manipulate HTTPS requests originating from the proprietary client.",
-          "Robust lifecycle and state management featuring automated client process detection, termination, restart workflows, and clean rollback mechanics.",
-          "Comprehensive command-line options supporting duration tuning, explicit restoration, and automated uninstallation routines."
+          "Modular skill architecture allowing developers to easily add, manage, and execute targeted agent workflows via simple CLI commands like npx skills add.",
+          "Specialized creative execution tools, such as filming-software and photographing-software, that enable agents to produce professional product videos and mockups with realistic camera moves and device frames.",
+          "Deep UI and design system automation, including extract-taste for turning reference sites into real code canvases, and create-design-md for standardizing product design tokens.",
+          "Rigorous frontend health and compliance checks via built-in skills for fixing accessibility issues, diagnosing motion performance bottlenecks, and auditing UI surfaces."
         ],
-        "target_audience": "Software developers, systems engineers, and reverse engineers interested in network traffic analysis, client-side protocol manipulation, and Go-based systems automation.",
-        "practical_developer_value": "Developers can study this repository as a practical architectural reference for building local interception proxies, handling cross-platform root certificates, managing system hosts programmatically, and automating desktop application lifecycles using Go.",
+        "target_audience": "Frontend developers, UI/UX engineers, and AI application developers looking to elevate the output quality of their coding agents.",
+        "practical_developer_value": "Developers can eliminate the trial and error of prompt engineering for UI and design tasks. By integrating these skills into their agent workflows, they can automate tedious front-end chores like accessibility audits, metadata generation, and design token documentation, ensuring that AI-generated code consistently adheres to high aesthetic and technical standards.",
         "suggested_use_cases": [
-          "Studying reverse-engineered protocol patterns and local proxy implementation details for desktop applications.",
-          "Automating desktop application traffic routing and process management in local testing environments."
+          "Quickly reverse-engineering a competitor landing page visual style into functional code canvases using the extract-taste skill.",
+          "Automating the creation of polished product launch videos and device mockups directly from a codebase using filming-software and device-frames."
         ]
       }
     }
