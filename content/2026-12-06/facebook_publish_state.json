@@ -35,8 +35,8 @@
       "caption": "Tired of your video scrapers breaking every time a site updates its layout? 🛑\n\nMeet yt-dlp, the ultimate feature-rich command-line utility and Python library designed to effortlessly extract, download, and process media from thousands of websites. While upstream projects stall, this active fork stays ahead of breaking web changes so your data pipelines don't have to.\n\nWhether you are an AI researcher building large-scale speech-to-text or computer vision datasets, a DevOps engineer automating media archives, or a developer looking to programmatically ingest content, yt-dlp saves you from writing and maintaining fragile custom scrapers.\n\n🔥 Key Features:\n• Massive Platform Support: Extract media far beyond just YouTube across thousands of sites.\n• Advanced Format Filtering: Use powerful sorting rules for resolutions, codecs, and file sizes.\n• Built-in Post-Processing: Automatically handle metadata tagging, subtitle embedding, and SponsorBlock integration.\n• Extensible Architecture: Leverage the Python API or write custom extractors using the plugin system.\n\nStop wasting time fixing broken ingestion scripts and integrate a reliable media extraction engine into your workflow today.\n\n👉 Get it on GitHub: https://github.com/yt-dlp/yt-dlp\n\nDrop a comment below and let us know: are you using yt-dlp for AI datasets, archiving, or custom automation pipelines? 👇\n\n#Python #SoftwareEngineering #MachineLearning #OpenSource #DevOps #DataScience #WebScraping #Coding",
       "image_file": "4_yt-dlp_yt-dlp.png",
       "photo_id": "122136355053476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122136491523476221",
+      "published_at": "2026-12-06T19:00:39.452725+08:00"
     },
     {
       "rank": 5,
