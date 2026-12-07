@@ -44,8 +44,8 @@
       "caption": "Stop writing boilerplate agent prompts and level up your AI coding workflows with ibelick/skills, a curated library of modular instructions for building production-grade UI, design systems, and product videos using autonomous agents.\n\nTired of vague AI outputs when building frontends? The struggle is real: getting autonomous coding agents to match high design standards usually takes endless trial and error. ibelick/skills bridges the gap between vague human intent and precise agent execution by standardizing complex frontend, design, and product creation workflows.\n\nHere is what makes it a game-changer for your workflow:\n\n🧩 Modular Skill Architecture: Easily add, manage, and execute targeted agent workflows via simple CLI commands like npx skills add.\n🎨 Deep UI Automation: Use extract-taste to turn reference sites into real code canvases, and create-design-md to standardize product design tokens instantly.\n🎥 Specialized Creative Execution: Leverage filming-software and photographing-software to let agents produce professional product videos and mockups with realistic camera moves and device frames.\n🛠️ Frontend Health & Compliance: Run built-in skills for fixing accessibility issues, diagnosing motion performance bottlenecks, and auditing UI surfaces.\n\nStop wasting time on prompt engineering and start shipping polished, production-ready interfaces with your coding agents.\n\nCheck it out on GitHub:\nhttps://github.com/ibelick/skills\n\nWhat is your biggest pain point when using AI coding agents for frontend design? Drop a comment below and let us know!\n\n#ArtificialIntelligence #WebDevelopment #Frontend #AIDev #OpenSource #CodingAgents",
       "image_file": "5_ibelick_skills.png",
       "photo_id": "122136617337476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122136743049476221",
+      "published_at": "2026-12-07T23:00:41.708139+08:00"
     }
   ]
 }
