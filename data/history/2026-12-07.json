@@ -1,0 +1,407 @@
+{
+  "snapshot_date": "2026-12-07",
+  "generated_at": "2026-12-07T23:00:57.428226+00:00",
+  "candidate_count": 40,
+  "repositories": [
+    {
+      "name": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "stars": 503531,
+      "forks": 56958,
+      "language": "Python",
+      "created_at": "2016-03-20T23:49:42Z",
+      "updated_at": "2026-12-07T23:00:06Z",
+      "pushed_at": "2026-12-05T18:29:59Z"
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "stars": 492481,
+      "forks": 118789,
+      "language": "TypeScript",
+      "created_at": "2026-04-14T00:51:32Z",
+      "updated_at": "2026-12-07T22:55:09Z",
+      "pushed_at": "2026-12-07T23:00:09Z"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "stars": 460033,
+      "forks": 47390,
+      "language": "TypeScript",
+      "created_at": "2014-12-24T17:49:19Z",
+      "updated_at": "2026-12-07T23:00:25Z",
+      "pushed_at": "2026-12-07T22:49:16Z"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "stars": 403427,
+      "forks": 67472,
+      "language": "Python",
+      "created_at": "2013-10-11T06:50:37Z",
+      "updated_at": "2026-12-07T23:00:31Z",
+      "pushed_at": "2026-12-07T22:04:33Z"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "stars": 395808,
+      "forks": 83115,
+      "language": "TypeScript",
+      "created_at": "2025-11-24T10:16:47Z",
+      "updated_at": "2026-12-07T22:41:10Z",
+      "pushed_at": "2026-12-07T22:57:37Z"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "stars": 344137,
+      "forks": 16080,
+      "language": null,
+      "created_at": "2015-06-01T02:33:17Z",
+      "updated_at": "2026-12-07T22:53:23Z",
+      "pushed_at": "2026-12-06T11:51:14Z"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "stars": 341975,
+      "forks": 29034,
+      "language": "Shell",
+      "created_at": "2026-02-03T11:15:53Z",
+      "updated_at": "2026-12-07T22:59:09Z",
+      "pushed_at": "2026-12-07T11:12:22Z"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "stars": 338651,
+      "forks": 29197,
+      "language": "Python",
+      "created_at": "2014-06-27T21:00:06Z",
+      "updated_at": "2026-12-07T22:53:28Z",
+      "pushed_at": "2026-12-05T17:10:40Z"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "stars": 334424,
+      "forks": 29941,
+      "language": "Shell",
+      "created_at": "2025-10-09T19:45:18Z",
+      "updated_at": "2026-12-07T23:00:17Z",
+      "pushed_at": "2026-12-07T22:27:00Z"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "stars": 318471,
+      "forks": 46629,
+      "language": "JavaScript",
+      "created_at": "2026-01-18T00:51:51Z",
+      "updated_at": "2026-12-07T22:59:43Z",
+      "pushed_at": "2026-12-07T20:54:38Z"
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "stars": 291927,
+      "forks": 36674,
+      "language": "TypeScript",
+      "created_at": "2026-08-13T11:56:32Z",
+      "updated_at": "2026-12-07T22:53:28Z",
+      "pushed_at": "2026-12-05T14:05:59Z"
+    },
+    {
+      "name": "practical-tutorials/project-based-learning",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
+      "stars": 291170,
+      "forks": 36921,
+      "language": "Python",
+      "created_at": "2017-04-12T05:07:46Z",
+      "updated_at": "2026-12-07T22:53:18Z",
+      "pushed_at": "2026-12-07T06:42:19Z"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 269009,
+      "forks": 61380,
+      "language": "Python",
+      "created_at": "2025-07-22T22:22:28Z",
+      "updated_at": "2026-12-07T23:00:13Z",
+      "pushed_at": "2026-12-07T22:58:45Z"
+    },
+    {
+      "name": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "stars": 257652,
+      "forks": 67193,
+      "language": "C",
+      "created_at": "2011-09-04T22:48:12Z",
+      "updated_at": "2026-12-07T22:34:12Z",
+      "pushed_at": "2026-12-07T21:11:56Z"
+    },
+    {
+      "name": "react/react",
+      "url": "https://github.com/react/react",
+      "stars": 252506,
+      "forks": 52142,
+      "language": "JavaScript",
+      "created_at": "2013-05-24T16:15:54Z",
+      "updated_at": "2026-12-07T21:56:34Z",
+      "pushed_at": "2026-12-07T22:03:18Z"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "stars": 231631,
+      "forks": 31685,
+      "language": "TypeScript",
+      "created_at": "2025-04-30T20:08:00Z",
+      "updated_at": "2026-12-07T22:29:49Z",
+      "pushed_at": "2026-12-07T22:50:31Z"
+    },
+    {
+      "name": "TheAlgorithms/Python",
+      "url": "https://github.com/TheAlgorithms/Python",
+      "stars": 226688,
+      "forks": 51371,
+      "language": "Python",
+      "created_at": "2016-07-16T09:44:01Z",
+      "updated_at": "2026-12-07T21:03:10Z",
+      "pushed_at": "2026-12-07T19:10:43Z"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars": 217980,
+      "forks": 11590,
+      "language": "TypeScript",
+      "created_at": "2024-04-15T21:02:29Z",
+      "updated_at": "2026-12-07T23:00:32Z",
+      "pushed_at": "2026-12-07T21:49:14Z"
+    },
+    {
+      "name": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "stars": 213683,
+      "forks": 19005,
+      "language": "Python",
+      "created_at": "2020-10-26T04:22:55Z",
+      "updated_at": "2026-12-07T23:00:02Z",
+      "pushed_at": "2026-12-06T23:03:52Z"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "stars": 213419,
+      "forks": 61778,
+      "language": "TypeScript",
+      "created_at": "2019-06-22T09:24:21Z",
+      "updated_at": "2026-12-07T22:50:26Z",
+      "pushed_at": "2026-12-07T22:46:25Z"
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "stars": 12650,
+      "forks": 1018,
+      "language": "Rust",
+      "created_at": "2026-12-02T18:09:07Z",
+      "updated_at": "2026-12-07T23:00:33Z",
+      "pushed_at": "2026-12-07T13:45:15Z"
+    },
+    {
+      "name": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "stars": 9149,
+      "forks": 1606,
+      "language": "HLSL",
+      "created_at": "2026-12-05T11:09:19Z",
+      "updated_at": "2026-12-07T23:00:16Z",
+      "pushed_at": "2026-12-07T22:56:43Z"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "stars": 5036,
+      "forks": 324,
+      "language": "C++",
+      "created_at": "2026-12-02T08:36:55Z",
+      "updated_at": "2026-12-07T22:58:45Z",
+      "pushed_at": "2026-12-06T18:15:46Z"
+    },
+    {
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "stars": 2967,
+      "forks": 162,
+      "language": "Rust",
+      "created_at": "2026-12-01T22:52:12Z",
+      "updated_at": "2026-12-07T22:50:01Z",
+      "pushed_at": "2026-12-01T22:52:24Z"
+    },
+    {
+      "name": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "stars": 2454,
+      "forks": 96,
+      "language": "Markdown",
+      "created_at": "2026-11-30T08:15:42Z",
+      "updated_at": "2026-12-07T22:59:01Z",
+      "pushed_at": "2026-12-04T08:41:04Z"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "stars": 2293,
+      "forks": 221,
+      "language": "JavaScript",
+      "created_at": "2026-12-06T05:12:35Z",
+      "updated_at": "2026-12-07T22:56:10Z",
+      "pushed_at": "2026-12-07T16:57:24Z"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "stars": 1811,
+      "forks": 211,
+      "language": "Python",
+      "created_at": "2026-12-02T20:52:39Z",
+      "updated_at": "2026-12-07T22:48:39Z",
+      "pushed_at": "2026-12-03T20:44:32Z"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "stars": 1441,
+      "forks": 128,
+      "language": "JavaScript",
+      "created_at": "2026-12-04T00:52:37Z",
+      "updated_at": "2026-12-07T22:57:45Z",
+      "pushed_at": "2026-12-05T21:00:14Z"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "stars": 1418,
+      "forks": 114,
+      "language": "C++",
+      "created_at": "2026-12-05T06:13:39Z",
+      "updated_at": "2026-12-07T22:59:47Z",
+      "pushed_at": "2026-12-06T15:36:13Z"
+    },
+    {
+      "name": "Futureppo/fuck_baidunetdisk",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "stars": 1378,
+      "forks": 349,
+      "language": "Go",
+      "created_at": "2026-11-30T11:52:19Z",
+      "updated_at": "2026-12-07T22:55:39Z",
+      "pushed_at": "2026-12-06T17:50:45Z"
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "stars": 1351,
+      "forks": 275,
+      "language": "HTML",
+      "created_at": "2026-12-01T11:45:03Z",
+      "updated_at": "2026-12-07T22:47:35Z",
+      "pushed_at": "2026-12-06T03:55:19Z"
+    },
+    {
+      "name": "LumineResearch/Lumine2",
+      "url": "https://github.com/LumineResearch/Lumine2",
+      "stars": 1337,
+      "forks": 167,
+      "language": "Python",
+      "created_at": "2026-11-30T13:16:58Z",
+      "updated_at": "2026-12-07T22:52:59Z",
+      "pushed_at": "2026-12-07T22:43:10Z"
+    },
+    {
+      "name": "seeARMS/keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "stars": 1313,
+      "forks": 144,
+      "language": "Python",
+      "created_at": "2026-12-01T19:40:17Z",
+      "updated_at": "2026-12-07T22:39:07Z",
+      "pushed_at": "2026-12-07T22:28:07Z"
+    },
+    {
+      "name": "google-deepmind/formal-papers",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "stars": 1266,
+      "forks": 146,
+      "language": "Lean",
+      "created_at": "2026-12-04T17:14:54Z",
+      "updated_at": "2026-12-07T22:58:17Z",
+      "pushed_at": "2026-12-07T22:43:23Z"
+    },
+    {
+      "name": "EchoStretch/kstuff-ng",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "stars": 1246,
+      "forks": 46,
+      "language": "C",
+      "created_at": "2026-11-30T01:52:39Z",
+      "updated_at": "2026-12-07T22:26:11Z",
+      "pushed_at": "2026-12-04T23:19:31Z"
+    },
+    {
+      "name": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "stars": 1188,
+      "forks": 345,
+      "language": "Python",
+      "created_at": "2026-11-30T23:33:35Z",
+      "updated_at": "2026-12-07T21:52:49Z",
+      "pushed_at": "2026-12-01T15:02:46Z"
+    },
+    {
+      "name": "MiniMax-AI/MiniMax-M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "stars": 1181,
+      "forks": 53,
+      "language": null,
+      "created_at": "2026-12-03T07:05:26Z",
+      "updated_at": "2026-12-07T21:33:56Z",
+      "pushed_at": "2026-12-04T07:22:21Z"
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "stars": 1151,
+      "forks": 129,
+      "language": "TypeScript",
+      "created_at": "2026-11-30T16:12:36Z",
+      "updated_at": "2026-12-07T10:49:21Z",
+      "pushed_at": "2026-12-01T10:49:09Z"
+    },
+    {
+      "name": "RX-003/g1-multiline-research",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "stars": 1085,
+      "forks": 457,
+      "language": "Python",
+      "created_at": "2026-12-03T15:07:52Z",
+      "updated_at": "2026-12-07T22:52:56Z",
+      "pushed_at": "2026-12-07T13:19:51Z"
+    },
+    {
+      "name": "antfu/img-auto-parallax",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "stars": 967,
+      "forks": 43,
+      "language": "TypeScript",
+      "created_at": "2026-11-30T07:59:14Z",
+      "updated_at": "2026-12-07T22:40:13Z",
+      "pushed_at": "2026-12-03T02:48:14Z"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "wrong-nebula/sculta",
+      "score": 96,
+      "reason": "A lightweight, pure-Rust headless Blender alternative specifically built for AI agents, integrating a 3D B-rep modeling engine and MCP server.",
+      "why_interesting_today": "Bridges the gap between AI code generation and 3D CAD/modeling capabilities without the bloated dependencies of traditional rendering software.",
+      "why_developers_should_care": "Enables AI agents to reliably generate, manipulate, and export 3D geometries (STEP, GLTF, 3MF) programmatically in resource-constrained environments.",
+      "momentum": "Exceptional traction with over 12.5k stars gained rapidly right after release, backed by solid fork ratios.",
+      "novelty": "High novelty; reimagining heavy design applications like Blender into a tiny, agent-native Rust library with MCP support."
+    },
+    {
+      "rank": 2,
+      "name": "LumineResearch/Lumine2",
+      "score": 92,
+      "reason": "Rapidly surging security/research framework showing intense activity and strong star growth (424 new stars) in Python.",
+      "why_interesting_today": "Capturing significant attention from security researchers and systems engineers looking for modern instrumentation toolsets.",
+      "why_developers_should_care": "Provides advanced diagnostic and security auditing capabilities that help developers harden complex applications.",
+      "momentum": "Fierce short-term momentum with high star and fork growth velocity.",
+      "novelty": "Brings fresh methodologies to systems analysis and vulnerability research."
+    },
+    {
+      "rank": 3,
+      "name": "HKUDS/Game-Anything",
+      "score": 89,
+      "reason": "An innovative agentic AI edtech project that merges browser game generation, reinforcement learning environments, and interactive learning.",
+      "why_interesting_today": "Explores how LLMs and reinforcement learning agents can dynamically create and interact with educational browser games.",
+      "why_developers_should_care": "Demonstrates practical agentic workflows for dynamic environment creation, useful for game developers and AI researchers alike.",
+      "momentum": "Strong early-stage traction with steady community adoption and high repository engagement.",
+      "novelty": "Combines game generation with automated agent play loops to deliver novel edtech experiences."
+    },
+    {
+      "rank": 4,
+      "name": "MiniMax-AI/MFlashKV",
+      "score": 87,
+      "reason": "A high-performance C++ systems library from MiniMax-AI focused on optimized key-value storage or memory management for large-scale LLM deployments.",
+      "why_interesting_today": "Addresses the critical engineering bottleneck of KV cache efficiency and memory overhead in production LLM inference pipelines.",
+      "why_developers_should_care": "Provides low-level performance improvements that backend and MLOps engineers can leverage to scale high-throughput AI infrastructure.",
+      "momentum": "Solid institutional backing and steady growth from the AI systems engineering community.",
+      "novelty": "Focuses on fine-grained infrastructure optimization for modern LLM serving workloads."
+    },
+    {
+      "rank": 5,
+      "name": "xikhar/pixelcore",
+      "score": 85,
+      "reason": "A specialized agent skill designed for generating pixel art games and animations.",
+      "why_interesting_today": "Showcases how modular 'skills' can be packaged to extend AI coding assistants (like Claude Code or Cursor) into creative domains.",
+      "why_developers_should_care": "Offers a plug-and-play pattern for embedding domain-specific artistic capabilities into autonomous developer workflows.",
+      "momentum": "Healthy adoption among developers experimenting with agentic extensions and workflow automation.",
+      "novelty": "Represents the emerging trend of packaging artistic capabilities as discrete, reusable agent skills."
+    }
+  ]
+}
