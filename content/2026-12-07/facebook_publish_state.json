@@ -26,8 +26,8 @@
       "caption": "🧠 What if centuries of breakthrough mathematics and computer science papers were translated into strictly machine-checked proofs using AI? \n\nGoogle DeepMind just open-sourced `formal-papers`, an expansive collection of AI-generated and machine-checked Lean 4 formalizations spanning historical and modern research literature! \n\nHistorically, bridging the gap between informal academic papers and mathematically rigorous verification has been a massive bottleneck. This repository solves that challenge by providing an open library of fully verified formalizations—backed entirely by the Lean kernel without requiring those pesky `sorry` placeholders. \n\n🚀 Key Features to Explore:\n• PaperLib Infrastructure: A shared library providing reusable definitions, structures, and theorems built on top of Mathlib across diverse domains.\n• Megatheorem Tracking System: Transparently audits and records dependency trees per paper using private Lean axioms and tools like `lake exe axioms`.\n• Deep Historical Coverage: Sharded repository structure spanning modern arXiv preprints all the way back to pre-1500 texts.\n\nWhether you are a formal verification researcher, mathematician, or AI engineer working at the intersection of automated theorem proving and machine learning, this gives you a goldmine of verified definitions and proofs to accelerate your own Lean 4 projects. \n\n🔗 Dive into the code and inspect the machine-checked proofs today:\nhttps://github.com/google-deepmind/formal-papers\n\n👇 How are you using Lean 4 in your current workflow? Drop a comment below and let's discuss!\n\n#Lean4 #FormalVerification #ArtificialIntelligence #GoogleDeepMind #MachineLearning #SoftwareEngineering #Mathematics #OpenSource",
       "image_file": "3_google-deepmind_formal-papers.png",
       "photo_id": "122136617235476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122136677853476221",
+      "published_at": "2026-12-07T15:00:47.048690+08:00"
     },
     {
       "rank": 4,
