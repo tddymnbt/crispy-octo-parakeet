@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-09",
+  "prepared_at": "2026-12-09T07:03:12.339904+08:00",
+  "posts": [
+    {
+      "rank": 1,
+      "repo_name": "affaan-m/ECC",
+      "caption": "Stop treating your AI coding assistant like a glorified autocomplete. 🤖✨\n\nIf you are tired of AI agents skipping tests, missing edge cases, and forgetting your project patterns mid-session, it is time to upgrade your workflow. Standalone chat models lack coordination, leaving you drowning in prompt engineering overhead. \n\nMeet ECC: an open-source agent harness operating system designed to supercharge autonomous coding assistants like Claude Code and Cursor. It transforms uncoordinated chat models into disciplined, production-ready software engineers. 🚀\n\nHere is what you get out of the box:\n• Massive Ecosystem: 72 specialized agents, 328 reusable skills, and legacy command shims covering TDD, architecture, security, and MLOps.\n• Full Lifecycle Management: Enforces strict planning, test verification, and automated self-review workflows from fresh execution contexts.\n• Cross-Platform Support: Native plugin paths for Claude Code and Codex, plus adapters for Cursor, Gemini, Copilot, and Zed.\n• AgentShield Security: Built-in security scanning and continuous learning that converts workflow wins into persistent memory.\n\nStop starting from scratch with every single prompt. Install a standardized engineering harness and let your agents handle complex repositories securely and reliably. 🛠️👇\n\nCheck it out on GitHub:\nhttps://github.com/affaan-m/ECC\n\nDrop a star if you are building with autonomous agents, and tell us in the comments how you plan to use ECC in your stack! ⭐\n\n#AICoding #SoftwareEngineering #ClaudeCode #Cursor #OpenSource #DeveloperTools #MachineLearning #DevSecOps",
+      "image_file": "1_affaan-m_ECC.png",
+      "photo_id": "122137080579476221",
+      "published_post_id": "1410193715501138_122137080789476221",
+      "published_at": "2026-12-09T07:03:15.787673+08:00"
+    },
+    {
+      "rank": 2,
+      "repo_name": "larpcity/larp",
+      "caption": "🎮 Running proprietary Xbox Series console titles natively on Windows desktop hardware just leveled up.\n\nMeet LarpCity/larp: an advanced D3D12 compatibility layer and runtime environment that translates console-specific APIs and game assets to run straight on standard PC hardware. \n\nIf you are a graphics programmer, emulation dev, or systems engineer working on low-level API translation, this repo is an absolute masterclass in cross-platform architecture.\n\n🔥 Key Features:\n• Advanced D3D12 API Translation: Maps console graphics pipelines directly to standard desktop GPU architectures.\n• Smart Resource Management: Built-in shader compilation and heap profile management for fine-tuning VRAM across GPU memory tiers.\n• Next-Gen Visuals: Integrated upscaling and frame generation support, including DLSS, FSR, and Mfg Unlocker packages.\n• Deep Diagnostics: Automated log-zipping, crash offset translation, and memory pool optimization.\n\nStudy low-level graphics translation techniques and analyze UMA memory management strategies for resource-constrained hardware. \n\n🔗 Check it out on GitHub: https://github.com/larpcity/larp\n\n💬 Drop a comment below: What is the hardest part of building cross-platform compatibility layers? Share your thoughts and tag a fellow systems engineer who needs to see this!\n\n#GameDev #GraphicsProgramming #Emulation #SoftwareEngineering #DirectX #OpenSource #DevCommunity",
+      "image_file": "2_larpcity_larp.png",
+      "photo_id": "122137080621476221",
+      "published_post_id": null,
+      "published_at": null
+    },
+    {
+      "rank": 3,
+      "repo_name": "sai2fast/zword",
+      "caption": "Tired of legacy reverse engineering tools dragging down your workflow with heavy GUIs and snail-pace decompilation? Meet Zword: a blazing-fast, Rust-based reverse engineering engine built specifically for AI agents, capable of decompiling whole binaries in seconds with complete byte-level accuracy.\n\nTraditional tools like Ghidra are memory-heavy and slow down modern security research and automated pipelines. Zword solves this bottleneck by offering a lightning-fast engine natively integrated with AI agents via the Model Context Protocol (MCP). It reads executables, firmware, app packages, and shared libraries, converting machine code into clean C pseudocode while tying every answer directly back to the original binary bytes.\n\nHere is what makes Zword a game-changer for developers and security engineers:\n⚡ Whole-binary high-speed decompilation: Process tens of thousands of functions in seconds using a fraction of the memory of traditional decompilers.\n🤖 Native MCP server integration: Allow multiple AI agents to execute one-call tools for searching, decompiling, analyzing cross-references, and diffing binaries.\n🧹 High-readability pseudocode output: Outperform standard tools by drastically reducing goto statements, eliminating placeholder names, and structuring clean types and imports.\n📦 Broad format support: Handle IPSWs, kernelcaches, dyld shared caches, APKs, IPAs, and console packages seamlessly while preserving original byte coordinates.\n\nWhether you are automating large-scale security audits in a CI/CD pipeline or empowering autonomous security agents to analyze closed-source software and firmware, Zword delivers unmatched speed and efficiency with zero heavy project setup required.\n\nCheck out the repository and level up your binary analysis workflow today:\nhttps://github.com/sai2fast/zword\n\nDrop a comment below and let us know how you plan to integrate Zword into your AI agents or security pipelines!\n\n#ReverseEngineering #RustLang #AIAgents #CyberSecurity #SoftwareDevelopment #OpenSource #InfoSec",
+      "image_file": "3_sai2fast_zword.png",
+      "photo_id": "122137080669476221",
+      "published_post_id": null,
+      "published_at": null
+    },
+    {
+      "rank": 4,
+      "repo_name": "atomsprout/vphone-windows",
+      "caption": "🚀 Run a full, windowed iOS 27 virtual environment natively on x86-64 Windows using QEMU and Vulkan, bypassing WSL and Linux VMs entirely at runtime!\n\nAre you a Windows-first developer tired of needing a dedicated Mac just to verify mobile apps, test UI layouts, or run quick debugging sessions? \n\natomsprout/vphone-windows solves this by bringing the vphone-linux virtualization stack directly to Windows. It translates ARM64 guest instructions to x86-64 via a custom QEMU TCG JIT fork, while routing hardware-accelerated Apple graphics straight to your host Vulkan driver.\n\n🔥 Key Features:\n• Native Windows Runtime: Runs directly on Windows 10 or 11 without WSL or Linux VMs at runtime using an optimized MSYS2/Clang toolchain.\n• Hardware-Accelerated Graphics: Maps the apple-gfx device through reims-vgpu and metal2vulkan for smooth UI rendering and Metal app compatibility.\n• P-Core Optimization: Automatically targets performance cores on hybrid Intel CPUs and manages shared guest RAM sections.\n• Scriptable Automation: Exposes control daemons via QMP and TCP ports for remote input injection, dynamic battery simulation, and PowerShell workflows.\n\nWhether you are automating UI testing, generating screenshots, or diving into mobile OS research, this gives you a powerful, scriptable testing rig right on your main Windows machine.\n\n👉 Check it out on GitHub:\nhttps://github.com/atomsprout/vphone-windows\n\nDrop a comment below and let us know how you plan to use a native iOS environment on Windows! 💻✨\n\n#iOS #WindowsDev #QEMU #Vulkan #Virtualization #SoftwareEngineering #OpenSource",
+      "image_file": "4_atomsprout_vphone-windows.png",
+      "photo_id": "122137080717476221",
+      "published_post_id": null,
+      "published_at": null
+    },
+    {
+      "rank": 5,
+      "repo_name": "EL4CTEO/rust-blender-mcp",
+      "caption": "🎨 Building AI agents for 3D content creation? Say goodbye to sluggish Python bridges and unpredictable desktop execution! \n\nMeet EL4CTEO/rust-blender-mcp: a high-performance Model Context Protocol server written entirely in Rust that bridges AI agents with Blender for lightning-fast 3D modeling and rendering workflows. 🚀\n\n⚡ The Problem It Solves:\nConnecting Large Language Models to heavy desktop creative apps like Blender usually means high latency, massive token overhead, and zero safety guarantees when running arbitrary code. This project acts as a blazing-fast, typed intermediary that translates agent commands directly into safe Blender operations.\n\n🔥 Key Features:\n• 30x Faster Tool Calls: Outperforms standard Python-based MCP servers with a batching mechanism that handles up to 200 tool calls in a single round trip.\n• Transactional Safety: Every modification acts as a single undo step with automatic rollback on failure and scene diffs returned instantly.\n• Rich Visual Inspection: Agents can capture multi-angle images, wireframes, clay renders, UV diagnostics, and visual differences.\n• Robust Security Model: Configurable execution policies ranging from full access to guarded or completely disabled script execution.\n\n🛠️ Perfect For:\nAI engineers, tool builders, and 3D technical artists building autonomous pipelines to generate game-ready assets on demand or automate multi-angle e-commerce product rendering straight from text prompts.\n\nCheck it out on GitHub and supercharge your AI-driven 3D pipelines today:\nhttps://github.com/EL4CTEO/rust-blender-mcp\n\n👉 Drop a comment below: What kind of automated 3D workflow are you building with LLM agents? \n\n#RustLang #Blender3D #AI #ArtificialIntelligence #GameDev #SoftwareEngineering #OpenSource",
+      "image_file": "5_EL4CTEO_rust-blender-mcp.png",
+      "photo_id": "122137080759476221",
+      "published_post_id": null,
+      "published_at": null
+    }
+  ]
+}
