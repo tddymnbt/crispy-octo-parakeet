@@ -35,8 +35,8 @@
       "caption": "Tired of your LLM inference pipelines choking on KV cache memory overhead and storage bottlenecks? \n\nMeet MFlashKV: a high-performance C++ systems library that completely bypasses traditional filesystems to let GPU and NPU accelerators read and write directly to NVMe SSD blocks over high-speed networking.\n\nBuilt specifically for systems engineers, AI infrastructure developers, and performance specialists, MFlashKV lets you offload massive LLM KV caches to NVMe pools so you can sustain long-context inference requests without exhausting expensive HBM resources.\n\nKey Engineering Highlights:\n- Direct Accelerator-to-Storage Path: NVIDIA CUDA warps using DOCA GPUNetIO and Ascend AIVs using UDMA drive remote or local NVMe I/O queues directly from device memory.\n- Zero Filesystem Overhead: Interacts straight with raw NVMe controller namespaces and 4 KiB block boundaries to minimize latency and maximize throughput.\n- Dual Hardware Support: First-class support for both NVIDIA CUDA (Hopper GPUs or newer with RoCEv2) and Huawei Ascend architectures.\n- Custom Linux Kernel Module: Takes exclusive control of an NVMe controller, preserving data across sessions while exposing optimized doorbells and data slots.\n\nWhether you are scaling distributed AI model serving clusters or building low-latency checkpointing systems, MFlashKV provides the battle-tested C++ abstractions and batch descriptors you need to wire high-speed storage directly into your custom execution graphs.\n\nCheck out the repo and start optimizing your infrastructure today:\nhttps://github.com/MiniMax-AI/MFlashKV\n\nDrop a comment below: How are you currently handling KV cache offloading in your production pipelines?\n\n#MachineLearning #ArtificialIntelligence #LLM #DevOps #SystemsEngineering #NVMe #OpenSource #GitHub",
       "image_file": "4_MiniMax-AI_MFlashKV.png",
       "photo_id": "122136821043476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122136970113476221",
+      "published_at": "2026-12-08T19:00:43.559882+08:00"
     },
     {
       "rank": 5,
