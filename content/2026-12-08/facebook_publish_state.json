@@ -44,8 +44,8 @@
       "caption": "Turn your AI coding assistant into a retro game designer and pixel art studio! 🕹️✨\n\nIf you are tired of manually drawing sprite sheets or wrestling with complex WebGL shaders, check out pixelcore. \n\nIt is a specialized agent skill that extends AI coding assistants like Claude Code and Cursor to autonomously generate layered pixel art games, animations, UI screens, and stills from text prompts, sketches, or photos.\n\nHere is what makes it a game-changer for your workflow:\n\n🔹 Zero-Dependency WebGL2 Engine: Ships with 146 plain ES modules and Web Audio that handle deferred 2D lighting, depth layers, parallax, materials, and motion without external libraries.\n🔹 Modular Agent Guidance: Structured documentation and reference scripts that teach AI agents how to plan, block out, and iteratively build scenes using primitive shapes, light operators, and motion paths.\n🔹 Comprehensive Headless Tooling: Includes Node tools for project scaffolding, reference reading, visual look rounds, automated debugging, and rendering frame-stepped MP4s or GIFs.\n🔹 Multi-Modal Input Support: Translates diverse inputs—ranging from plain text briefs and reference photos to rough sketches and game screenshots—into cohesive pixel art deliverables.\n\nWhether you are scaffolding a playable side-scrolling platformer prototype or generating animated UI assets and seamless background loops, pixelcore turns general-purpose LLMs into specialized creative powerhouses.\n\n👉 Explore the repo and try it out: https://github.com/xikhar/pixelcore\n\nDrop a comment below: What kind of retro game or pixel art asset are you going to build first? \n\n#AIEngineering #IndieGameDev #PixelArt #WebGL #ClaudeCode #Cursor #WebDev #GameDev",
       "image_file": "5_xikhar_pixelcore.png",
       "photo_id": "122136821085476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122137007343476221",
+      "published_at": "2026-12-08T23:00:46.046156+08:00"
     }
   ]
 }
