@@ -44,8 +44,8 @@
       "caption": "🎨 Building AI agents for 3D content creation? Say goodbye to sluggish Python bridges and unpredictable desktop execution! \n\nMeet EL4CTEO/rust-blender-mcp: a high-performance Model Context Protocol server written entirely in Rust that bridges AI agents with Blender for lightning-fast 3D modeling and rendering workflows. 🚀\n\n⚡ The Problem It Solves:\nConnecting Large Language Models to heavy desktop creative apps like Blender usually means high latency, massive token overhead, and zero safety guarantees when running arbitrary code. This project acts as a blazing-fast, typed intermediary that translates agent commands directly into safe Blender operations.\n\n🔥 Key Features:\n• 30x Faster Tool Calls: Outperforms standard Python-based MCP servers with a batching mechanism that handles up to 200 tool calls in a single round trip.\n• Transactional Safety: Every modification acts as a single undo step with automatic rollback on failure and scene diffs returned instantly.\n• Rich Visual Inspection: Agents can capture multi-angle images, wireframes, clay renders, UV diagnostics, and visual differences.\n• Robust Security Model: Configurable execution policies ranging from full access to guarded or completely disabled script execution.\n\n🛠️ Perfect For:\nAI engineers, tool builders, and 3D technical artists building autonomous pipelines to generate game-ready assets on demand or automate multi-angle e-commerce product rendering straight from text prompts.\n\nCheck it out on GitHub and supercharge your AI-driven 3D pipelines today:\nhttps://github.com/EL4CTEO/rust-blender-mcp\n\n👉 Drop a comment below: What kind of automated 3D workflow are you building with LLM agents? \n\n#RustLang #Blender3D #AI #ArtificialIntelligence #GameDev #SoftwareEngineering #OpenSource",
       "image_file": "5_EL4CTEO_rust-blender-mcp.png",
       "photo_id": "122137080759476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122137199655476221",
+      "published_at": "2026-12-09T23:00:52.096171+08:00"
     }
   ]
 }
