@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "Covex-Code/covex-neuron",
+      "score": 94,
+      "reason": "Exceptional star and fork momentum from an emerging project pool, indicating intense developer interest in new AI/ML tooling architectures.",
+      "why_interesting_today": "It is capturing high immediate traction with over 1,100 new stars and hundreds of forks right after launch, pointing toward rapid adoption or community curiosity.",
+      "why_developers_should_care": "Provides early access to novel neural/AI execution paradigms that may shape upcoming developer workflows.",
+      "momentum": "Extremely high daily growth relative to age, demonstrating viral engagement within developer circles.",
+      "novelty": "Introduces fresh structural concepts in Python-based neural automation."
+    },
+    {
+      "rank": 2,
+      "name": "liebridunin1973/meshmuse",
+      "score": 91,
+      "reason": "Bridges local/cloud LLMs with Model Context Protocol (MCP) and Blender, creating an automation powerhouse for 3D graphics.",
+      "why_interesting_today": "Combines two massive current trends—Model Context Protocol (MCP) servers and AI-assisted creative workflows.",
+      "why_developers_should_care": "Allows developers and 3D artists to script, light, and construct 3D scenes using natural language commands and localized AI models.",
+      "momentum": "Strong early traction with clean topic alignment to emerging MCP ecosystems.",
+      "novelty": "High novelty in merging local/cloud AI assistants directly into complex desktop graphics software like Blender via MCP."
+    },
+    {
+      "rank": 3,
+      "name": "QwinkleTee/fastsh",
+      "score": 89,
+      "reason": "A high-performance standalone Rust executable tackling multiple pain points: native Windows command running, smart web distillation, and an MCP server.",
+      "why_interesting_today": "Solves multiple disparate utility tasks—CLI speed, context distillation, and AI context sharing—in a single lightweight binary.",
+      "why_developers_should_care": "Offers Windows power users and Rust developers a fast, low-overhead native tool for AI context ingestion and fast command execution.",
+      "momentum": "Solid organic growth and favorable positioning in the modern Rust systems utility landscape.",
+      "novelty": "Uniquely bundles a fast Windows command runner with web distillation and Model Context Protocol support into a single Rust binary."
+    },
+    {
+      "rank": 4,
+      "name": "mrnote-ai/MRNote",
+      "score": 87,
+      "reason": "An ambitious next-generation open-source AI workspace integrating Notion-like knowledge bases with native Office document editing and whiteboarding.",
+      "why_interesting_today": "Addresses the fatigue of jumping between disparate tools (Notion, Miro, Word, Excel) by unifying them into an open-source, collaborative AI suite.",
+      "why_developers_should_care": "Provides an extensible, open-source alternative to proprietary productivity suites with native CRDT collaboration and MCP hooks.",
+      "momentum": "Steady momentum following the pedigree of its predecessor project (MR Office).",
+      "novelty": "Combines real file format editing (.docx, .xlsx, .pptx, PDF) inside a unified AI-first collaborative workspace canvas."
+    },
+    {
+      "rank": 5,
+      "name": "datawhalechina/how-agentic",
+      "score": 85,
+      "reason": "A timely, high-quality open educational resource breaking down the systematic design of autonomous AI agents from scratch.",
+      "why_interesting_today": "As agentic workflows become standard architecture, structured and community-driven guides are in immense demand.",
+      "why_developers_should_care": "Provides a clean, instructional foundation for engineers looking to build robust multi-agent systems rather than relying purely on high-level wrappers.",
+      "momentum": "Rapidly accumulating stars and forks as developers dive deeper into agentic engineering.",
+      "novelty": "Presents a clear bottom-up architectural view of agent design principles translated for everyday developers."
+    }
+  ]
+}
