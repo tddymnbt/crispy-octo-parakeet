@@ -17,8 +17,8 @@
       "caption": "🎮 Running proprietary Xbox Series console titles natively on Windows desktop hardware just leveled up.\n\nMeet LarpCity/larp: an advanced D3D12 compatibility layer and runtime environment that translates console-specific APIs and game assets to run straight on standard PC hardware. \n\nIf you are a graphics programmer, emulation dev, or systems engineer working on low-level API translation, this repo is an absolute masterclass in cross-platform architecture.\n\n🔥 Key Features:\n• Advanced D3D12 API Translation: Maps console graphics pipelines directly to standard desktop GPU architectures.\n• Smart Resource Management: Built-in shader compilation and heap profile management for fine-tuning VRAM across GPU memory tiers.\n• Next-Gen Visuals: Integrated upscaling and frame generation support, including DLSS, FSR, and Mfg Unlocker packages.\n• Deep Diagnostics: Automated log-zipping, crash offset translation, and memory pool optimization.\n\nStudy low-level graphics translation techniques and analyze UMA memory management strategies for resource-constrained hardware. \n\n🔗 Check it out on GitHub: https://github.com/larpcity/larp\n\n💬 Drop a comment below: What is the hardest part of building cross-platform compatibility layers? Share your thoughts and tag a fellow systems engineer who needs to see this!\n\n#GameDev #GraphicsProgramming #Emulation #SoftwareEngineering #DirectX #OpenSource #DevCommunity",
       "image_file": "2_larpcity_larp.png",
       "photo_id": "122137080621476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122137108485476221",
+      "published_at": "2026-12-09T11:00:43.578181+08:00"
     },
     {
       "rank": 3,
