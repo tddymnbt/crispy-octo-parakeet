@@ -2,53 +2,53 @@
   "top_repositories": [
     {
       "rank": 1,
-      "name": "Covex-Code/covex-neuron",
-      "score": 94,
-      "reason": "Exceptional star and fork momentum from an emerging project pool, indicating intense developer interest in new AI/ML tooling architectures.",
-      "why_interesting_today": "It is capturing high immediate traction with over 1,100 new stars and hundreds of forks right after launch, pointing toward rapid adoption or community curiosity.",
-      "why_developers_should_care": "Provides early access to novel neural/AI execution paradigms that may shape upcoming developer workflows.",
-      "momentum": "Extremely high daily growth relative to age, demonstrating viral engagement within developer circles.",
-      "novelty": "Introduces fresh structural concepts in Python-based neural automation."
+      "name": "obra/superpowers",
+      "score": 96,
+      "reason": "Provides a practical, highly relevant agentic skills framework and software development methodology tailored for modern AI-assisted engineering.",
+      "why_interesting_today": "As developers increasingly rely on LLMs and autonomous coding assistants, structured agentic workflows and subagent-driven development methodologies are taking center stage.",
+      "why_developers_should_care": "It offers concrete frameworks to transition from ad-hoc prompting to robust, structured software engineering workflows executed by AI agents.",
+      "momentum": "Extremely high star growth (513 new stars) and strong fork traction within a short timeframe.",
+      "novelty": "High novelty in formalizing subagent-driven development and structured brainstorming skills for AI coding agents."
     },
     {
       "rank": 2,
-      "name": "liebridunin1973/meshmuse",
-      "score": 91,
-      "reason": "Bridges local/cloud LLMs with Model Context Protocol (MCP) and Blender, creating an automation powerhouse for 3D graphics.",
-      "why_interesting_today": "Combines two massive current trends—Model Context Protocol (MCP) servers and AI-assisted creative workflows.",
-      "why_developers_should_care": "Allows developers and 3D artists to script, light, and construct 3D scenes using natural language commands and localized AI models.",
-      "momentum": "Strong early traction with clean topic alignment to emerging MCP ecosystems.",
-      "novelty": "High novelty in merging local/cloud AI assistants directly into complex desktop graphics software like Blender via MCP."
+      "name": "nvdriver/nvdriver-windows",
+      "score": 93,
+      "reason": "An ambitious 100% Rust, clean-room, open-source Windows driver for NVIDIA GPUs covering CUDA, desktop, and gaming.",
+      "why_interesting_today": "Building a complex GPU driver in safe/no_std Rust is a monumental technical achievement that challenges the monopoly of proprietary kernel-mode drivers.",
+      "why_developers_should_care": "It demonstrates advanced systems programming, systems-level Rust utilization, and provides immense learning and utility for low-level OS and graphics developers.",
+      "momentum": "Solid early adoption and strong community interest for a niche, high-difficulty systems project.",
+      "novelty": "Very high; a clean-room modern Rust implementation of a proprietary GPU driver is exceptionally rare and technically significant."
     },
     {
       "rank": 3,
-      "name": "QwinkleTee/fastsh",
-      "score": 89,
-      "reason": "A high-performance standalone Rust executable tackling multiple pain points: native Windows command running, smart web distillation, and an MCP server.",
-      "why_interesting_today": "Solves multiple disparate utility tasks—CLI speed, context distillation, and AI context sharing—in a single lightweight binary.",
-      "why_developers_should_care": "Offers Windows power users and Rust developers a fast, low-overhead native tool for AI context ingestion and fast command execution.",
-      "momentum": "Solid organic growth and favorable positioning in the modern Rust systems utility landscape.",
-      "novelty": "Uniquely bundles a fast Windows command runner with web distillation and Model Context Protocol support into a single Rust binary."
+      "name": "tiann/iDroid",
+      "score": 90,
+      "reason": "An intriguing virtual machine/emulation project that lets Android users experience an iOS environment seamlessly ('Open an app. You're in iOS').",
+      "why_interesting_today": "Cross-platform interface virtualization and emulation capture immense curiosity across mobile development and enthusiast communities.",
+      "why_developers_should_care": "It pushes the boundaries of virtualization techniques and interoperability between disparate mobile operating systems.",
+      "momentum": "Explosive initial momentum with over 3,400 star growth and hundreds of forks right out of the gate.",
+      "novelty": "High novelty in bridging Android execution environments with an iOS-styled virtual experience layer."
     },
     {
       "rank": 4,
-      "name": "mrnote-ai/MRNote",
-      "score": 87,
-      "reason": "An ambitious next-generation open-source AI workspace integrating Notion-like knowledge bases with native Office document editing and whiteboarding.",
-      "why_interesting_today": "Addresses the fatigue of jumping between disparate tools (Notion, Miro, Word, Excel) by unifying them into an open-source, collaborative AI suite.",
-      "why_developers_should_care": "Provides an extensible, open-source alternative to proprietary productivity suites with native CRDT collaboration and MCP hooks.",
-      "momentum": "Steady momentum following the pedigree of its predecessor project (MR Office).",
-      "novelty": "Combines real file format editing (.docx, .xlsx, .pptx, PDF) inside a unified AI-first collaborative workspace canvas."
+      "name": "Misakago/langcore-live2d-studio",
+      "score": 88,
+      "reason": "A zero-SDK WebGL2 Live2D Studio featuring local ARKit privacy face tracking, advanced rigs, multi-language UI, and AI agent skills integration.",
+      "why_interesting_today": "Combines real-time computer vision (MediaPipe/ARKit) with browser-based rendering and AI avatar integration without requiring heavy native SDKs.",
+      "why_developers_should_care": "Frontend engineers and AI application builders looking to deploy interactive VTubers or animated web agents will find the zero-SDK WebGL2 architecture extremely practical.",
+      "momentum": "Rapidly gaining traction among developers exploring browser-based AI avatars and local face-tracking solutions.",
+      "novelty": "High novelty in packing local privacy face tracking, physics-enabled Live2D rendering, and agent skills entirely into a zero-SDK WebGL2 package."
     },
     {
       "rank": 5,
-      "name": "datawhalechina/how-agentic",
+      "name": "RitOnchain/awesome-claude-trading",
       "score": 85,
-      "reason": "A timely, high-quality open educational resource breaking down the systematic design of autonomous AI agents from scratch.",
-      "why_interesting_today": "As agentic workflows become standard architecture, structured and community-driven guides are in immense demand.",
-      "why_developers_should_care": "Provides a clean, instructional foundation for engineers looking to build robust multi-agent systems rather than relying purely on high-level wrappers.",
-      "momentum": "Rapidly accumulating stars and forks as developers dive deeper into agentic engineering.",
-      "novelty": "Presents a clear bottom-up architectural view of agent design principles translated for everyday developers."
+      "reason": "A timely, curated resource collection focusing specifically on algorithmic trading powered by Anthropic's Claude.",
+      "why_interesting_today": "The intersection of advanced LLMs like Claude and quantitative/algorithmic trading is currently one of the fastest-growing experimentation domains.",
+      "why_developers_should_care": "It aggregates practical tools, prompts, and architectures for developers building AI-driven financial analysis and trading agents.",
+      "momentum": "Strong and steady growth (680+ star additions) driven by intense interest in AI-augmented quantitative finance.",
+      "novelty": "Moderate-to-high novelty as a specialized curation targeting the emerging niche of LLM-native trading systems."
     }
   ]
 }

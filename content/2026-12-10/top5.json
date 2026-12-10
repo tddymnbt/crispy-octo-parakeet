@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "obra/superpowers",
+      "score": 96,
+      "reason": "Provides a practical, highly relevant agentic skills framework and software development methodology tailored for modern AI-assisted engineering.",
+      "why_interesting_today": "As developers increasingly rely on LLMs and autonomous coding assistants, structured agentic workflows and subagent-driven development methodologies are taking center stage.",
+      "why_developers_should_care": "It offers concrete frameworks to transition from ad-hoc prompting to robust, structured software engineering workflows executed by AI agents.",
+      "momentum": "Extremely high star growth (513 new stars) and strong fork traction within a short timeframe.",
+      "novelty": "High novelty in formalizing subagent-driven development and structured brainstorming skills for AI coding agents."
+    },
+    {
+      "rank": 2,
+      "name": "nvdriver/nvdriver-windows",
+      "score": 93,
+      "reason": "An ambitious 100% Rust, clean-room, open-source Windows driver for NVIDIA GPUs covering CUDA, desktop, and gaming.",
+      "why_interesting_today": "Building a complex GPU driver in safe/no_std Rust is a monumental technical achievement that challenges the monopoly of proprietary kernel-mode drivers.",
+      "why_developers_should_care": "It demonstrates advanced systems programming, systems-level Rust utilization, and provides immense learning and utility for low-level OS and graphics developers.",
+      "momentum": "Solid early adoption and strong community interest for a niche, high-difficulty systems project.",
+      "novelty": "Very high; a clean-room modern Rust implementation of a proprietary GPU driver is exceptionally rare and technically significant."
+    },
+    {
+      "rank": 3,
+      "name": "tiann/iDroid",
+      "score": 90,
+      "reason": "An intriguing virtual machine/emulation project that lets Android users experience an iOS environment seamlessly ('Open an app. You're in iOS').",
+      "why_interesting_today": "Cross-platform interface virtualization and emulation capture immense curiosity across mobile development and enthusiast communities.",
+      "why_developers_should_care": "It pushes the boundaries of virtualization techniques and interoperability between disparate mobile operating systems.",
+      "momentum": "Explosive initial momentum with over 3,400 star growth and hundreds of forks right out of the gate.",
+      "novelty": "High novelty in bridging Android execution environments with an iOS-styled virtual experience layer."
+    },
+    {
+      "rank": 4,
+      "name": "Misakago/langcore-live2d-studio",
+      "score": 88,
+      "reason": "A zero-SDK WebGL2 Live2D Studio featuring local ARKit privacy face tracking, advanced rigs, multi-language UI, and AI agent skills integration.",
+      "why_interesting_today": "Combines real-time computer vision (MediaPipe/ARKit) with browser-based rendering and AI avatar integration without requiring heavy native SDKs.",
+      "why_developers_should_care": "Frontend engineers and AI application builders looking to deploy interactive VTubers or animated web agents will find the zero-SDK WebGL2 architecture extremely practical.",
+      "momentum": "Rapidly gaining traction among developers exploring browser-based AI avatars and local face-tracking solutions.",
+      "novelty": "High novelty in packing local privacy face tracking, physics-enabled Live2D rendering, and agent skills entirely into a zero-SDK WebGL2 package."
+    },
+    {
+      "rank": 5,
+      "name": "RitOnchain/awesome-claude-trading",
+      "score": 85,
+      "reason": "A timely, curated resource collection focusing specifically on algorithmic trading powered by Anthropic's Claude.",
+      "why_interesting_today": "The intersection of advanced LLMs like Claude and quantitative/algorithmic trading is currently one of the fastest-growing experimentation domains.",
+      "why_developers_should_care": "It aggregates practical tools, prompts, and architectures for developers building AI-driven financial analysis and trading agents.",
+      "momentum": "Strong and steady growth (680+ star additions) driven by intense interest in AI-augmented quantitative finance.",
+      "novelty": "Moderate-to-high novelty as a specialized curation targeting the emerging niche of LLM-native trading systems."
+    }
+  ]
+}
