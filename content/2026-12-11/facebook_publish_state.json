@@ -44,8 +44,8 @@
       "caption": "Master algorithmic trading from scratch using a comprehensive open-source course, 44 strategies, and integrated Claude AI workflows. 🤖📈\n\nAre you trying to bridge the gap between quantitative finance and AI-assisted development? Building systematic trading systems usually requires wading through complex financial boilerplate, high math barriers, and hidden look-ahead biases. \n\n`RitOnchain/awesome-claude-trading` solves this by offering a complete curriculum, a massive strategy library, and a Claude-powered toolchain to design, test, and safely run systematic trading strategies inside a single GitHub repository. 🚀\n\nKey features include:\n• A structured 7-stage learning map and 30-day plan taking beginners from foundational math to live trading.\n• A library of 44 published trading strategies rewritten with plain English rules, failure mode breakdowns, and original research references.\n• 13 runnable Python backtests designed without look-ahead bias, accounting for real transaction costs, and capable of offline execution.\n• Deep integration with Anthropic Claude via 100 copy-paste prompts, research workflows, custom Claude Code slash commands, and safety guardrails.\n\nFor developers and AI engineers, this repo acts as the ultimate sandbox. You can open it directly in Claude Code to instantly parse complex time-series backtests, adopt proven agent patterns, and build risk-managed trading scripts effortlessly. ⚡\n\nCheck it out on GitHub:\nhttps://github.com/RitOnchain/awesome-claude-trading\n\nWhat is your favorite tool for backtesting trading strategies right now? Let us know in the comments below, and star the repo if you find it useful! 👇\n\n#AlgorithmicTrading #Python #ArtificialIntelligence #ClaudeAI #QuantFinance #OpenSource #SoftwareEngineering",
       "image_file": "5_RitOnchain_awesome-claude-trading.png",
       "photo_id": "122137545687476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122137698453476221",
+      "published_at": "2026-12-11T23:00:42.592823+08:00"
     }
   ]
 }
