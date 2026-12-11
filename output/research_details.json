@@ -3,136 +3,137 @@
   "repositories": [
     {
       "rank": 1,
-      "name": "obra/superpowers",
+      "name": "QwenLM/Qwen-SVG",
       "score": 96,
-      "reason": "Provides a practical, highly relevant agentic skills framework and software development methodology tailored for modern AI-assisted engineering.",
-      "why_interesting_today": "As developers increasingly rely on LLMs and autonomous coding assistants, structured agentic workflows and subagent-driven development methodologies are taking center stage.",
-      "why_developers_should_care": "It offers concrete frameworks to transition from ad-hoc prompting to robust, structured software engineering workflows executed by AI agents.",
-      "momentum": "Extremely high star growth (513 new stars) and strong fork traction within a short timeframe.",
-      "novelty": "High novelty in formalizing subagent-driven development and structured brainstorming skills for AI coding agents.",
+      "reason": "Exceptional star momentum with over 1,200 new stars and a high concentration of developer interest around AI-driven visual generation and SVG manipulation.",
+      "why_interesting_today": "Brings specialized multimodal capabilities directly to scalable vector graphics, addressing a common pain point in AI image generation where output formats are rasterized and non-editable.",
+      "why_developers_should_care": "Developers can integrate precise, programmatic SVG generation into web applications and design pipelines directly via advanced language models without relying on heavy external rendering engines.",
+      "momentum": "Extremely high star growth (1,256 new stars) relative to its total star count, indicating viral traction.",
+      "novelty": "High novelty in targeting structured, editable vector graphics rather than standard pixel-based diffusion models.",
       "deep_analysis": {
-        "name": "obra/superpowers",
-        "headline_hook": "Superpowers transforms your coding assistant from a chaotic script writer into a disciplined software engineer by enforcing structured brainstorming, strict TDD, and subagent-driven development.",
-        "core_functionality": "Superpowers is a comprehensive software development methodology and skill framework designed for AI coding assistants. It solves the tendency of LLMs to prematurely jump into writing code by injecting structured workflows—starting from conversational brainstorming and requirements gathering, proceeding to git worktree isolation, breaking down execution plans into microscopic tasks, and enforcing test-driven development (TDD) via subagents.",
+        "name": "QwenLM/Qwen-SVG",
+        "headline_hook": "Qwen-SVG breaks away from rasterized AI outputs by unifying vision, text, and audio into a single, fully editable code representation using SVG and JavaScript.",
+        "core_functionality": "Traditional AI image and media generation models output pixel-based raster files or opaque latent spaces that are difficult to inspect, edit, or precisely modify. Qwen-SVG solves this semantic gap by using a unified code representation—scalable vector graphics—to natively generate and combine visual appearance, motion, text typography, and synthesized audio within a single file.",
         "key_features": [
-          "Automatic Skill Triggers: Hooks into the agent session start across dozens of popular CLI harnesses and IDE plugins without requiring manual user activation.",
-          "Subagent-Driven Development: Delegates bite-sized tasks to fresh subagents, executing plans autonomously while reviewing output iteratively to prevent context drift.",
-          "Rigorous Test-Driven Development (TDD): Enforces the Red-Green-Refactor cycle, automatically halting or deleting implementation code written before a failing test exists.",
-          "Cross-Harness Universal Support: Seamlessly integrates with Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot CLI, Pi, Muse, and many others."
+          "CodeImage and CodeVideo: Constructs complex shapes, smooth gradients, and object transforms using standard SVG elements like path and linearGradient, alongside CSS keyframes for animations.",
+          "CodeLanguage: Supports both traditional multilingual typesetting via text elements and stroke-by-stroke vector path calligraphy for nuanced text rendering.",
+          "CodeAudio Synthesis: Embeds quantized cosine coefficients and noise band parameters inside the file, which a lightweight JavaScript decoder turns into speech, sound effects, or music.",
+          "True Modality Convergence: Combines appearance, animation, subtitles, and audio into one self-contained, human-readable file that can be rendered directly in any web browser."
         ],
-        "target_audience": "AI-assisted software engineers, full-stack developers, and engineering teams leveraging LLM coding agents who want to enforce enterprise-grade code quality, architectural consistency, and strict testing standards.",
-        "practical_developer_value": "Developers waste significant time correcting buggy, untested code generated by LLMs that lack broader project context. Superpowers prevents this by forcing the AI to create concise design specs and 2-to-5 minute implementation plans before typing a single line of code. By combining git worktree isolation with automated subagent reviews, developers can safely let agents run autonomously for hours while maintaining confidence in test coverage and architecture.",
+        "target_audience": "AI engineers, multimodal machine learning researchers, creative technologists, and frontend developers interested in programmatic asset generation.",
+        "practical_developer_value": "Developers can completely bypass the limitations of black-box raster image generators by getting inspectable, programmatically editable code directly from an AI model. Because the assets are written in standard web technologies like SVG and JavaScript, they can dynamically manipulate layers, change text, adjust motion keyframes, or trigger audio playback programmatically without heavy media processing pipelines.",
         "suggested_use_cases": [
-          "Building full-stack features autonomously overnight by letting subagents execute detailed task lists with strict TDD boundaries.",
-          "Refactoring legacy codebases safely using isolated git worktrees and automated code reviews between incremental task steps."
+          "Generating dynamic, localized marketing banners and infographics where text layers and vector shapes must be swapped programmatically on the fly.",
+          "Building interactive, lightweight web animations and multimedia stories that self-contain graphics, timed motion, subtitles, and synthesized audio in a single file."
         ]
       }
     },
     {
       "rank": 2,
-      "name": "nvdriver/nvdriver-windows",
-      "score": 93,
-      "reason": "An ambitious 100% Rust, clean-room, open-source Windows driver for NVIDIA GPUs covering CUDA, desktop, and gaming.",
-      "why_interesting_today": "Building a complex GPU driver in safe/no_std Rust is a monumental technical achievement that challenges the monopoly of proprietary kernel-mode drivers.",
-      "why_developers_should_care": "It demonstrates advanced systems programming, systems-level Rust utilization, and provides immense learning and utility for low-level OS and graphics developers.",
-      "momentum": "Solid early adoption and strong community interest for a niche, high-difficulty systems project.",
-      "novelty": "Very high; a clean-room modern Rust implementation of a proprietary GPU driver is exceptionally rare and technically significant.",
+      "name": "51bodila/quant-trading-math",
+      "score": 94,
+      "reason": "Combines high practical developer utility with rapid community adoption, recording over 402 new stars and strong fork growth for a newly introduced mathematical resource.",
+      "why_interesting_today": "Demystifies quantitative finance by bridging complex academic formulas directly with production-ready, tested Python code and interview frameworks.",
+      "why_developers_should_care": "Provides an immediate toolkit of 148 tested functions covering algorithmic trading mechanics, saving developers countless hours of manual implementation and formula verification.",
+      "momentum": "Rapidly accelerating star and fork momentum (402 star growth) indicating immediate viral appeal within developer and quant communities.",
+      "novelty": "High novelty in its structured approach to pairing quantitative math level-by-level with working code and interview prep.",
       "deep_analysis": {
-        "name": "nvdriver/nvdriver-windows",
-        "headline_hook": "Building a 100 percent Rust, clean-room, open-source Windows WDDM kernel-mode driver for NVIDIA GPUs that unlocks consumer caps and runs live on the RTX 5090.",
-        "core_functionality": "It provides a completely open-source, WDDM 3.3 compatible kernel-mode driver written entirely in safe or constrained Rust, replacing proprietary binary drivers like nvlddmkm.sys to give developers direct, transparent control over NVIDIA hardware.",
+        "name": "51bodila/quant-trading-math",
+        "headline_hook": "Demystify quantitative finance by bridging complex academic formulas directly with production-ready Python code, unit tests, and AI model context protocol tools.",
+        "core_functionality": "The repository bridges abstract quantitative finance formulas with practical software engineering by offering 50 core trading math formulas implemented across 152 tested Python functions, structured into 10 progressive levels ranging from basic probability to advanced machine learning research.",
         "key_features": [
-          "100 percent pure no_std Rust kernel miniport with strict safety gates, zero SIMD or FP instructions in kernel mode, and tight stack frame limits.",
-          "Bypasses artificial software restrictions, enabling unlimited concurrent NVENC encode sessions and removing hypervisor throttling for virtualization.",
-          "Wire-protocol parity across multiple R580 and R620 desktop and datacenter branches, supporting CUDA, ONNX Runtime, DirectML, and Vulkan.",
-          "Installable via standard Windows Installer MSI or PowerShell scripts, live-verified on modern silicon like the GeForce RTX 5090."
+          "Comprehensive Python library containing 152 tested functions utilizing only numpy and scipy dependencies.",
+          "Built-in Model Context Protocol server exposing 150 tools that allow AI assistants like Claude, Cursor, and Codex to perform precise quant calculations instead of hallucinating arithmetic.",
+          "Automated strategy checker command line tool evaluating trading returns against statistical benchmarks, Sharpe t-stats, Deflated Sharpe ratios, and value-at-risk metrics.",
+          "Complete interview prep framework with hidden answers, step-by-step arithmetical breakdowns, and tutor prompts for self-guided learning."
         ],
-        "target_audience": "Systems developers, systems engineers, driver developers, AI researchers, and infrastructure architects working with high-performance NVIDIA hardware on Windows.",
-        "practical_developer_value": "Developers can audit, debug, and modify low-level GPU driver behavior without relying on proprietary black-box binaries. It opens up opportunities for customized virtualization setups, removing artificial software locks on consumer hardware, and experimenting with bare-metal memory management and compute pipelines using memory-safe Rust.",
+        "target_audience": "Quantitative developers, systematic traders, algorithmic trading engineers, quantitative researchers, and software developers building financial bots or backtesters.",
+        "practical_developer_value": "Developers can drop tested mathematical functions straight into trading bots and backtesters without rewriting or debugging complex academic formulas from scratch. By hooking the repository into AI coding assistants via MCP, developers eliminate math hallucinations during code generation and instantly validate their trading strategies using real return data via the built-in cli tool.",
         "suggested_use_cases": [
-          "Running high-concurrency video encoding workloads by removing the arbitrary consumer NVENC session limit.",
-          "Deploying transparent, customizable GPU drivers in virtualized Windows environments without hitting hypervisor throttling or error codes."
+          "Integrating the Python package into custom trading bots and backtesting engines for reliable calculation of Kelly sizing, Black-Scholes pricing, and portfolio variance.",
+          "Connecting the repository as an MCP server in Cursor or Claude to let AI coding agents automatically fetch accurate formulas and financial functions during algorithm development.",
+          "Running the strategy checker CLI against daily return CSVs to audit quantitative ideas for overfitting, multiple testing bias, and true statistical significance before deploying capital."
         ]
       }
     },
     {
       "rank": 3,
-      "name": "tiann/iDroid",
-      "score": 90,
-      "reason": "An intriguing virtual machine/emulation project that lets Android users experience an iOS environment seamlessly ('Open an app. You're in iOS').",
-      "why_interesting_today": "Cross-platform interface virtualization and emulation capture immense curiosity across mobile development and enthusiast communities.",
-      "why_developers_should_care": "It pushes the boundaries of virtualization techniques and interoperability between disparate mobile operating systems.",
-      "momentum": "Explosive initial momentum with over 3,400 star growth and hundreds of forks right out of the gate.",
-      "novelty": "High novelty in bridging Android execution environments with an iOS-styled virtual experience layer.",
+      "name": "anshpay/simbox",
+      "score": 92,
+      "reason": "Offers an extraordinary technical solution for cross-platform Apple ecosystem simulation on Linux hosts with exceptional performance and low latency.",
+      "why_interesting_today": "Breaks down platform lock-in barriers by allowing Linux-based developers to run Apple platform simulations and test Swift/SwiftUI applications natively without owning Mac hardware.",
+      "why_developers_should_care": "Drastically lowers infrastructure and hardware costs for cross-platform mobile and desktop developers who prefer or rely on Linux development environments.",
+      "momentum": "Strong early organic adoption and robust technical engagement from systems and mobile developers.",
+      "novelty": "Very high novelty; zero-VM instant-wake simulation of the Apple ecosystem on non-Apple hardware is a major technical feat.",
       "deep_analysis": {
-        "name": "tiann/iDroid",
-        "headline_hook": "Imagine running unmodified iOS natively on your arm64 Android device inside an ordinary app without root access, CPU emulation, or a hypervisor.",
-        "core_functionality": "iDroid solves the cross-platform environment barrier by allowing Android users to run unmodified Apple iOS natively within an ordinary application sandbox. Instead of using traditional CPU emulation or hardware hypervisors, it bridges the architectural gap between Android and iOS by using a custom compatibility kernel called ikernel that intercepts system calls via seccomp and maps iOS processes directly to Linux processes.",
+        "name": "anshpay/simbox",
+        "headline_hook": "Run native iOS, watchOS, and macOS simulators on Linux without a Mac or heavy nested virtualization using simbox.",
+        "core_functionality": "simbox is a Linux orchestrator and performance layer that breaks down platform lock-in by letting developers run unmodified ARM64 Apple simulators and full macOS VMs directly on Linux hardware with near-native performance and low latency.",
         "key_features": [
-          "Native speed execution running iOS code directly on arm64 phone CPUs without instruction translation or hypervisor overhead.",
-          "Hardware-accelerated graphics translating Apple Metal to Vulkan via reims-vgpu and metal2vulkan for up to 120 FPS rendering on supported GPUs.",
-          "Full sandbox isolation inside an ordinary user-space Android app without requiring device flashing, root privileges, or affecting host system stability.",
-          "Direct hardware exposure mapping displays, touch inputs, volume keys, and audio output natively to iOS without emulation layers."
+          "Zero-VM Apple 27.2 Simulators that run iOS, iPadOS, watchOS, tvOS, and visionOS natively on Linux x86_64 via x86sim and hardware Metal-over-Vulkan.",
+          "Mac-free Apple developer loop supporting fast incremental SwiftUI rebuilds, XCTest execution, and cross-platform builds without heavy macOS infrastructure.",
+          "Instant-on full macOS VM engine powered by reims-vgpu and QEMU/KVM featuring rapid cold boots, RAM standby, and instant wake times.",
+          "Rootless Linux-native macOS CLI userland providing tools like plutil, otool, and codesign without requiring root privileges."
         ],
-        "target_audience": "Mobile systems engineers, cross-platform developers, low-level systems programmers, and mobile emulation enthusiasts interested in kernel emulation, syscall interoception, and graphics translation.",
-        "practical_developer_value": "Developers working on cross-platform frameworks, sandbox architectures, and system call translation layers can study iDroid as a masterclass in user-space virtualization and process sandboxing. The codebase provides profound architectural insights into how seccomp filters can intercept complex OS kernels, how Metal and Vulkan graphics pipelines can be bridged, and how high-performance native execution can be achieved across different operating system ABIs sharing the same underlying hardware architecture.",
+        "target_audience": "Cross-platform mobile developers, DevOps engineers, and Linux enthusiasts who need to build, test, and ship Apple ecosystem applications without owning dedicated Mac hardware.",
+        "practical_developer_value": "Developers can integrate Apple application testing, SwiftUI building, and XCTest validation directly into Linux-based CI/CD pipelines or local Linux development environments, drastically reducing hardware costs and eliminating the friction of slow nested virtualization.",
         "suggested_use_cases": [
-          "Analyzing user-space system call interception techniques for security research and cross-platform runtime environments.",
-          "Studying graphics API translation layers between Apple Metal and Khronos Vulkan for high-performance mobile rendering."
+          "Automating iOS and watchOS XCTest suites inside Linux-based CI/CD pipelines without provisioning costly cloud macOS runners.",
+          "Local cross-platform mobile development using React Native, Flutter, or Swift on a Linux workstation with real-time simulator feedback."
         ]
       }
     },
     {
       "rank": 4,
-      "name": "Misakago/langcore-live2d-studio",
-      "score": 88,
-      "reason": "A zero-SDK WebGL2 Live2D Studio featuring local ARKit privacy face tracking, advanced rigs, multi-language UI, and AI agent skills integration.",
-      "why_interesting_today": "Combines real-time computer vision (MediaPipe/ARKit) with browser-based rendering and AI avatar integration without requiring heavy native SDKs.",
-      "why_developers_should_care": "Frontend engineers and AI application builders looking to deploy interactive VTubers or animated web agents will find the zero-SDK WebGL2 architecture extremely practical.",
-      "momentum": "Rapidly gaining traction among developers exploring browser-based AI avatars and local face-tracking solutions.",
-      "novelty": "High novelty in packing local privacy face tracking, physics-enabled Live2D rendering, and agent skills entirely into a zero-SDK WebGL2 package.",
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "score": 89,
+      "reason": "Directly tackles the rising cost of AI experimentation by curating a massive, verified inventory of free AI endpoints and providers.",
+      "why_interesting_today": "As AI integration becomes standard practice, finding cost-free and reliable alternative providers for prototyping and hobby projects is more crucial than ever.",
+      "why_developers_should_care": "Allows indie hackers, students, and developers to build and test advanced AI applications across hundreds of free models without incurring subscription or API token costs.",
+      "momentum": "Immediate strong community uptake and solid fork-to-star ratios for a newly published curated resource.",
+      "novelty": "High practical value in aggregating and verifying obscure or unpublicized free quotas across 89 distinct providers.",
       "deep_analysis": {
-        "name": "Misakago/langcore-live2d-studio",
-        "headline_hook": "Render complex multi-layered Live2D avatars entirely in the browser using zero-SDK WebGL2 and local ARKit face tracking.",
-        "core_functionality": "The project solves the high barrier to entry and heavy overhead of traditional Live2D workflows by offering a lightweight, browser-native WebGL2 studio. It processes single character sheets into 47-part articulated rigs using Nano Banana 3 and drives them with real-time, 100% local computer vision face tracking without needing native software development kits.",
+        "name": "RitOnchain/awesome-free-ai-apis",
+        "headline_hook": "Stop wasting budget on API keys by tapping into a curated, verified inventory of 89 free AI providers and 458 model routes.",
+        "core_functionality": "The project solves the rising cost of AI experimentation and prototyping by curating, maintaining, and verifying a comprehensive inventory of free-tier AI APIs, permanent free tiers, and zero-card providers, along with integration guides for developer tools like Claude Code.",
         "key_features": [
-          "Zero-SDK WebGL2 rendering engine utilizing hardware stencil masking, custom 4x4 Cubic Bezier Free Form Deformation, and Physics3 coupled pendulums.",
-          "100% local MediaPipe ARKit 52 face tracking ensuring user privacy by running entirely on-device.",
-          "Automated character sheet decomposition into 47 pixel-aligned RGBA layers.",
-          "Integrated AI agent skills support allowing seamless integration into AI assistant ecosystems."
+          "Comprehensive verified inventory featuring 89 providers, 458 free model routes, and 82 options requiring no credit card.",
+          "Native compatibility guides and endpoints for plugging free models straight into tools like Claude Code, Cursor, and standard frameworks.",
+          "Failover-ready setups and runnable router examples that automatically rotate to alternative free hosts when HTTP 429 rate limits are hit.",
+          "Transparent changelogs, rate limit tracking, and a graveyard tracking discontinued free tiers to keep experimental stacks working."
         ],
-        "target_audience": "Frontend developers, web graphics engineers, AI application builders, and virtual streamer creators looking for browser-native avatar solutions.",
-        "practical_developer_value": "Developers can embed interactive, reactive anime avatars directly into web apps without heavy runtime dependencies or proprietary SDKs. It provides a clean reference for implementing custom WebGL2 shaders, real-time facial landmark mapping via MediaPipe, and physics-based layering in pure JavaScript/TypeScript.",
+        "target_audience": "AI engineers, indie developers, hobbyists, and software architects prototyping applications or looking to drastically lower development and testing costs.",
+        "practical_developer_value": "Developers can eliminate experimental overhead by leveraging permanent free tiers and zero-signup gateways. By building automated failover routers between multiple free providers using the provided code snippets, engineers can build robust, resilient applications and agent workflows without incurring API costs.",
         "suggested_use_cases": [
-          "Building browser-based interactive AI companions and virtual assistants with real-time facial expression mapping.",
-          "Creating lightweight web-based VTuber presentation tools and transparent desktop pet overlay applications."
+          "Building and testing multi-agent AI workflows and autonomous coding tools using zero-cost API keys and local fallbacks.",
+          "Developing prototype web or mobile applications with integrated LLM capabilities, embeddings for RAG, and vision features without entering credit card information."
         ]
       }
     },
     {
       "rank": 5,
-      "name": "RitOnchain/awesome-claude-trading",
-      "score": 85,
-      "reason": "A timely, curated resource collection focusing specifically on algorithmic trading powered by Anthropic's Claude.",
-      "why_interesting_today": "The intersection of advanced LLMs like Claude and quantitative/algorithmic trading is currently one of the fastest-growing experimentation domains.",
-      "why_developers_should_care": "It aggregates practical tools, prompts, and architectures for developers building AI-driven financial analysis and trading agents.",
-      "momentum": "Strong and steady growth (680+ star additions) driven by intense interest in AI-augmented quantitative finance.",
-      "novelty": "Moderate-to-high novelty as a specialized curation targeting the emerging niche of LLM-native trading systems.",
+      "name": "anomalyco/tear",
+      "score": 87,
+      "reason": "Brings rigorous, deterministic simulation and model-based testing paradigms directly to modern TypeScript application development.",
+      "why_interesting_today": "Addresses the increasing complexity of distributed and asynchronous software by offering structured verification tools that expose hard-to-find concurrency bugs.",
+      "why_developers_should_care": "Enables developers to mathematically verify complex code execution paths before production release, significantly raising software reliability standards in frontend and backend TypeScript codebases.",
+      "momentum": "Solid initial traction among engineering teams focused on testing reliability and deterministic application behavior.",
+      "novelty": "Brings advanced formal verification and model-based testing concepts into the standard TypeScript ecosystem in an accessible way.",
       "deep_analysis": {
-        "name": "RitOnchain/awesome-claude-trading",
-        "headline_hook": "Master algorithmic trading from scratch using a comprehensive open-source course, 44 strategies, and integrated Claude AI workflows.",
-        "core_functionality": "This project bridges the gap between quantitative finance and AI-assisted development, offering a complete curriculum, strategy library, and Claude-powered toolchain to design, test, and safely run systematic trading strategies inside a GitHub repository.",
+        "name": "anomalyco/tear",
+        "headline_hook": "Bring rigorous, deterministic model-based simulation and concurrency testing directly to TypeScript, Rust, and Swift applications.",
+        "core_functionality": "Tear is a model-based testing and deterministic simulation toolkit that drives real applications through thousands of action sequences to expose complex concurrency bugs, state anomalies, and protocol violations before they hit production.",
         "key_features": [
-          "A structured 7-stage learning map and 30-day plan taking beginners from foundational math to live trading.",
-          "A library of 44 published trading strategies rewritten with plain English rules, breakdown of failure modes, and original research references.",
-          "13 runnable Python backtests designed without look-ahead bias, accounting for real transaction costs, and capable of offline execution.",
-          "Deep integration with Anthropic Claude via 100 copy-paste prompts, research workflows, custom Claude Code slash commands, and safety guardrails."
+          "Deterministic execution and concurrency control that orchestrates real app processes, networks, and clocks to force race conditions and check-then-act bugs.",
+          "Native multi-language property-based testing across TypeScript, Rust, and Swift sharing a unified underlying engine.",
+          "Automatic input shrinking that distills failing test runs down to the smallest minimal sequence or input.",
+          "Exact replay via unique string tokens and a visual replay viewer to step through execution actions, replies, and snapshots."
         ],
-        "target_audience": "Software developers, AI engineers, and quantitative traders looking to leverage large language models for financial research, backtesting, and automated trading systems.",
-        "practical_developer_value": "Developers can utilize the repository as a sandbox to learn quantitative finance rapidly through AI pair programming. By opening the repo directly in Claude Code, engineers can instantly parse complex time-series backtests, adopt proven MCP servers and agent patterns, and build risk-managed trading scripts without writing financial boilerplate from scratch.",
+        "target_audience": "Backend engineers, distributed systems developers, and full-stack TypeScript developers building asynchronous or distributed software where concurrency bugs and state race conditions are difficult to reproduce.",
+        "practical_developer_value": "Developers can eliminate flaky async tests and elusive production race conditions by using deterministic simulation to thoroughly stress-test stateful systems, complete with exact token-based replay for seamless debugging.",
         "suggested_use_cases": [
-          "Building and debugging custom algorithmic trading strategies using Claude Code CLI workflows.",
-          "Setting up local Python backtesting environments complete with robust guardrails and realistic cost modeling."
+          "Testing complex distributed backend workflows, worker queues, and database transaction ordering.",
+          "Validating client-server state synchronization and UI component protocols under concurrent network conditions."
         ]
       }
     }
