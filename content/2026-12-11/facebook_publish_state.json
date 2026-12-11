@@ -35,8 +35,8 @@
       "caption": "Render complex multi-layered Live2D avatars entirely in the browser using zero-SDK WebGL2 and local ARKit face tracking! 🚀\n\nTraditional Live2D workflows come with a massive barrier to entry and heavy runtime overhead. Misakago/langcore-live2d-studio completely eliminates this by offering a lightweight, browser-native WebGL2 studio. It processes single character sheets into 47-part articulated rigs using Nano Banana 3 and drives them with real-100% local computer vision face tracking, completely removing the need for heavy native SDKs. \n\n🔥 Key Features:\n• Zero-SDK WebGL2 Engine: Features hardware stencil masking, custom 4x4 Cubic Bezier Free Form Deformation, and Physics3 coupled pendulums.\n• 100% Local Privacy: Powered by MediaPipe ARKit 52 face tracking running entirely on-device.\n• Automated Rigging: Instantly decomposes character sheets into 47 pixel-aligned RGBA layers.\n• AI Agent Ready: Built-in agent skills support for seamless integration into modern AI assistant ecosystems.\n\nWhether you are building browser-based interactive AI companions with real-time expression mapping, lightweight web VTuber tools, or transparent desktop pet overlays, this gives you a clean reference for implementing custom WebGL2 shaders and real-time facial landmark mapping in pure TypeScript. \n\n💻 Check out the code and start embedding interactive anime avatars into your web apps today:\nhttps://github.com/Misakago/langcore-live2d-studio\n\n👇 Drop a comment if you are building with WebGL or AI avatars, and share this with a frontend engineer who needs to see this!\n\n#WebDev #WebGL #Live2D #OpenSource #ArtificialIntelligence #Frontend #TypeScript #VTuber",
       "image_file": "4_Misakago_langcore-live2d-studio.png",
       "photo_id": "122137545645476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122137640151476221",
+      "published_at": "2026-12-11T19:00:40.266252+08:00"
     },
     {
       "rank": 5,
