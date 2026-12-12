@@ -44,8 +44,8 @@
       "caption": "🔥 Tired of chasing elusive race conditions and flaky async tests in production? \n\nBring rigorous, deterministic model-based simulation and concurrency testing directly to your TypeScript, Rust, and Swift applications with Tear. \n\nBuilding asynchronous, distributed systems means dealing with nightmare concurrency bugs and state race conditions that are nearly impossible to reproduce. Tear solves this by driving real applications through thousands of action sequences to expose state anomalies and protocol violations before they ever hit production.\n\n✨ Key features you'll love:\n• Deterministic execution and concurrency control that orchestrates real app processes, networks, and clocks to force race conditions.\n• Native multi-language property-based testing across TypeScript, Rust, and Swift sharing a unified engine.\n• Automatic input shrinking that distills failing test runs down to the smallest minimal sequence.\n• Exact replay via unique string tokens and a visual replay viewer to step through every action.\n\nWhether you are testing complex distributed backend workflows, worker queues, or validating client-server state synchronization under concurrent network conditions, Tear eliminates the guesswork.\n\n👉 Star and try Tear on GitHub: https://github.com/anomalyco/tear\n\nDrop a comment below: How do you currently handle flaky async tests in your stack?\n\n#SoftwareEngineering #AIEngineering #TypeScript #RustLang #Swift #DistributedSystems #OpenSource #DevTools",
       "image_file": "5_anomalyco_tear.png",
       "photo_id": "122137806321476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122137969803476221",
+      "published_at": "2026-12-12T23:00:38.784542+08:00"
     }
   ]
 }
