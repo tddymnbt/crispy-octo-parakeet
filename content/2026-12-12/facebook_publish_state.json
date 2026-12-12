@@ -26,8 +26,8 @@
       "caption": "Tired of being forced to buy expensive Mac hardware just to build and test for the Apple ecosystem? 🍏🔨\n\nSay hello to simbox! Run native iOS, watchOS, and macOS simulators on Linux without a Mac or heavy nested virtualization. 🚀\n\nPlatform lock-in is officially a thing of the past. simbox is a powerful Linux orchestrator and performance layer that lets you run unmodified ARM64 Apple simulators and full macOS VMs directly on Linux hardware with near-native performance and ultra-low latency. 🐧⚡\n\n🔥 Key Features:\n• Zero-VM Apple Simulators: Run iOS, iPadOS, watchOS, tvOS, and visionOS natively on Linux x86_64 via x86sim and hardware Metal-over-Vulkan.\n• Mac-Free Developer Loop: Enjoy fast incremental SwiftUI rebuilds, seamless XCTest execution, and cross-platform builds without heavy macOS infrastructure.\n• Instant-On Full macOS VMs: Powered by reims-vgpu and QEMU/KVM for rapid cold boots, RAM standby, and instant wake times.\n• Rootless Linux-Native Userland: Access essential Apple CLI tools like plutil, otool, and codesign without needing root privileges.\n\nWhether you are looking to automate iOS and watchOS XCTest suites inside Linux-based CI/CD pipelines without provisioning costly cloud macOS runners, or doing local cross-platform mobile development using React Native, Flutter, or Swift on your Linux workstation, simbox slashes hardware costs and eliminates the friction of slow nested virtualization. 💻📉\n\nCheck out the repo, star the project, and break free from platform lock-in today! 👇\n\nhttps://github.com/anshpay/simbox\n\n#OpenSource #Linux #iOSDevelopment #DevOps #SwiftUI #Flutter #ReactNative #SoftwareEngineering #Developers",
       "image_file": "3_anshpay_simbox.png",
       "photo_id": "122137806237476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122137893555476221",
+      "published_at": "2026-12-12T15:00:45.678740+08:00"
     },
     {
       "rank": 4,
