@@ -3,137 +3,136 @@
   "repositories": [
     {
       "rank": 1,
-      "name": "QwenLM/Qwen-SVG",
+      "name": "skuza-oss/vodka",
       "score": 96,
-      "reason": "Exceptional star momentum with over 1,200 new stars and a high concentration of developer interest around AI-driven visual generation and SVG manipulation.",
-      "why_interesting_today": "Brings specialized multimodal capabilities directly to scalable vector graphics, addressing a common pain point in AI image generation where output formats are rasterized and non-editable.",
-      "why_developers_should_care": "Developers can integrate precise, programmatic SVG generation into web applications and design pipelines directly via advanced language models without relying on heavy external rendering engines.",
-      "momentum": "Extremely high star growth (1,256 new stars) relative to its total star count, indicating viral traction.",
-      "novelty": "High novelty in targeting structured, editable vector graphics rather than standard pixel-based diffusion models.",
+      "reason": "VODKA delivers high-performance Windows D3D12 Xbox Series compatibility and desktop launching capabilities, showing massive organic traction.",
+      "why_interesting_today": "It addresses complex graphics API translation and hardware compatibility layers, catching rapid attention among systems and game developers.",
+      "why_developers_should_care": "Provides deep insights into D3D12 architecture, compatibility translation layers, and high-performance emulation engineering.",
+      "momentum": "Explosive star and fork growth reflecting tremendous community interest.",
+      "novelty": "High novelty in bringing complex proprietary console compatibility layers closer to open desktop platforms.",
       "deep_analysis": {
-        "name": "QwenLM/Qwen-SVG",
-        "headline_hook": "Qwen-SVG breaks away from rasterized AI outputs by unifying vision, text, and audio into a single, fully editable code representation using SVG and JavaScript.",
-        "core_functionality": "Traditional AI image and media generation models output pixel-based raster files or opaque latent spaces that are difficult to inspect, edit, or precisely modify. Qwen-SVG solves this semantic gap by using a unified code representation—scalable vector graphics—to natively generate and combine visual appearance, motion, text typography, and synthesized audio within a single file.",
+        "name": "skuza-oss/vodka",
+        "headline_hook": "VODKA is a high-performance Windows x64 compatibility layer and standalone fork designed to execute Xbox Series titles natively on desktop hardware with advanced graphics API translation.",
+        "core_functionality": "VODKA solves the complex problem of cross-platform hardware compatibility and graphics API translation by providing a standalone compatibility layer. It maps Xbox Series proprietary execution paths and graphic calls directly to desktop-grade Windows Direct3D 12 pipelines, bypassing traditional emulation overhead through hand-written and translated replacement HLSL shaders.",
         "key_features": [
-          "CodeImage and CodeVideo: Constructs complex shapes, smooth gradients, and object transforms using standard SVG elements like path and linearGradient, alongside CSS keyframes for animations.",
-          "CodeLanguage: Supports both traditional multilingual typesetting via text elements and stroke-by-stroke vector path calligraphy for nuanced text rendering.",
-          "CodeAudio Synthesis: Embeds quantized cosine coefficients and noise band parameters inside the file, which a lightweight JavaScript decoder turns into speech, sound effects, or music.",
-          "True Modality Convergence: Combines appearance, animation, subtitles, and audio into one self-contained, human-readable file that can be rendered directly in any web browser."
+          "High-Performance Direct3D 12 Translation utilizing Shader Model 6.6, Resource Binding Tier 3 descriptor indexing, and 32-lane waves for optimized desktop GPU execution.",
+          "Integrated Multi-Vendor Upscaling and Frame Generation support, including built-in MFG-Unlocker for native DLSS Frame Generation and Reflex on NVIDIA RTX hardware, alongside FSR and XeSS integration.",
+          "Comprehensive GUI Launcher and CLI tooling providing automated runtime dependency management, profile customization, input remapping, and real-time performance diagnostics.",
+          "Cross-Environment Flexibility supporting both portable and per-user Windows installations, alongside experimental Proton and Wine compatibility paths for Linux."
         ],
-        "target_audience": "AI engineers, multimodal machine learning researchers, creative technologists, and frontend developers interested in programmatic asset generation.",
-        "practical_developer_value": "Developers can completely bypass the limitations of black-box raster image generators by getting inspectable, programmatically editable code directly from an AI model. Because the assets are written in standard web technologies like SVG and JavaScript, they can dynamically manipulate layers, change text, adjust motion keyframes, or trigger audio playback programmatically without heavy media processing pipelines.",
+        "target_audience": "Systems engineers, graphics programmers, game developers, and reverse engineers interested in hardware compatibility layers, low-level graphics API translation, and Direct3D 12 optimization.",
+        "practical_developer_value": "Developers working on graphics engines, porting layers, or cross-platform middleware can study VODKA's advanced implementation of D3D12 descriptor indexing, dynamic resource binding, and shader translation strategies. It serves as a practical reference architecture for achieving high-framerate hardware compatibility and integrating multi-vendor upscaling technologies like DLSS and FSR at a low level.",
         "suggested_use_cases": [
-          "Generating dynamic, localized marketing banners and infographics where text layers and vector shapes must be swapped programmatically on the fly.",
-          "Building interactive, lightweight web animations and multimedia stories that self-contain graphics, timed motion, subtitles, and synthesized audio in a single file."
+          "Studying advanced Direct3D 12 resource binding and shader replacement strategies for game porting projects.",
+          "Experimenting with custom graphics API translation layers and multi-vendor frame generation integrations on Windows and Linux."
         ]
       }
     },
     {
       "rank": 2,
-      "name": "51bodila/quant-trading-math",
+      "name": "morluto/rea",
       "score": 94,
-      "reason": "Combines high practical developer utility with rapid community adoption, recording over 402 new stars and strong fork growth for a newly introduced mathematical resource.",
-      "why_interesting_today": "Demystifies quantitative finance by bridging complex academic formulas directly with production-ready, tested Python code and interview frameworks.",
-      "why_developers_should_care": "Provides an immediate toolkit of 148 tested functions covering algorithmic trading mechanics, saving developers countless hours of manual implementation and formula verification.",
-      "momentum": "Rapidly accelerating star and fork momentum (402 star growth) indicating immediate viral appeal within developer and quant communities.",
-      "novelty": "High novelty in its structured approach to pairing quantitative math level-by-level with working code and interview prep.",
+      "reason": "An ambitious reverse-engineering toolkit covering everything from application behavior down to native binaries with modern AI and MCP agent integrations.",
+      "why_interesting_today": "Combines binary analysis with AI agent workflows, aligning with the bleeding-edge trend of LLM-assisted security auditing and reverse engineering.",
+      "why_developers_should_care": "Accelerates the tedious process of examining unknown app behaviors and native binaries using modern developer workflows.",
+      "momentum": "Exceptional daily star accumulation and active fork growth.",
+      "novelty": "High novelty by integrating multi-agent and LLM capabilities directly into low-level reverse engineering pipelines.",
       "deep_analysis": {
-        "name": "51bodila/quant-trading-math",
-        "headline_hook": "Demystify quantitative finance by bridging complex academic formulas directly with production-ready Python code, unit tests, and AI model context protocol tools.",
-        "core_functionality": "The repository bridges abstract quantitative finance formulas with practical software engineering by offering 50 core trading math formulas implemented across 152 tested Python functions, structured into 10 progressive levels ranging from basic probability to advanced machine learning research.",
+        "name": "morluto/rea",
+        "headline_hook": "Turn your AI coding agent into an expert reverse engineer capable of inspecting native binaries, Electron apps, and proprietary protocols down to the source code.",
+        "core_functionality": "REA bridges the gap between AI coding agents and deep software analysis by providing a Model Context Protocol (MCP) toolkit and CLI. It allows developers to query AI agents about closed-source applications, websites, games, and native binaries, enabling the agent to autonomously inspect compiled code, trace execution paths, and extract logic without requiring human-readable source code.",
         "key_features": [
-          "Comprehensive Python library containing 152 tested functions utilizing only numpy and scipy dependencies.",
-          "Built-in Model Context Protocol server exposing 150 tools that allow AI assistants like Claude, Cursor, and Codex to perform precise quant calculations instead of hallucinating arithmetic.",
-          "Automated strategy checker command line tool evaluating trading returns against statistical benchmarks, Sharpe t-stats, Deflated Sharpe ratios, and value-at-risk metrics.",
-          "Complete interview prep framework with hidden answers, step-by-step arithmetical breakdowns, and tutor prompts for self-guided learning."
+          "Model Context Protocol (MCP) integration that connects AI coding assistants directly to reverse-engineering tools like Ghidra, IDA Pro, Hopper, and Kuna.",
+          "Multi-target analysis support spanning native binaries, JavaScript and Electron apps, .NET assemblies, Android applications, firmware, and web traffic.",
+          "Automated evidence collection and verification, providing agents with actual assembly instructions, offsets, and execution paths rather than speculative guesses.",
+          "Stand-alone command-line interface enabling developers to run native and web application analysis directly from their terminal."
         ],
-        "target_audience": "Quantitative developers, systematic traders, algorithmic trading engineers, quantitative researchers, and software developers building financial bots or backtesters.",
-        "practical_developer_value": "Developers can drop tested mathematical functions straight into trading bots and backtesters without rewriting or debugging complex academic formulas from scratch. By hooking the repository into AI coding assistants via MCP, developers eliminate math hallucinations during code generation and instantly validate their trading strategies using real return data via the built-in cli tool.",
+        "target_audience": "Security researchers, reverse engineers, game developers, protocol analysts, and full-stack engineers building integrations or clones of closed-source software.",
+        "practical_developer_value": "Developers often need to interact with proprietary APIs, understand undocumented desktop app behaviors, or port legacy algorithms to modern stacks without official documentation. REA automates the tedious phase of binary inspection and decompilation, allowing developers to ask their AI assistant how a specific feature works, receive exact function references, and instantly generate clean, equivalent code for their own projects.",
         "suggested_use_cases": [
-          "Integrating the Python package into custom trading bots and backtesting engines for reliable calculation of Kelly sizing, Black-Scholes pricing, and portfolio variance.",
-          "Connecting the repository as an MCP server in Cursor or Claude to let AI coding agents automatically fetch accurate formulas and financial functions during algorithm development.",
-          "Running the strategy checker CLI against daily return CSVs to audit quantitative ideas for overfitting, multiple testing bias, and true statistical significance before deploying capital."
+          "Reverse engineering proprietary desktop or mobile app authentication protocols to build official API clients or SDKs.",
+          "Extracting game mechanics, math routines, or asset formats from legacy binaries to build modern ports or custom mods."
         ]
       }
     },
     {
       "rank": 3,
-      "name": "anshpay/simbox",
-      "score": 92,
-      "reason": "Offers an extraordinary technical solution for cross-platform Apple ecosystem simulation on Linux hosts with exceptional performance and low latency.",
-      "why_interesting_today": "Breaks down platform lock-in barriers by allowing Linux-based developers to run Apple platform simulations and test Swift/SwiftUI applications natively without owning Mac hardware.",
-      "why_developers_should_care": "Drastically lowers infrastructure and hardware costs for cross-platform mobile and desktop developers who prefer or rely on Linux development environments.",
-      "momentum": "Strong early organic adoption and robust technical engagement from systems and mobile developers.",
-      "novelty": "Very high novelty; zero-VM instant-wake simulation of the Apple ecosystem on non-Apple hardware is a major technical feat.",
+      "name": "51bodila/all-uncensored-ai",
+      "score": 90,
+      "reason": "A streamlined CLI tool that audits local hardware, selects top-ranked open models, and automatically configures Ollama for offline, private use.",
+      "why_interesting_today": "Democratizes local AI setups with a single command, capitalizing on the rising demand for private, offline, and uncensored language models.",
+      "why_developers_should_care": "Saves hours of trial-and-error when setting up, testing, and tuning local LLM weights on varied hardware configurations.",
+      "momentum": "Rapidly accelerating star growth indicating strong community enthusiasm for local AI tools.",
+      "novelty": "Bridges the gap between raw model weights and effortless local deployment via a unified CLI experience.",
       "deep_analysis": {
-        "name": "anshpay/simbox",
-        "headline_hook": "Run native iOS, watchOS, and macOS simulators on Linux without a Mac or heavy nested virtualization using simbox.",
-        "core_functionality": "simbox is a Linux orchestrator and performance layer that breaks down platform lock-in by letting developers run unmodified ARM64 Apple simulators and full macOS VMs directly on Linux hardware with near-native performance and low latency.",
+        "name": "51bodila/all-uncensored-ai",
+        "headline_hook": "Deploy a high-performance local uncensored AI model tailored exactly to your hardware with a single command using this streamlined CLI tool.",
+        "core_functionality": "The project is a lightweight, zero-dependency Python CLI tool that audits local hardware specs (GPU VRAM, system RAM, and storage), matches the system against a curated leaderboard of open models, automatically installs and configures Ollama, and tunes the model context size for fully offline, private AI execution.",
         "key_features": [
-          "Zero-VM Apple 27.2 Simulators that run iOS, iPadOS, watchOS, tvOS, and visionOS natively on Linux x86_64 via x86sim and hardware Metal-over-Vulkan.",
-          "Mac-free Apple developer loop supporting fast incremental SwiftUI rebuilds, XCTest execution, and cross-platform builds without heavy macOS infrastructure.",
-          "Instant-on full macOS VM engine powered by reims-vgpu and QEMU/KVM featuring rapid cold boots, RAM standby, and instant wake times.",
-          "Rootless Linux-native macOS CLI userland providing tools like plutil, otool, and codesign without requiring root privileges."
+          "Hardware-Aware Model Selection: Automatically analyzes VRAM and RAM to recommend the strongest uncensored and original models that fit your machine, preventing out-of-memory errors.",
+          "Dynamic Context Tuning: Automatically adjusts model context windows from 8K up to 64K tokens based on available free memory, overcoming Ollama's restrictive default 4K limit.",
+          "Refusal and Performance Benchmarking: Includes built-in test suites that run a series of 25+ harmless questions commonly refused by mainstream cloud AIs to evaluate model compliance and token-generation speed.",
+          "GrokBot and Coding Agent Integration: Exposes secure local bridges and supports integration with coding agents and external services like GrokBot for local task execution."
         ],
-        "target_audience": "Cross-platform mobile developers, DevOps engineers, and Linux enthusiasts who need to build, test, and ship Apple ecosystem applications without owning dedicated Mac hardware.",
-        "practical_developer_value": "Developers can integrate Apple application testing, SwiftUI building, and XCTest validation directly into Linux-based CI/CD pipelines or local Linux development environments, drastically reducing hardware costs and eliminating the friction of slow nested virtualization.",
+        "target_audience": "AI engineers, privacy-conscious developers, local-first enthusiasts, and systems administrators seeking to run and benchmark high-performance open-source LLMs locally.",
+        "practical_developer_value": "Developers often waste hours manually matching model quantization formats to available VRAM and tweaking context lengths to prevent memory crashes. This tool automates the entire local LLM bootstrapping process, providing an instant offline testing environment, side-by-side model comparison capabilities, and seamless integration with terminal-based coding agents like Claude Code.",
         "suggested_use_cases": [
-          "Automating iOS and watchOS XCTest suites inside Linux-based CI/CD pipelines without provisioning costly cloud macOS runners.",
-          "Local cross-platform mobile development using React Native, Flutter, or Swift on a Linux workstation with real-time simulator feedback."
+          "Bootstrapping a private, offline development assistant that runs locally on developer workstations without data leaving the local network.",
+          "Benchmarking and comparing response behaviors and generation speeds between standard and uncensored variants of open-source language models."
         ]
       }
     },
     {
       "rank": 4,
-      "name": "RitOnchain/awesome-free-ai-apis",
-      "score": 89,
-      "reason": "Directly tackles the rising cost of AI experimentation by curating a massive, verified inventory of free AI endpoints and providers.",
-      "why_interesting_today": "As AI integration becomes standard practice, finding cost-free and reliable alternative providers for prototyping and hobby projects is more crucial than ever.",
-      "why_developers_should_care": "Allows indie hackers, students, and developers to build and test advanced AI applications across hundreds of free models without incurring subscription or API token costs.",
-      "momentum": "Immediate strong community uptake and solid fork-to-star ratios for a newly published curated resource.",
-      "novelty": "High practical value in aggregating and verifying obscure or unpublicized free quotas across 89 distinct providers.",
+      "name": "Aditya1404Sal/wasmdroid",
+      "score": 88,
+      "reason": "Runs an entire Android environment with a real Linux kernel compiled to WebAssembly directly inside a browser tab.",
+      "why_interesting_today": "Pushes the boundaries of browser-based virtualization, enabling zero-install Android emulation and APK testing directly client-side.",
+      "why_developers_should_care": "Showcases the immense capability of WebAssembly and client-side system emulation for testing mobile apps without cloud infrastructure.",
+      "momentum": "Steady organic interest and adoption within the WASM and mobile developer communities.",
+      "novelty": "Extremely high novelty in compiling a full operating system kernel and environment to WebAssembly for seamless browser execution.",
       "deep_analysis": {
-        "name": "RitOnchain/awesome-free-ai-apis",
-        "headline_hook": "Stop wasting budget on API keys by tapping into a curated, verified inventory of 89 free AI providers and 458 model routes.",
-        "core_functionality": "The project solves the rising cost of AI experimentation and prototyping by curating, maintaining, and verifying a comprehensive inventory of free-tier AI APIs, permanent free tiers, and zero-card providers, along with integration guides for developer tools like Claude Code.",
+        "name": "Aditya1404Sal/wasmdroid",
+        "headline_hook": "wasmdroid runs a complete Android environment with a real Linux kernel compiled to WebAssembly directly inside a browser tab with zero installation.",
+        "core_functionality": "wasmdroid solves the friction of traditional Android emulation and mobile testing by running a full Android stack (LineageOS 24) backed by a real Linux kernel ported to WebAssembly entirely inside a modern web browser, eliminating the need for local desktop emulators or heavy hypervisors.",
         "key_features": [
-          "Comprehensive verified inventory featuring 89 providers, 458 free model routes, and 82 options requiring no credit card.",
-          "Native compatibility guides and endpoints for plugging free models straight into tools like Claude Code, Cursor, and standard frameworks.",
-          "Failover-ready setups and runnable router examples that automatically rotate to alternative free hosts when HTTP 429 rate limits are hit.",
-          "Transparent changelogs, rate limit tracking, and a graveyard tracking discontinued free tiers to keep experimental stacks working."
+          "Browser-Based Virtualization: Runs an arm64 Android OS via unkernel with a WebAssembly JIT translation layer and 4 or 8 shared CPU cores.",
+          "Hardware-Accelerated Graphics: Utilizes Mesa's virgl driver compiled to WebAssembly to replay OpenGL ES drawing commands directly over WebGL2.",
+          "P2P Device Sharing: Employs WebRTC data channels to securely transfer and clone entire running Android environments directly between browser peers.",
+          "Persistent Client-Side Storage: Leverages the Origin Private File System (OPFS) to cache system snapshots and ensure instant boot times on subsequent visits."
         ],
-        "target_audience": "AI engineers, indie developers, hobbyists, and software architects prototyping applications or looking to drastically lower development and testing costs.",
-        "practical_developer_value": "Developers can eliminate experimental overhead by leveraging permanent free tiers and zero-signup gateways. By building automated failover routers between multiple free providers using the provided code snippets, engineers can build robust, resilient applications and agent workflows without incurring API costs.",
+        "target_audience": "Frontend engineers, web platform developers, and mobile QA engineers interested in advanced WebAssembly compilation, browser-based virtualization, and zero-install environments.",
+        "practical_developer_value": "Developers can use wasmdroid to understand how to push WebAssembly and browser APIs to their absolute limits, combining virtualized kernels, WebGL graphics rendering, and peer-to-peer WebRTC state transfers into a single client-side application.",
         "suggested_use_cases": [
-          "Building and testing multi-agent AI workflows and autonomous coding tools using zero-cost API keys and local fallbacks.",
-          "Developing prototype web or mobile applications with integrated LLM capabilities, embeddings for RAG, and vision features without entering credit card information."
+          "Zero-install client-side APK testing and debugging workflows inside web browsers.",
+          "Interactive cloud-free demonstrations of mobile operating systems and web-based applications."
         ]
       }
     },
     {
       "rank": 5,
-      "name": "anomalyco/tear",
-      "score": 87,
-      "reason": "Brings rigorous, deterministic simulation and model-based testing paradigms directly to modern TypeScript application development.",
-      "why_interesting_today": "Addresses the increasing complexity of distributed and asynchronous software by offering structured verification tools that expose hard-to-find concurrency bugs.",
-      "why_developers_should_care": "Enables developers to mathematically verify complex code execution paths before production release, significantly raising software reliability standards in frontend and backend TypeScript codebases.",
-      "momentum": "Solid initial traction among engineering teams focused on testing reliability and deterministic application behavior.",
-      "novelty": "Brings advanced formal verification and model-based testing concepts into the standard TypeScript ecosystem in an accessible way.",
+      "name": "facebookresearch/universal-brain",
+      "score": 85,
+      "reason": "A cutting-edge foundation model from Meta Research designed to unify multiple brain-signal modalities including EEG, MEG, iEEG, fMRI, and fNIRS.",
+      "why_interesting_today": "Represents a major milestone in multimodal neuroscience AI, setting the stage for cross-modal brain activity analysis.",
+      "why_developers_should_care": "Offers researchers and AI engineers a unified framework for working with diverse neuroimaging and neural recording formats.",
+      "momentum": "Solid initial traction following its recent release in the open-source AI and research communities.",
+      "novelty": "High scientific and technical novelty as a consolidated foundation model across disparate neuro-signal modalities.",
       "deep_analysis": {
-        "name": "anomalyco/tear",
-        "headline_hook": "Bring rigorous, deterministic model-based simulation and concurrency testing directly to TypeScript, Rust, and Swift applications.",
-        "core_functionality": "Tear is a model-based testing and deterministic simulation toolkit that drives real applications through thousands of action sequences to expose complex concurrency bugs, state anomalies, and protocol violations before they hit production.",
+        "name": "facebookresearch/universal-brain",
+        "headline_hook": "Meta Research has released Universal Brain, a single foundation model that unifies EEG, MEG, iEEG, fMRI, and fNIRS brain-signal modalities.",
+        "core_functionality": "The project solves the fragmentation in neuroimaging AI by providing a single, scalable transformer-based foundation model capable of processing, embedding, and decoding five distinct brain-signal modalities (EEG, MEG, intracranial EEG, fMRI, and fNIRS). It bridges the gap between different recording devices by tokenizing raw signals and adapting them to downstream neuroai tasks.",
         "key_features": [
-          "Deterministic execution and concurrency control that orchestrates real app processes, networks, and clocks to force race conditions and check-then-act bugs.",
-          "Native multi-language property-based testing across TypeScript, Rust, and Swift sharing a unified underlying engine.",
-          "Automatic input shrinking that distills failing test runs down to the smallest minimal sequence or input.",
-          "Exact replay via unique string tokens and a visual replay viewer to step through execution actions, replies, and snapshots."
+          "Multimodal Architecture: A unified model supporting five different types of brain-recording hardware, each processed through specialized input layers.",
+          "Massive Pretraining: Pretrained on 113,000 hours of recordings via masked signal reconstruction and multi-modal stimulus prediction.",
+          "State-of-the-Art Performance: Ranks first across every device category in the NeuralBench benchmark suite across 74 distinct tasks.",
+          "Hugging Face & PyTorch Integration: Simple pip installation with automatic weight downloading and out-of-the-box PyTorch-native encoders and processors."
         ],
-        "target_audience": "Backend engineers, distributed systems developers, and full-stack TypeScript developers building asynchronous or distributed software where concurrency bugs and state race conditions are difficult to reproduce.",
-        "practical_developer_value": "Developers can eliminate flaky async tests and elusive production race conditions by using deterministic simulation to thoroughly stress-test stateful systems, complete with exact token-based replay for seamless debugging.",
+        "target_audience": "AI researchers, computational neuroscientists, machine learning engineers, and developers building brain-computer interfaces or neurotech applications.",
+        "practical_developer_value": "Developers working with brain-computer interfaces or cognitive workloads no longer need to train isolated, device-specific models from scratch. They can leverage pre-trained weights from Hugging Face, extract unified embedding vectors with just a few lines of PyTorch code, and build linear probes or fine-tune models for custom decoding tasks efficiently.",
         "suggested_use_cases": [
-          "Testing complex distributed backend workflows, worker queues, and database transaction ordering.",
-          "Validating client-server state synchronization and UI component protocols under concurrent network conditions."
+          "Building robust brain-computer interfaces (BCIs) that decode motor intent or sensory processing from EEG/iEEG streams.",
+          "Performing cross-modal cognitive state analysis and biomarker discovery using large-scale fMRI or fNIRS datasets."
         ]
       }
     }
