@@ -44,8 +44,8 @@
       "caption": "Mind-blowing breakthrough in NeuroAI: Meta Research just dropped Universal Brain! 🧠⚡\n\nFor years, building brain-computer interfaces or neurotech applications meant dealing with massive fragmentation. You had to train isolated, device-specific models from scratch for every unique recording modality. \n\nUniversal Brain changes the game completely. It is a single, scalable transformer-based foundation model capable of processing, embedding, and decoding five distinct brain-signal modalities—unifying EEG, MEG, iEEG, fMRI, and fNIRS under one architecture. \n\nKey features powering the repo:\n• Multimodal Architecture: Supports five different brain-recording hardware types through specialized input layers.\n• Massive Pretraining: Trained on 113,000 hours of recordings via masked signal reconstruction and multi-modal stimulus prediction.\n• SOTA Performance: Ranks first across every device category in the NeuralBench benchmark suite across 74 distinct tasks.\n• Seamless Integration: Out-of-the-box PyTorch-native encoders and processors with simple pip installation and automatic weight downloading from Hugging Face.\n\nWhether you are building BCIs that decode motor intent from EEG streams or performing cross-modal biomarker discovery with fMRI and fNIRS, you can now leverage pre-trained weights and extract unified embedding vectors with just a few lines of PyTorch code.\n\nReady to build the future of NeuroAI? Check out the repository and get started today:\nhttps://github.com/facebookresearch/universal-brain\n\nDrop a comment below if you are working on BCIs or cognitive workloads, and let us know how you plan to use Universal Brain in your next stack! 👇\n\n#MachineLearning #ArtificialIntelligence #NeuroTech #BCI #PyTorch #DeepLearning #MetaResearch #OpenSource",
       "image_file": "5_facebookresearch_universal-brain.png",
       "photo_id": "122138036847476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122138225409476221",
+      "published_at": "2026-12-13T23:00:38.654298+08:00"
     }
   ]
 }
