@@ -26,8 +26,8 @@
       "caption": "Stop wasting hours manually matching model quantizations to your VRAM and fighting Ollama's restrictive default 4K context limits! 🛑\n\nDeploy a high-performance local uncensored AI model tailored exactly to your hardware with a single command using this streamlined CLI tool. 🚀\n\nMeet all-uncensored-ai: a lightweight, zero-dependency Python CLI tool that audits your local hardware specs, matches your system against a curated leaderboard of open models, automatically installs and configures Ollama, and tunes your context size for fully offline, private AI execution. 🧠💻\n\n✨ Notable Features:\n\n🔍 Hardware-Aware Model Selection: Automatically analyzes VRAM and RAM to recommend the strongest uncensored and original models that fit your machine, preventing frustrating out-of-memory errors.\n\n📏 Dynamic Context Tuning: Automatically adjusts model context windows from 8K up to 64K tokens based on available free memory, overcoming Ollama's restrictive default limits.\n\n⚡ Refusal & Performance Benchmarking: Includes built-in test suites running 25+ harmless questions commonly refused by cloud AIs to evaluate model compliance and token-generation speed.\n\n🤖 Agent Integration: Exposes secure local bridges and supports integration with coding agents and external services for local task execution.\n\nWhether you are bootstrapping a private offline coding assistant or benchmarking uncensored open-source LLMs without data leaving your local network, this tool automates the entire bootstrapping process. 🔒\n\n👇 Check out the repository and drop a star to support local-first AI:\nhttps://github.com/51bodila/all-uncensored-ai\n\nTry it out in your terminal today and let us know your hardware specs in the comments below! \n\n#AI #MachineLearning #OpenSource #LocalLLM #Python #DevOps #ArtificialIntelligence #SoftwareEngineering",
       "image_file": "3_51bodila_all-uncensored-ai.png",
       "photo_id": "122138036763476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122138113893476221",
+      "published_at": "2026-12-13T15:00:38.017769+08:00"
     },
     {
       "rank": 4,
