@@ -26,8 +26,8 @@
       "caption": "Tired of sluggish, closed-source AI assistants that slow down your local workflow? Meet OpenCode: a blazing-fast, open-source AI coding agent built entirely in Rust. 🦀⚡️\n\nOpenCode gives you a powerful terminal and desktop workspace designed to handle multi-step development tasks and deep codebase exploration without the bloat of proprietary tools. \n\nHere is what makes it a game-changer for your dev setup:\n\n⚡️ High-Performance Rust Architecture: Built at the systems level for rapid file indexing, lightning-fast searching, and seamless agent responses that won't lag your machine.\n🤖 Dual Agent System: Switch effortlessly between a full-access build agent for writing code and a read-only plan agent for safe architectural exploration.\n🖥️ Cross-Platform Flexibility: Run it as a slick terminal UI via npm, Homebrew, Arch Linux, or Nix, or use the native desktop apps for macOS, Windows, and Linux.\n🔍 Smart Message Routing: Features a powerful general subagent that handles complex searches and multi-step tasks automatically.\n\nStop compromising on performance and control with your AI tooling. Bring a true open-source powerhouse to your command line and desktop today.\n\n👉 Check it out on GitHub: https://github.com/anomalyco/opencode\n\nDrop a comment below if you are ready to test-drive OpenCode in your workflow, and make sure to star the repo to support open-source AI! 👇\n\n#OpenSource #AICoding #RustLang #SoftwareEngineering #DeveloperTools #ArtificialIntelligence",
       "image_file": "3_anomalyco_opencode.png",
       "photo_id": "122138316483476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122138368185476221",
+      "published_at": "2026-12-14T15:00:42.209224+08:00"
     },
     {
       "rank": 4,
