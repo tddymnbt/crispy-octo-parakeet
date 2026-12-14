@@ -35,8 +35,8 @@
       "caption": "🚀 Vidu-S3 is changing the game for generative video and real-time interactive avatars, bringing SOTA open-source power directly to multi-GPU environments!\n\nFor too long, AI video generation has suffered from high latency and disconnected pipelines—making real-time streaming, instant editing, and responsive avatar animation nearly impossible without closed commercial APIs. \n\nVidu-S3 solves this by delivering an integrated, production-grade open-source system built for developers. \n\n🔥 Key Features to Build With:\n• Avatar Animation: Instantly animate portrait images with real-time lip-sync, expressive body movement, and responsive speech or prop interactions.\n• Real-Time Video Editing: Transform live camera feeds or recorded video on the fly using natural language prompts and reference images.\n• Dual Pro/Mini Architecture: Leverage Mixture of Experts (MoE) Pro backbones and dense Mini backbones paired with task-specific refiners to scale efficiently.\n• Real-Time Streaming Engine: Stream crisp 1080p video across multi-GPU setups using specialized components like S3-Director and S3-Engine.\n\nWhether you are building next-gen virtual customer service avatars or low-latency live streaming video filters, Vidu-S3 gives you the open-source weights, inference scripts, and browser client to make it happen.\n\n👉 Check out the repo and start building: https://github.com/shengshu-ai/Vidu-S3\n\nWhat kind of real-time video pipeline are you building next? Drop a comment below! 👇\n\n#AI #MachineLearning #GenerativeAI #OpenSource #ComputerVision #DeepLearning #ArtificialIntelligence #SoftwareEngineering",
       "image_file": "4_shengshu-ai_Vidu-S3.png",
       "photo_id": "122138316525476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122138432733476221",
+      "published_at": "2026-12-14T19:00:48.397848+08:00"
     },
     {
       "rank": 5,
