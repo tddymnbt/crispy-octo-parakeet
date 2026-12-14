@@ -44,8 +44,8 @@
       "caption": "What if you could have the blistering speed of C and Rust without ever needing to touch an `unsafe` block? 🩸\n\nMeet Blood — a brand-new systems programming language designed to eliminate the traditional trade-off between memory safety and low-level performance. \n\nFor years, systems engineers have relied on escape hatches when performance mattered most. Blood changes the game by offering a 100% safe language built with strict ownership semantics, a self-hosting compiler, and zero reliance on unsafe code blocks across its entire ecosystem.\n\n🚀 Key Features:\n• Zero Unsafe Enforcement: Complete memory safety across the entire compiler, standard library, and tools without escape hatches.\n• Typed Effects & Capabilities: Track services and errors cleanly using explicit needs and fails declarations.\n• Value Semantics: Native performance and predictable memory usage with zero garbage collection.\n• Millisecond Incremental Compilation: Definition-addressed compilation that reruns type-checking and verification instantly.\n• Blazing-Fast CLI Tools: Includes drop-in replacements for standard utilities like ripgrep and fd that outperform the originals.\n\nWhether you are building high-throughput infrastructure or replacing slow Unix utilities like grep, find, and awk, Blood gives you maximum performance with absolute safety guarantees.\n\n🔗 Check out the repo and get started today:\nhttps://github.com/anomalyco/blood\n\n👇 Drop a comment below: Would you rewrite your core CLI tooling in Blood? Share your thoughts and tag a fellow systems engineer who loves high-performance code!\n\n#SystemsProgramming #RustLang #SoftwareEngineering #OpenSource #DeveloperTools #Coding #TechNews #Performance",
       "image_file": "5_anomalyco_blood.png",
       "photo_id": "122138316573476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122138474715476221",
+      "published_at": "2026-12-14T23:00:43.976810+08:00"
     }
   ]
 }
