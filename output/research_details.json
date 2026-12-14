@@ -3,136 +3,136 @@
   "repositories": [
     {
       "rank": 1,
-      "name": "DietrichGebert/ponytail",
-      "score": 96,
-      "reason": "Exceptional viral velocity with massive daily star growth, introducing a clever developer tool persona that makes AI coding agents embrace pragmatic laziness and YAGNI principles.",
-      "why_interesting_today": "It captures the exact fatigue developers feel around overly complex AI-generated boilerplate code, turning 'the laziest senior dev in the room' into a structured prompt-engineering and agent workflow strategy.",
-      "why_developers_should_care": "It prevents AI coding assistants from over-engineering solutions, saving time, reducing cognitive load, and keeping codebases clean and minimalist.",
-      "momentum": "Extremely high star momentum with over 1,300 daily star additions and strong fork engagement.",
-      "novelty": "Very high; uniquely frames AI prompt governance around anti-bloat and minimalist software design.",
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "score": 98,
+      "reason": "Brings high-speed, local text-to-song generation to consumer hardware using a looped 2B language model, DiT, and audio decoder.",
+      "why_interesting_today": "It demonstrates real-time local audio streaming faster than playback speed across MLX, PyTorch/vLLM, and C++ backends.",
+      "why_developers_should_care": "Developers get an open, locally run generative music pipeline that avoids cloud-only APIs and integrates smoothly into modern ML stacks.",
+      "momentum": "Extremely high star (458) and fork (40) growth right out of the gate.",
+      "novelty": "High novelty in combining a looped language model with diffusion transformers for real-time local song synthesis.",
       "deep_analysis": {
-        "name": "DietrichGebert/ponytail",
-        "headline_hook": "Ponytail injects the pragmatic laziness of a senior developer into your AI coding agents, cutting boilerplate by half while keeping test coverage high.",
-        "core_functionality": "Ponytail is an AI agent skill and workflow extension designed to combat AI-generated bloat, excessive boilerplate, and unnecessary code complexity. It guides coding agents to embrace YAGNI and pragmatic engineering principles by encouraging them to reuse existing components, evaluate system context, and write concise, focused code without sacrificing security, error handling, or validation.",
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "headline_hook": "ACE-Music-V1-Flash brings real-time, state-of-the-art text-to-song generation directly to consumer hardware using a looped 2B language model.",
+        "core_functionality": "It solves the problem of high-latency, cloud-dependent music generation by enabling real-time, local text-to-song and audio streaming on consumer hardware (macOS, Linux, Windows) across various backends like MLX, PyTorch/vLLM, and C++.",
         "key_features": [
-          "Context-Aware Code Reduction: Replaces massive AI-generated custom components or bloated dependencies with elegant, minimal solutions that leverage native platform or existing repository features.",
-          "Comprehensive Review and Audit Tools: Built-in commands like /ponytail-review and /ponytail-audit analyze entire repositories or pull requests, identifying real-world security gaps, missing tests, and logic errors beyond the immediate diff.",
-          "Autonomous Task-to-PR Workflow: Takes high-level requirements and orchestrates isolated worktrees, branch creation, code and test generation, and multi-round iterative reviews before opening a clean pull request.",
-          "Real-Time Metrics Display: Integrates a live prompt band in supported environments like Claude Code to display live token usage, execution costs, reuse metrics, and test results."
+          "Looped transformer architecture leveraging Qwen3.5 2B modified with recurrent layers to get the depth of a larger model while retaining the memory and weight footprint of a smaller one.",
+          "Real-time streaming capabilities that achieve faster-than-playback generation speeds, with first audio appearing in seconds across Apple Silicon, NVIDIA, AMD, Vulkan, and CPU backends.",
+          "Comprehensive multi-modal and multi-backend support, including GUI, command line interface, background HTTP API service, and agent skill integration.",
+          "Advanced music generation features including ABC notation melody and chords creation, 30-language vocal synthesis, and multi-model switching (Flash, YuE2, ACE-Step)."
         ],
-        "target_audience": "AI engineers, full-stack developers, and software engineering teams who use AI coding agents heavily and want to eliminate excessive boilerplate, reduce API token costs, and maintain clean, secure codebases.",
-        "practical_developer_value": "Developers often experience fatigue reviewing hundreds of lines of redundant, AI-generated boilerplate code. Ponytail acts as an automated architectural gatekeeper, dramatically lowering token costs and development time while enforcing rigorous testing standards, resulting in smaller, more maintainable pull requests.",
+        "target_audience": "AI engineers, audio software developers, local-first enthusiasts, and application builders looking to integrate real-time generative audio or music capabilities into their software stack.",
+        "practical_developer_value": "Developers can leverage a unified CLI, desktop app, or background HTTP API service to embed local, low-latency music generation into larger software pipelines, creative tools, or autonomous agent workflows without relying on expensive third-party cloud APIs.",
         "suggested_use_cases": [
-          "Streamlining feature implementation tasks with coding agents to automatically reuse existing UI components rather than installing heavy external libraries.",
-          "Auditing large legacy repositories for hidden architectural flaws, missing error handling, and security vulnerabilities prior to major deployments."
+          "Integrating a local background music or sound effects generation service into indie game development pipelines via the HTTP API.",
+          "Building AI-powered creative assistant applications or agent skills that dynamically generate customized songs and lyrics on local hardware."
         ]
       }
     },
     {
       "rank": 2,
-      "name": "NousResearch/hermes-agent",
+      "name": "erkamyaman/sleepytoken",
       "score": 93,
-      "reason": "A powerhouse agent repository capturing massive mindshare for autonomous LLM-driven workflows that evolve alongside the user.",
-      "why_interesting_today": "Represents the bleeding edge of open-source AI agent architectures competing directly with proprietary solutions like Claude Code and OpenAI tooling.",
-      "why_developers_should_care": "Offers deep customization, local control, and a robust framework for building self-improving coding and task automation agents.",
-      "momentum": "Outstanding growth trajectory with hundreds of daily stars and heavy fork activity.",
-      "novelty": "High novelty in autonomous agent state management and continuous self-growth paradigms.",
+      "reason": "An innovative CLI tool written in Rust that automatically spends leftover AI tokens overnight to turn your note ideas into functioning code projects.",
+      "why_interesting_today": "Addresses developer token waste while introducing an automated 'overnight factory' paradigm for coding agents.",
+      "why_developers_should_care": "Allows developers to maximize their subscription limits and wake up to newly bootstrapped projects built by Claude Code, Codex, or Gemini CLI.",
+      "momentum": "Strong early developer interest and high engagement in the AI coding agent community.",
+      "novelty": "Very high novelty; bridges the gap between idle API capacity and asynchronous background software development.",
       "deep_analysis": {
-        "name": "NousResearch/hermes-agent",
-        "headline_hook": "Hermes Agent is an open-source, self-improving AI agent by Nous Research featuring a closed learning loop, multi-platform messaging, and serverless sandbox persistence.",
-        "core_functionality": "Hermes Agent solves the limitation of stateless, laptop-bound AI assistants by providing a self-improving, autonomous agent architecture with a closed learning loop. It creates, refines, and stores skills from experience, maintains cross-session memory, integrates deeply with multi-platform messaging apps like Telegram and Discord, and executes tasks across diverse local and serverless terminal backends.",
+        "name": "erkamyaman/sleepytoken",
+        "headline_hook": "Sleepytoken is an open-source CLI that automatically mines your unused AI subscription tokens overnight to turn backlog ideas and notes into functioning code.",
+        "core_functionality": "Sleepytoken addresses developer subscription token waste by operating as an automated overnight factory for AI coding agents. It aggregates your leftover usage quotas across multiple tools like Claude, Codex, and Gemini, scans your local notes, markdown files, and past session logs to extract neglected project ideas, generates technical specs, and orchestrates parallel background agents to build, test, and save features while you sleep.",
         "key_features": [
-          "Closed-loop self-improvement with autonomous skill creation, persistence nudges, and agentskills.io standard compliance",
-          "Multi-platform gateway supporting Telegram, Discord, Slack, WhatsApp, Signal, and CLI from a single process with voice memo transcription",
-          "Six built-in terminal backends including local, Docker, SSH, Modal, Daytona, and Vercel Sandbox for zero-idle-cost serverless persistence",
-          "Flexible model routing supporting Nous Portal, OpenRouter, OpenAI, and custom endpoints without code changes"
+          "Multi-Agent Orchestration and Budget Awareness: Automatically tracks usage limits and reset windows for popular CLI agents including Claude Code, Codex, Gemini, and Cursor, intelligently shifting tasks when an agent hits its quota and resuming when windows reset.",
+          "Autonomous Idea Mining: Scans diverse local sources such as markdown notes, Obsidian vaults, Apple Reminders, Org-mode files, GitHub issues, and source code TODO comments to rank and pick actionable development tasks.",
+          "Autonomous Grilling and Spec Generation: Breaks down selected ideas decision-by-decision using your existing notes to automatically build a concrete SPEC.md before executing code changes in parallel sandboxed workspaces.",
+          "Comprehensive Morning Reporting: Generates detailed morning summaries and offers a playback utility to review the night's execution history, code changes, and task statuses in minutes."
         ],
-        "target_audience": "AI engineers, backend developers, and DevOps professionals building autonomous LLM-driven workflows and remote developer agents.",
-        "practical_developer_value": "Developers can deploy a robust, multi-platform agent on low-cost infrastructure or serverless runtimes like Modal and Daytona to handle scheduled automations, parallel subagent workflows, and continuous tool-calling tasks without relying on proprietary cloud lock-in.",
+        "target_audience": "Full-stack developers, AI-forward engineers, indie hackers, and power users with multiple AI coding subscriptions who want to maximize utility from unspent usage windows.",
+        "practical_developer_value": "Developers often accumulate extensive backlogs of half-baked ideas, research tasks, and roadmap items that never see daylight due to time constraints. Sleepytoken transforms unused subscription allowances into tangible assets by letting autonomous agents build prototypes, resolve minor backlog items, and draft documentation overnight. You wake up to a structured report of completed pull requests, experimental branches, and finished research without spending extra capital.",
         "suggested_use_cases": [
-          "Deploying an autonomous background agent on a cloud VPS or serverless sandbox to handle scheduled daily reports, repository maintenance, and nightly backups.",
-          "Interacting with an AI coding and operations assistant directly via Telegram or Discord while delegating isolated workstreams to parallel subagents."
+          "Queueing up exploratory code experiments and proof-of-concept features from an Obsidian notes backlog to run automatically between midnight and morning.",
+          "Automatically tackling accumulated TODO and FIXME comments across local repositories on isolated git branches while respecting provider limits."
         ]
       }
     },
     {
       "rank": 3,
-      "name": "anomalyco/opencode",
+      "name": "warpdotdev/open-factory-spec",
       "score": 90,
-      "reason": "A high-performance open-source coding agent built in Rust, combining systems-level efficiency with modern developer workflow automation.",
-      "why_interesting_today": "Provides a compelling alternative to closed-source coding assistants, written in Rust for high throughput and reliability.",
-      "why_developers_should_care": "Developers seeking open, hackable, and lightning-fast AI coding assistants can inspect, modify, and extend the tool natively.",
-      "momentum": "Strong and steady growth with rapid adoption among Rust and systems-leaning developers.",
-      "novelty": "Brings memory-safe systems programming rigor to the rapidly expanding AI coding agent space.",
+      "reason": "An open, declarative specification for building standardized 'software factories' powered by agentic AI.",
+      "why_interesting_today": "Provides a missing interoperability layer for teams orchestrating multi-agent software engineering workflows.",
+      "why_developers_should_care": "Helps engineering organizations move away from ad-hoc agent scripts toward a clean, repeatable 'factories-as-code' methodology.",
+      "momentum": "Rapidly gaining attention as a foundational spec for the emerging coding-agent ecosystem.",
+      "novelty": "Brings the infrastructure-as-code philosophy directly into the era of AI-driven software development.",
       "deep_analysis": {
-        "name": "anomalyco/opencode",
-        "headline_hook": "OpenCode is a high-performance, open-source AI coding agent built in Rust that gives developers a powerful terminal and desktop workspace for automated code generation and codebase exploration.",
-        "core_functionality": "OpenCode solves the problem of relying on closed-source or heavy AI assistants by offering a high-performance, systems-level open source coding agent. It integrates directly into developer workflows through a terminal UI and desktop app, allowing users to execute multi-step development tasks, search large codebases, and safely execute or plan changes.",
+        "name": "warpdotdev/open-factory-spec",
+        "headline_hook": "Bring Git-like rigor to multi-agent workflows by defining your software factory declaratively as code using YAML and Markdown.",
+        "core_functionality": "The Open Factory Spec solves the chaos of managing multi-agent AI development by introducing a declarative, version-controlled standard for software factories. Instead of scattering prompts, custom harness configs, and agent roles across localized developer machines, teams can define their entire agentic orchestration layer—including workers, triggers, environments, and evaluation loops—in a single structured repository.",
         "key_features": [
-          "Built-in dual agent system featuring a full-access build agent for development work and a read-only plan agent for code exploration and analysis.",
-          "Cross-platform distribution supporting a terminal UI via npm, Homebrew, Arch Linux, and Nix, alongside native desktop apps for macOS, Windows, and Linux.",
-          "Internal general subagent capable of handling complex searches and multi-step tasks when invoked via message routing.",
-          "High-performance architecture written in Rust to guarantee fast throughput, reliability, and efficient systems-level execution."
+          "Declarative Blueprints that combine structured workflows with agent judgment through natural-language transitions and human-in-the-loop gates.",
+          "Isolated execution environments via secure Linux, macOS, or Windows runners that handle compute resources and setup commands.",
+          "Built-in evaluation loops using LLM-as-a-judge scorers and historical benchmark replay suites to measure and prevent quality regressions when changing factory configs.",
+          "Modular architecture separating foreman orchestrators, specialist workers, reusable skills, automations, and cloud identity integrations."
         ],
-        "target_audience": "Full-stack developers, backend engineers, systems programmers, and AI enthusiasts looking for a fast, customizable, and open-source alternative to proprietary AI coding assistants.",
-        "practical_developer_value": "Developers can use OpenCode to seamlessly switch between automated code implementation and read-only architectural planning directly from their command line or desktop. Its Rust-based performance ensures that file indexing, searching, and agent responses happen rapidly without lagging local development environments.",
-        "suggestused_use_cases": [
-          "Exploring unfamiliar or legacy codebases safely using the read-only plan agent to analyze logic without risking accidental file modifications.",
-          "Accelerating feature development and repetitive boilerplate creation by leveraging the full-access build agent directly inside the terminal."
+        "target_audience": "Platform engineers, AI workflow architects, and engineering leaders building scalable, multi-agent software engineering systems.",
+        "practical_developer_value": "Developers and teams can stop reinventing ad-hoc orchestration scripts for coding agents. By treating the software factory as infrastructure-as-code, engineering organizations can version control their workflows, branch and test prompt/model adjustments, ensure reproducible execution across cloud sandboxes, and systematically measure performance improvements before deploying changes to production.",
+        "suggested_use_cases": [
+          "Setting up an automated triage, specification, and implementation pipeline that ingests Jira issues or GitHub webhooks and opens verified pull requests.",
+          "Benchmarking different LLM models and agent harnesses against a historical suite of repository tasks to evaluate throughput and code quality regressions."
         ]
       }
     },
     {
       "rank": 4,
-      "name": "shengshu-ai/Vidu-S3",
-      "score": 85,
-      "reason": "Brings cutting-edge generative video and real-time interaction capabilities into an accessible open-source repository.",
-      "why_interesting_today": "Highlights the ongoing shift toward code-driven gaming and real-time interactive video synthesis using advanced machine learning models.",
-      "why_developers_should_care": "Opens up new possibilities for multimedia application developers, game creators, and interactive AI researchers looking to integrate state-of-the-art video models.",
-      "momentum": "Solid upward momentum with strong initial community interest and high fork counts relative to its age.",
-      "novelty": "High novelty in merging real-time interactive video editing with code-driven gaming pipelines.",
+      "name": "philschmidd/veyra-wallet",
+      "score": 88,
+      "reason": "A cutting-edge cryptocurrency wallet prototype built with post-quantum ML-DSA-65 signatures and AES-256 encryption.",
+      "why_interesting_today": "Highlights practical implementations of post-quantum cryptography in decentralized apps ahead of standard industry migrations.",
+      "why_developers_should_care": "Serves as a clean architectural blueprint for securing modern applications against future quantum computing threats.",
+      "momentum": "Solid initial traction for a security-focused prototype repository.",
+      "novelty": "Brings lattice-based post-quantum signatures (ML-DSA-65) into an approachable client-side wallet architecture.",
       "deep_analysis": {
-        "name": "shengshu-ai/Vidu-S3",
-        "headline_hook": "Vidu-S3 brings state-of-the-art open-source generative video and real-time interactive avatar synthesis directly to consumer and enterprise multi-GPU environments.",
-        "core_functionality": "Vidu-S3 solves the problem of high-latency, disconnected video generation by providing an integrated open-source system for real-time 1080p video streaming, interactive avatar animation with lip-sync and body movement, and live video editing driven by text prompts and reference images.",
+        "name": "philschmidd/veyra-wallet",
+        "headline_hook": "Explore how the Veyra wallet prototype implements post-quantum ML-DSA-65 signatures and AES-256 encryption in a local React app to prepare developers for the coming cryptographic migration.",
+        "core_functionality": "Veyra is a local cryptocurrency wallet simulator that demonstrates how decentralized applications can integrate post-quantum cryptography to secure transactions against future quantum computing threats, utilizing ML-DSA-65 signatures and AES-256 encryption within a self-contained web app.",
         "key_features": [
-          "Avatar Animation: Animates portrait images with real-time lip sync, body movement, and responsive speech or prop interaction.",
-          "Real-Time Video Editing: Transforms live camera feeds or recorded videos instantly using natural language prompts and reference imagery.",
-          "Dual Pro/Mini Architecture: Utilizes Mixture of Experts (MoE) Pro backbones and dense Mini backbones paired with task-specific refiners to scale across diverse hardware.",
-          "Real-Time Streaming Engine: Capable of streaming 1080p video across multi-GPU setups using specialized components like S3-Director and S3-Engine."
+          "Post-quantum transaction signing and receipt verification powered by the ML-DSA-65 algorithm via noble post-quantum.",
+          "Secure local vault management with AES-256 encryption, allowing users to lock, backup, and restore wallet snapshots.",
+          "A fully responsive React and TypeScript frontend built with Vite that bundles into a single portable offline-ready HTML file.",
+          "Comprehensive automated testing suite including unit tests for transaction rules and Playwright-driven end-to-end browser tests."
         ],
-        "target_audience": "AI engineers, machine learning researchers, and interactive media developers building real-time video applications, virtual assistants, or streaming video modification tools.",
-        "practical_developer_value": "Developers can leverage production-grade open-source weights, inference scripts, and a ready-to-use browser client to build custom real-time avatars, interactive streaming applications, or automated video editing pipelines without relying entirely on closed commercial APIs.",
+        "target_audience": "Frontend developers, smart contract engineers, and security-focused software architects exploring post-quantum cryptography implementations for web applications.",
+        "practical_developer_value": "Developers working in Web3 and financial technology can use this repository as a practical blueprint for migrating traditional wallet architectures to quantum-resistant cryptographic standards. It provides clean, readable examples of integrating modern cryptographic libraries like noble post-quantum into a React and TypeScript codebase without requiring complex backend infrastructure.",
         "suggested_use_cases": [
-          "Building interactive virtual customer service avatars with real-time speech and gesture responses.",
-          "Developing real-time video transformation filters and visual effects for live streaming and broadcasting platforms."
+          "Studying how to implement quantum-resistant signature algorithms in client-side web applications.",
+          "Building educational or prototyping tools for decentralized finance interfaces requiring offline security and state persistence."
         ]
       }
     },
     {
       "rank": 5,
-      "name": "anomalyco/blood",
-      "score": 82,
-      "reason": "An ambitious new systems programming language experiment featuring typed effects, zero unsafe code blocks, and a self-hosting compiler.",
-      "why_interesting_today": "New language design repositories always captivate the core systems programming community, offering fresh takes on memory safety and language semantics.",
-      "why_developers_should_care": "Provides an intriguing look into modern type systems, algebraic effects, and value semantics for systems engineers tracking next-gen languages.",
-      "momentum": "Emerging project momentum with early foundational commits and high technical intrigue.",
-      "novelty": "Very high; explores advanced type theory and safety guarantees tailored for systems programming.",
+      "name": "maobao-ai/banana3-25d-parallax",
+      "score": 85,
+      "reason": "Turns any flat image into a 60fps 2.5D parallax video using native RGBA layer decomposition and zero AI morphing artifacts.",
+      "why_interesting_today": "Combines deterministic computer vision techniques (OpenCV, FFmpeg) with AI layer decomposition for high-performance visual effects.",
+      "why_developers_should_care": "Offers a lightweight, agent-compatible skill for transforming static images into cinematic reels without heavy generative video models.",
+      "momentum": "Strong community interest and fork growth as an automated AI agent skill.",
+      "novelty": "Clever blend of traditional depth-parallax rendering with native RGBA layer extraction.",
       "deep_analysis": {
-        "name": "anomalyco/blood",
-        "headline_hook": "Blood is a new systems programming language boasting zero unsafe code blocks, typed effects, and drop-in CLI tools that outperform ripgrep and fd.",
-        "core_functionality": "Blood solves the traditional trade-off in systems programming between memory safety and low-level performance by offering a safe language with strict ownership semantics, a self-hosting compiler, and zero reliance on unsafe code blocks.",
+        "name": "maobao-ai/banana3-25d-parallax",
+        "headline_hook": "Turn any flat image into a 60fps 2.5D parallax video using native RGBA layer decomposition and zero AI morphing artifacts.",
+        "core_functionality": "The project solves the common visual glitch problem in AI-generated animations (like warping and distortion) by combining AI-powered native RGBA layer decomposition with deterministic computer vision and 3D camera projection. It takes a single flat image, breaks it down into 3 to 6 transparent RGBA depth layers with background inpainting, and renders a smooth 60fps 2.5D parallax MP4 video with adjustable depth and particle effects using OpenCV and FFmpeg.",
         "key_features": [
-          "Zero unsafe code enforcement across the entire compiler, standard library, and ecosystem tools.",
-          "Typed effects and capabilities using needs and fails declarations to track services and errors.",
-          "Value semantics and lexical ownership providing native performance and predictable memory usage without a garbage collector.",
-          "Definition-addressed incremental compilation designed to rerun type-checking and ownership verification in milliseconds."
+          "Intelligent dynamic depth decomposition that breaks flat images into 3 to 6 true transparent RGBA layers with automated background completion, bypassing the need for green screen masking.",
+          "Rate-limited batch concurrency control that calls the Nano Banana 3 image generator in batches of up to 3 parallel requests to prevent API throttling and rate-limit blocks.",
+          "A custom 3D perspective projection renderer powered by OpenCV and FFmpeg that outputs silky-smooth 60fps H.264 MP4 videos with low, medium, and high stereoscopic presets.",
+          "Comprehensive automated audit trails including structured prompt markdown files, JSON configurations, layer composite QA validation images, and timestamped directory management."
         ],
-        "target_audience": "Systems programmers, infrastructure engineers, and developers building high-performance command-line utilities or performance-critical backend services.",
-        "practical_developer_value": "Developers gain access to a modern systems language that eliminates entire classes of memory safety bugs without needing escape hatches like unsafe blocks, while also providing high-performance native CLI replacements for daily workflows.",
+        "target_audience": "AI Engineers, Creative Technologists, Python Developers, and Frontend/Product Designers building automated multimedia generation pipelines or marketing animation tools.",
+        "practical_developer_value": "Developers working on programmatic video generation, e-commerce dynamic banner automation, or AI agent workflows can use this repository as a reference architecture for hybrid systems. It demonstrates how to cleanly decouple expensive AI generation tasks (via batched prompts and fallback tracking) from deterministic rendering pipelines (using OpenCV and FFmpeg), avoiding the instability of end-to-end black-box video models while maintaining pixel-level control.",
         "suggested_use_cases": [
-          "Replacing standard Unix utilities like grep, find, du, jq, and awk with high-performance, memory-safe alternatives.",
-          "Developing high-throughput systems software and command-line tools that require strict memory safety guarantees and fast execution speeds."
+          "Automating the conversion of static e-commerce product shots and flat marketing posters into eye-catching 60fps 3D parallax video reels.",
+          "Integrating into AI agent workflows (like Google Antigravity) as a reusable skill that programmatically transforms user-uploaded images into cinematic visual effects."
         ]
       }
     }

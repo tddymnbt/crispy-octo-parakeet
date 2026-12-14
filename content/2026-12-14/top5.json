@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "score": 98,
+      "reason": "Brings high-speed, local text-to-song generation to consumer hardware using a looped 2B language model, DiT, and audio decoder.",
+      "why_interesting_today": "It demonstrates real-time local audio streaming faster than playback speed across MLX, PyTorch/vLLM, and C++ backends.",
+      "why_developers_should_care": "Developers get an open, locally run generative music pipeline that avoids cloud-only APIs and integrates smoothly into modern ML stacks.",
+      "momentum": "Extremely high star (458) and fork (40) growth right out of the gate.",
+      "novelty": "High novelty in combining a looped language model with diffusion transformers for real-time local song synthesis."
+    },
+    {
+      "rank": 2,
+      "name": "erkamyaman/sleepytoken",
+      "score": 93,
+      "reason": "An innovative CLI tool written in Rust that automatically spends leftover AI tokens overnight to turn your note ideas into functioning code projects.",
+      "why_interesting_today": "Addresses developer token waste while introducing an automated 'overnight factory' paradigm for coding agents.",
+      "why_developers_should_care": "Allows developers to maximize their subscription limits and wake up to newly bootstrapped projects built by Claude Code, Codex, or Gemini CLI.",
+      "momentum": "Strong early developer interest and high engagement in the AI coding agent community.",
+      "novelty": "Very high novelty; bridges the gap between idle API capacity and asynchronous background software development."
+    },
+    {
+      "rank": 3,
+      "name": "warpdotdev/open-factory-spec",
+      "score": 90,
+      "reason": "An open, declarative specification for building standardized 'software factories' powered by agentic AI.",
+      "why_interesting_today": "Provides a missing interoperability layer for teams orchestrating multi-agent software engineering workflows.",
+      "why_developers_should_care": "Helps engineering organizations move away from ad-hoc agent scripts toward a clean, repeatable 'factories-as-code' methodology.",
+      "momentum": "Rapidly gaining attention as a foundational spec for the emerging coding-agent ecosystem.",
+      "novelty": "Brings the infrastructure-as-code philosophy directly into the era of AI-driven software development."
+    },
+    {
+      "rank": 4,
+      "name": "philschmidd/veyra-wallet",
+      "score": 88,
+      "reason": "A cutting-edge cryptocurrency wallet prototype built with post-quantum ML-DSA-65 signatures and AES-256 encryption.",
+      "why_interesting_today": "Highlights practical implementations of post-quantum cryptography in decentralized apps ahead of standard industry migrations.",
+      "why_developers_should_care": "Serves as a clean architectural blueprint for securing modern applications against future quantum computing threats.",
+      "momentum": "Solid initial traction for a security-focused prototype repository.",
+      "novelty": "Brings lattice-based post-quantum signatures (ML-DSA-65) into an approachable client-side wallet architecture."
+    },
+    {
+      "rank": 5,
+      "name": "maobao-ai/banana3-25d-parallax",
+      "score": 85,
+      "reason": "Turns any flat image into a 60fps 2.5D parallax video using native RGBA layer decomposition and zero AI morphing artifacts.",
+      "why_interesting_today": "Combines deterministic computer vision techniques (OpenCV, FFmpeg) with AI layer decomposition for high-performance visual effects.",
+      "why_developers_should_care": "Offers a lightweight, agent-compatible skill for transforming static images into cinematic reels without heavy generative video models.",
+      "momentum": "Strong community interest and fork growth as an automated AI agent skill.",
+      "novelty": "Clever blend of traditional depth-parallax rendering with native RGBA layer extraction."
+    }
+  ]
+}
