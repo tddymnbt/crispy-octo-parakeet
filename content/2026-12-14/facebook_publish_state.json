@@ -17,8 +17,8 @@
       "caption": "Tired of stateless AI assistants that forget everything the moment you close your laptop? \n\nMeet Hermes Agent by Nous Research—an open-source, self-improving AI agent featuring a closed learning loop, multi-platform messaging, and serverless sandbox persistence. \n\nMost AI tools are trapped in local loops with zero long-term memory or remote capabilities. Hermes Agent changes the game by letting you deploy a robust, autonomous agent that creates, refines, and stores new skills from actual experience. \n\nTop features built for developers and AI engineers:\n- Closed-Loop Self-Improvement: Autonomous skill creation and refinement compliant with the agentskills.io standard.\n- Multi-Platform Gateway: Connect via Telegram, Discord, Slack, WhatsApp, Signal, or CLI from a single process, complete with voice memo transcription.\n- 6 Terminal Backends: Run on local, Docker, SSH, Modal, Daytona, or Vercel Sandbox for zero-idle-cost serverless persistence.\n- Flexible Model Routing: Seamlessly switch between Nous Portal, OpenRouter, OpenAI, and custom endpoints without changing a single line of code.\n\nWhether you want an autonomous background agent running on a cloud VPS to handle scheduled daily reports and repo maintenance, or an AI coding assistant you can chat with directly on Telegram while it spawns parallel subagents, Hermes Agent eliminates proprietary cloud lock-in.\n\nCheck it out on GitHub and start building:\nhttps://github.com/NousResearch/hermes-agent\n\nDrop a comment below: What platform would you deploy your first autonomous agent on?\n\n#ArtificialIntelligence #MachineLearning #OpenSource #SoftwareEngineering #DeveloperTools #LLM #DevOps",
       "image_file": "2_NousResearch_hermes-agent.png",
       "photo_id": "122138316435476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122138343381476221",
+      "published_at": "2026-12-14T11:00:41.165763+08:00"
     },
     {
       "rank": 3,
