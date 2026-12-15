@@ -35,8 +35,8 @@
       "caption": "Is your Web3 stack ready for the quantum era? 🔐 Quantum computing is coming for traditional cryptography, but most dApps aren't prepared for the migration yet. \n\nEnter Veyra Wallet: a local cryptocurrency wallet simulator that demonstrates how decentralized applications can integrate post-quantum cryptography to secure transactions against future threats, utilizing ML-DSA-65 signatures and AES-256 encryption within a self-contained web app.\n\nWhether you are a frontend dev, smart contract engineer, or security architect, this repo gives you a practical blueprint for migrating traditional wallet architectures to quantum-resistant standards without complex backend infrastructure.\n\n🚀 Key Features:\n• Post-Quantum Security: Transaction signing and receipt verification powered by the ML-DSA-65 algorithm via noble post-quantum.\n• Secure Local Vault: AES-256 encryption for locking, backing up, and restoring wallet snapshots.\n• Modern Stack: Fully responsive React and TypeScript frontend built with Vite, bundling into a single portable offline-ready HTML file.\n• Production-Ready Testing: Comprehensive automated testing suite featuring unit tests and Playwright-driven E2E browser tests.\n\n👉 Explore the code and start future-proofing your apps:\nhttps://github.com/philschmidd/veyra-wallet\n\n💡 How are you preparing your web apps for post-quantum cryptography? Drop a comment below and let us know!\n\n#PostQuantum #Web3 #React #TypeScript #CyberSecurity #Crypto #SoftwareEngineering #OpenSource",
       "image_file": "4_philschmidd_veyra-wallet.png",
       "photo_id": "122138588505476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122138673729476221",
+      "published_at": "2026-12-15T19:00:41.460585+08:00"
     },
     {
       "rank": 5,
