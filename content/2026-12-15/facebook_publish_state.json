@@ -44,8 +44,8 @@
       "caption": "Tired of AI-generated videos with weird warping, morphing artifacts, and distortion? \n\nTurn any flat image into a 60fps 2.5D parallax video using native RGBA layer decomposition and zero AI morphing artifacts.\n\nmaobao-ai/banana3-25d-parallax solves the common visual glitch problem in AI animations by combining AI-powered native RGBA layer decomposition with deterministic computer vision and 3D camera projection. Instead of relying on unstable end-to-end black-box video models, it cleanly decouples expensive AI generation from deterministic rendering to give you full pixel-level control.\n\nKey features include:\n- Intelligent dynamic depth decomposition: Breaks flat images into 3 to 6 true transparent RGBA layers with automated background completion, bypassing the need for green screen masking.\n- Rate-limited batch concurrency control: Calls the Nano Banana 3 image generator in batches of up to 3 parallel requests to prevent API throttling and rate-limit blocks.\n- Custom 3D perspective projection renderer: Powered by OpenCV and FFmpeg to output silky-smooth 60fps H.264 MP4 videos with low, medium, and high stereoscopic presets.\n- Comprehensive automated audit trails: Includes structured prompt markdown files, JSON configurations, layer composite QA validation images, and timestamped directory management.\n\nIdeal for AI engineers, creative technologists, and Python developers automating e-commerce product shots, dynamic marketing banners, or building AI agent workflows.\n\nCheck out the repository here:\nhttps://github.com/maobao-ai/banana3-25d-parallax\n\nDrop a star, clone the repo, and let us know what kind of cinematic visual pipelines you are building in the comments below!\n\n#Python #ArtificialIntelligence #ComputerVision #OpenCV #MachineLearning #SoftwareEngineering #DeveloperCommunity",
       "image_file": "5_maobao-ai_banana3-25d-parallax.png",
       "photo_id": "122138588547476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122138717397476221",
+      "published_at": "2026-12-15T23:00:43.936532+08:00"
     }
   ]
 }
