@@ -26,8 +26,8 @@
       "caption": "Tired of the chaos of managing multi-agent AI development? \n\nBring Git-like rigor to multi-agent workflows by defining your software factory declaratively as code using YAML and Markdown.\n\nRight now, teams are scattering prompts, custom harness configs, and agent roles across localized developer machines. The Open Factory Spec solves this by introducing a declarative, version-controlled standard for software factories. You can define your entire agentic orchestration layer—including workers, triggers, environments, and evaluation loops—in a single structured repository.\n\nKey features you will love:\n🤖 Declarative Blueprints: Combine structured workflows with agent judgment through natural-language transitions and human-in-the-loop gates.\n🔒 Isolated execution environments: Secure runners handle compute resources and setup commands across Linux, macOS, or Windows.\n📊 Built-in evaluation loops: Use LLM-as-a-judge scorers and historical benchmark replay suites to measure and prevent quality regressions.\n🧩 Modular architecture: Cleanly separates foreman orchestrators, specialist workers, reusable skills, automations, and cloud identity integrations.\n\nStop reinventing ad-hoc orchestration scripts for coding agents. Treat your software factory as infrastructure-as-code to version control workflows, branch and test prompt adjustments, and systematically measure performance before going to production.\n\nCheck it out on GitHub:\nhttps://github.com/warpdotdev/open-factory-spec\n\nHow are you currently orchestrating your multi-agent workflows? Drop a comment below and let's discuss, and be sure to star the repo to support open-source AI infrastructure!\n\n#ArtificialIntelligence #SoftwareEngineering #MultiAgent #DeveloperTools #OpenSource #GitOps #AIInfrastructure",
       "image_file": "3_warpdotdev_open-factory-spec.png",
       "photo_id": "122138588463476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122138640255476221",
+      "published_at": "2026-12-15T15:00:38.734336+08:00"
     },
     {
       "rank": 4,
