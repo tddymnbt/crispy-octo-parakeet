@@ -26,8 +26,8 @@
       "caption": "Want to bridge the gap between quantitative trading and multi-agent AI orchestration? \n\nMeet awesome-chatgpt-trading, currently trending at Rank 3, which combines a complete quant trading curriculum with a ready-to-run multi-agent AI trading desk.\n\nThe Problem: \nMost developers struggle to move from algorithmic trading theory to practical AI agent execution. Building safe pipelines that combine real-time market analysis, automated backtesting, and strict risk controls is notoriously complex.\n\nKey Features:\n* Dual-path architecture featuring 44 strategies, 13 runnable Python backtests, and a live AI trading desk.\n* Rigorous multi-agent decision pipeline where specialized agents debate bullish and bearish theses before an automated judge issues a final verdict.\n* Safe execution boundaries with hard-coded risk rules inspired by Jane Street, ensuring AI agents can only cut or restrict positions, with live trading disabled by default.\n* Comprehensive developer tooling with ChatGPT and Codex integrations, markdown learning maps, and interactive 3D math visualizations.\n\nWhether you are a software developer, AI engineer, or quant enthusiast, this repository provides a production-ready blueprint for orchestrating multiple AI agents to perform stateful analytics against real-world APIs like Alpaca.\n\nCheck it out on GitHub:\nhttps://github.com/51bodila/awesome-chatgpt-trading\n\nWhat multi-agent framework are you using for your current financial pipelines? Drop your thoughts below and star the repo if you plan to test it out!\n\n#AI #MachineLearning #QuantTrading #Python #OpenSource #SoftwareEngineering #ArtificialIntelligence",
       "image_file": "3_51bodila_awesome-chatgpt-trading.png",
       "photo_id": "122139008331476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122139060627476221",
+      "published_at": "2026-12-17T15:00:37.688841+08:00"
     },
     {
       "rank": 4,
