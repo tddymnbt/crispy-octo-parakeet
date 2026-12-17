@@ -44,8 +44,8 @@
       "caption": "Tired of location-based blocks and privacy leaks during cross-region testing? Meet Opusetta, a sophisticated LSPosed module built to give you complete control over your Android environment 🚀\n\nOpusetta acts as an advanced device environment and region guard. It intercepts and modifies system-level signals within targeted app sandboxes—including SIM carrier baselines, time zones, locales, GPS coordinates with micro-drift, build properties, and Wi-Fi data—protecting your privacy and bypassing strict client restrictions.\n\nKey architectural highlights:\n⚡ Built on modern libxposed API 102 with zero-lock-in memory snapshots for real-time config updates without main-thread I/O blocking.\n🛡️ Pre-Launch Guard that validates system baselines, restricted regions, and proxy states at the earliest stage of cold startup to stop accidental data leaks.\n🎨 Dual UI engine supporting Miuix and Material 3 Expressive, complete with HCT dynamic color extraction.\n🗺️ Multi-source network environment diagnostics, local IP detection, and map-based point selection with automatic coordinate correction.\n\nWhether you are testing location-sensitive apps across different simulated regions or researching modern hook architecture and API 102 standards, Opusetta is an essential addition to your developer toolkit.\n\nCheck out the repository and explore the source code here:\nhttps://github.com/ShintoKosei/Opusetta\n\nDrop a star if you find it useful, and let us know in the comments how you plan to use it in your testing workflow! 👇\n\n#AndroidDev #OpenSource #LSPosed #Privacy #JetpackCompose #SoftwareEngineering #SecurityResearch",
       "image_file": "5_ShintoKosei_Opusetta.png",
       "photo_id": "122139008415476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122139136155476221",
+      "published_at": "2026-12-17T23:00:44.508382+08:00"
     }
   ]
 }
