@@ -2,53 +2,53 @@
   "top_repositories": [
     {
       "rank": 1,
-      "name": "walidboulanouar/freefall",
-      "score": 98,
-      "reason": "Rapidly gaining traction as a top-tier open-source desktop and voice agent alternative to proprietary tooling, combining screen and voice capabilities seamlessly across operating systems.",
-      "why_interesting_today": "It addresses the massive developer interest in local-first, multi-model AI agents capable of computer use without relying on closed corporate APIs.",
-      "why_developers_should_care": "Developers get an extensible, open-source framework for building desktop automation agents that integrate with Claude, Gemini, and local models.",
-      "momentum": "Explosive growth with over 7,500 new stars and 1,290+ forks within days of release.",
-      "novelty": "High novelty in bridging voice control and screen context natively into an open desktop agent loop."
+      "name": "mattpocock/skills",
+      "score": 96,
+      "reason": "Exceptional star momentum and immediate developer utility with practical configuration files and agent patterns straight from real-world engineering workflows.",
+      "why_interesting_today": "As AI coding agents and custom instructions become standard parts of everyday development, curating and sharing robust configuration 'skills' has become one of the fastest-growing trends.",
+      "why_developers_should_care": "It gives you direct, battle-tested templates to optimize your local AI assistant workflows, reducing boilerplate setup time and standardizing best practices.",
+      "momentum": "Extremely high daily star growth (2,229 stars added) and strong fork velocity indicating rapid real-world adoption.",
+      "novelty": "High relevance to modern developer tooling by turning implicit agent knowledge into explicit, shareable workspace assets."
     },
     {
       "rank": 2,
-      "name": "azakhary/humanoit",
-      "score": 91,
-      "reason": "A specialized and highly functional open-source 3D character editor targeting body sculpting, grooming, and clothing workflows.",
-      "why_interesting_today": "Fills a major gap in the open-source 3D asset pipeline, giving indie developers and creators programmatic control over 3D characters without expensive proprietary suites.",
-      "why_developers_should_care": "Essential for game developers, AR/VR engineers, and technical artists looking for modular web or desktop-based 3D generation tools.",
-      "momentum": "Strong early traction and active commits showing dedication from maintainers.",
-      "novelty": "Brings sophisticated strand-based hair grooming and face sculpting into an open-source architecture."
+      "name": "anthropics/skills",
+      "score": 94,
+      "reason": "An official repository from Anthropic providing core Agent Skills that capture immense attention and drive the ecosystem forward.",
+      "why_interesting_today": "Formalizing agent capabilities through standardized repositories is defining how developers integrate structured intelligence into workflows.",
+      "why_developers_should_care": "Understanding and utilizing official agent skills ensures compatibility, better performance, and adherence to top-tier design patterns for AI-driven development.",
+      "momentum": "Outstanding momentum with over 800 star growth in a single day and steady fork creation.",
+      "novelty": "High novelty as foundational tooling for the emerging era of structured, modular AI agent capabilities."
     },
     {
       "rank": 3,
-      "name": "cayden970207/nb3-pixel-character-craft",
-      "score": 89,
-      "reason": "An innovative open-source agent skill tailored specifically for generating true-pixel 2D game character sprites with proper isometric and top-down rigging.",
-      "why_interesting_today": "Demonstrates the power of combining AI agent capabilities with domain-specific gamedev constraints like lossless grid extractors and auto-mirroring.",
-      "why_developers_should_care": "Indie game developers can drastically speed up asset pipelines by leveraging specialized agent skills instead of manually crafting sprite sheets.",
-      "momentum": "Steady organic adoption and strong interest from the indie gamedev community.",
-      "novelty": "A brilliant intersection of AI agent skills and practical 2D game asset generation workflows."
+      "name": "jonathanmuller/NoModem",
+      "score": 90,
+      "reason": "A brilliant low-level systems engineering project that implements software-defined LTE on inexpensive commodity hardware ($5 ESP32-S3) without a modem chip or SIM card.",
+      "why_interesting_today": "Pushes the boundaries of software-defined radio and embedded systems ingenuity by turning standard Wi-Fi hardware into a functional cellular tool.",
+      "why_developers_should_care": "Offers fascinating technical insights into network stacks, hardware radio manipulation, and cost-effective embedded communications.",
+      "momentum": "Solid organic growth and high technical fascination among systems programmers.",
+      "novelty": "Exceptional technical novelty; repurposing standard Wi-Fi chips for software-defined LTE is rarely seen in open source."
     },
     {
       "rank": 4,
-      "name": "saadkamal/opensky",
-      "score": 86,
-      "reason": "A versatile open-source desktop control alternative supporting both cloud models and local privacy-first execution via Ollama and Whisper.",
-      "why_interesting_today": "Captures the urgent developer need for offline-capable voice and text desktop assistants.",
-      "why_developers_should_care": "Allows custom automation pipelines on Windows, macOS, and Linux without leaking sensitive workflow data to external services.",
-      "momentum": "Rapid star growth (~2,000 stars recently) indicating strong market fit.",
-      "novelty": "Provides cross-platform support with deep local execution options including specialized window manager hooks."
+      "name": "web-casa/divemakeup",
+      "score": 88,
+      "reason": "A lightweight Go alternative to OpenAI Skydive that provides real-time voice, click-through screen annotation, and multi-model BYOK support for desktop automation.",
+      "why_interesting_today": "Brings complex computer-use and multimodal AI desktop agents into a compact, self-hosted, cross-platform utility package.",
+      "why_developers_should_care": "Allows developers to experiment with advanced desktop agent workflows and real-time vision/voice assistants without being locked into a single proprietary ecosystem.",
+      "momentum": "Rapidly gaining traction as an open-source alternative for local AI desktop control.",
+      "novelty": "High novelty in combining computer-use automation with a lightweight, multi-provider BYOK architecture."
     },
     {
       "rank": 5,
-      "name": "nexu-io/opentv",
-      "score": 84,
-      "reason": "An open-source alternative for short drama and motion comic generation workflows designed to integrate directly with modern coding agents.",
-      "why_interesting_today": "Taps into the booming automated content creation ecosystem by offering 1-click remixable templates for short-form video formats.",
-      "why_developers_should_care": "Provides local-first, low-cost video generation workflows adaptable by coding agents like Claude Code and DeepSeek.",
-      "momentum": "Healthy initial traction with solid fork counts pointing to immediate practical usage.",
-      "novelty": "Uniquely targets short-form viral video production pipelines with agent-driven automation scripts."
+      "name": "TiElixir/blender-anything",
+      "score": 86,
+      "reason": "A clever agent skill that bridges physical reality and 3D modeling by taking real-world phone footage and reconstructing it accurately inside Blender at real size.",
+      "why_interesting_today": "Combines spatial computing, camera tracking, and AI agent workflows into a seamless utility for 3D designers and developers.",
+      "why_developers_should_care": "Drastically simplifies the tedious process of real-world asset measurement and scene reconstruction for 3D artists and game developers.",
+      "momentum": "Strong interest and early adoption within the creator and agent-skill developer communities.",
+      "novelty": "Very high novelty for automating physical-to-digital 3D asset integration via conversational agent skills."
     }
   ]
 }
