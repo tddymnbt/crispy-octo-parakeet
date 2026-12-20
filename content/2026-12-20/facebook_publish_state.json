@@ -26,8 +26,8 @@
       "caption": "Who needs an expensive cellular module when you have a $5 microcontroller? 🤯\n\nMeet NoModem: the open-source project that turns an ordinary ESP32-S3 into a fully functional 4G LTE software-defined cellular device—no dedicated modem chip or physical SIM card required! \n\nBuilding low-cost IoT devices has always meant dealing with the high cost of cellular hardware. NoModem solves this by repurposing commodity Wi-Fi and Bluetooth radio peripherals to ingest and output raw I/O radio samples at high rates. It runs custom LTE signal processing right on resource-constrained silicon, bridging the gap between raw RF and standard TCP/IP networking.\n\n🔥 Key Features:\n• Raw I/O Radio Manipulation: Bypasses the fixed Wi-Fi modem to directly transmit and receive LTE radio waves.\n• Complete Embedded Cellular Stack: Implements the physical layer, MAC, RLC, NAS, RRC, and Milenage security handling.\n• Software-Based SoftSIM: Uses profile-based SIM integration instead of a physical hardware SIM card.\n• Self-Calibrating Crystal Drift Correction: Dynamically measures and adjusts for hardware clock inaccuracies against live tower signals.\n\nWhether you want to prototype ultra-low-cost cellular IoT sensor nodes or build custom RF monitoring tools, this is an extraordinary reference architecture for hard real-time signal processing and bare-metal networking.\n\nCheck out the code, drop a star, and start hacking your RF stack today:\nhttps://github.com/jonathanmuller/NoModem\n\n👉 Clone the repo and share your thoughts in the comments below! What are you planning to build with this?\n\n#EmbeddedSystems #IoT #SoftwareDefinedRadio #ESP32 #OpenSource #Firmware #TechInnovation",
       "image_file": "3_jonathanmuller_NoModem.png",
       "photo_id": "122139657465476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122139726747476221",
+      "published_at": "2026-12-20T15:00:38.938044+08:00"
     },
     {
       "rank": 4,
