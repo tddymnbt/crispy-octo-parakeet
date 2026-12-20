@@ -35,8 +35,8 @@
       "caption": "Tired of bloated Electron apps and platform-locked desktop AI agents? Meet Dive Makeup, a lightning-fast, open-source, Go-powered alternative to OpenAI Skydive built for macOS, Windows, and Linux! 🚀\n\nDive Makeup delivers real-time voice guidance, visual desktop tutoring, and multi-model AI computer use with complete data privacy and bring-your-own-keys (BYOK) support. \n\nHere is what makes it a game-changer for systems developers and AI engineers:\n\n⚡ Tiny 30 MB RSS Footprint: Written in 100% Go with a lightweight MyGo Native GPU renderer—say goodbye to heavy WebView dependencies.\n🧠 4-Tier Model Studio Routing: Seamlessly route models for decision, grounding, planning, and voice across Ollama, LM Studio, and managed llama-server backends.\n🔒 Enterprise-Grade Desktop Security: Features an M1 Read-Only security default, out-of-process isolation, explicit opt-ins, and an S01 to S32 security matrix designed for safe automation.\n🔄 MCP 2.0 & LIFO ActionJournal: Built-in Model Context Protocol interoperability featuring an observe-first guard, preemptive stops, and a foolproof undo mechanism backed by SQLite WAL VFS.\n\nWhether you want to build custom local AI coding assistants that run entirely offline or automate multi-step workflows with strict human-in-the-loop safety boundaries, Dive Makeup gives you full, auditable control over your desktop environment.\n\nCheck out the repo, drop a star, and start building your own self-hosted AI companion today:\nhttps://github.com/web-casa/divemakeup\n\nWhat local model are you pairing with your desktop agent first? Let us know in the comments! 👇\n\n#OpenSource #ArtificialIntelligence #GoLang #DeveloperTools #DesktopAutomation #MachineLearning #LocalLLM #Ollama",
       "image_file": "4_web-casa_divemakeup.png",
       "photo_id": "122139657507476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122139759519476221",
+      "published_at": "2026-12-20T19:00:50.970903+08:00"
     },
     {
       "rank": 5,
