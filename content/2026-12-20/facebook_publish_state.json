@@ -44,8 +44,8 @@
       "caption": "Bridge physical reality and 3D design by turning real-world phone footage into accurately scaled 3D environments in Blender using AI agent workflows. 📱✨\n\nManual 3D environment reconstruction and tedious photogrammetry pipelines are officially slowing us down. If you are a 3D designer, virtual production artist, or spatial computing developer, building digital twins or game sets from scratch takes hours of painstaking work. \n\nEnter Blender-Anything. This repository acts as a powerful AI agent skill that takes standard phone footage, computes camera paths, measures physical dimensions relative to known objects, reconstructs geometry at real-world scale, and matches scene lighting automatically. 📐\n\nTop features include:\n* Automated camera solving and scene reconstruction that maps phone trajectories and surface geometry.\n* Real-world metric scaling derived from reference objects like floor tiles, bricks, or doors, with optional multi-source validation via LiDAR or robot vacuum floor plans.\n* Automated exposure fitting, lens glow calculation, and color correction to match the original environmental atmosphere.\n* Seamless integration as a Claude Code plugin or a standalone Python script suite for agent-driven workflows.\n\nWhether you are rapidly prototyping virtual sets for architectural visualization or feeding spatial reconstruction into AI agent pipelines for robotics simulation, this tool radically accelerates your workflow. 🤖\n\nCheck out the repo and start building smarter:\nhttps://github.com/TiElixir/blender-anything\n\nWhat will you reconstruct first? Drop your ideas in the comments below, and don't forget to like and share this with your fellow devs and 3D artists! 👇\n\n#Blender #AI #SpatialComputing #Python #OpenSource #3DModeling #GameDev #TechCommunity",
       "image_file": "5_TiElixir_blender-anything.png",
       "photo_id": "122139657549476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122139801477476221",
+      "published_at": "2026-12-20T23:00:41.739692+08:00"
     }
   ]
 }
