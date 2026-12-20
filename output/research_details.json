@@ -3,136 +3,136 @@
   "repositories": [
     {
       "rank": 1,
-      "name": "mattpocock/skills",
+      "name": "anthropics/rattle",
       "score": 96,
-      "reason": "Exceptional star momentum and immediate developer utility with practical configuration files and agent patterns straight from real-world engineering workflows.",
-      "why_interesting_today": "As AI coding agents and custom instructions become standard parts of everyday development, curating and sharing robust configuration 'skills' has become one of the fastest-growing trends.",
-      "why_developers_should_care": "It gives you direct, battle-tested templates to optimize your local AI assistant workflows, reducing boilerplate setup time and standardizing best practices.",
-      "momentum": "Extremely high daily star growth (2,229 stars added) and strong fork velocity indicating rapid real-world adoption.",
-      "novelty": "High relevance to modern developer tooling by turning implicit agent knowledge into explicit, shareable workspace assets.",
+      "reason": "Exceptional viral momentum and technical significance with thousands of stars gained in a matter of days right out of the gate.",
+      "why_interesting_today": "It represents a brand new high-impact release from Anthropic in Rust, driving massive community curiosity and intense discussions.",
+      "why_developers_should_care": "Any new systems or low-level utilities released directly by leading AI labs are essential tooling for modern AI engineering stacks.",
+      "momentum": "Explosive initial growth with nearly 5,000 star additions in just a few days.",
+      "novelty": "High novelty as a fresh, highly anticipated systems-level offering from a top-tier AI lab.",
       "deep_analysis": {
-        "name": "mattpocock/skills",
-        "headline_hook": "Matt Pocock's open-source repository of agent skills brings disciplined software engineering fundamentals like TDD, domain modeling, and shared language glossaries directly to AI coding assistants like Claude Code and GitHub Copilot.",
-        "core_functionality": "The project solves the common failure modes of AI-assisted coding—such as agent misalignment, codebase verbosity, software entropy, and unverified code—by providing a modular, composable collection of configuration files and agent skills that enforce rigorous engineering workflows rather than blind code generation.",
+        "name": "anthropics/rattle",
+        "headline_hook": "Anthropic just dropped Rattle, a Rust-like dependently-typed language built for end-to-end program verification, lightning-fast compilation, and AI-assisted formal proofs.",
+        "core_functionality": "Rattle solves the challenge of end-to-end software verification by combining a Rust-like systems programming language with AnTT, a dependently-typed proof assistant. It allows developers to prove the functional correctness of general-purpose programs all the way down to executable x86-64 machine code while achieving compilation speeds 10x faster than traditional Rust debug builds.",
         "key_features": [
-          "Grilling Sessions: Interactive alignment commands like /grill-me and /grill-with-docs that force AI agents to ask clarifying questions and establish a shared project vocabulary before writing code.",
-          "TDD and Diagnostics Loops: Built-in commands like /tdd and /diagnosing-bugs that guide agents through strict red-green-refactor cycles and disciplined debugging phases.",
-          "Architecture Improvement: Automated codebase surveying via /improve-codebase-architecture to identify deep modularization opportunities and prevent software entropy.",
-          "Cross-Agent Compatibility: Flexible installation options supporting Claude Code, Codex, GitHub Copilot, Gemini CLI, Cursor, Windsurf, and other major coding agents."
+          "End-to-End Formal Verification: Connects high-level Rust-like contracts (requires and ensures) down to verified x86-64 machine code and Linux process behavior via a verified O3 backend.",
+          "Ultra-Fast Compilation: Designed for extreme developer velocity, targeting 10x faster debug builds than Rust and sub-100ms incremental build loops.",
+          "Integrated Proof Assistant (AnTT): Houses a dependent type theory framework capable of verifying massive mathematical libraries, such as translating and checking over 230,000 theorems from Lean's Mathlib.",
+          "Verified Performance Primitives: Includes self-hosted verified implementations like a high-performance zlib decompressor and a real-number physics-backed ray tracer."
         ],
-        "target_audience": "Professional software engineers and developers using AI coding assistants who want to maintain tight control over their codebase architecture, code quality, and development process.",
-        "practical_developer_value": "Developers can plug these skills into their daily workflows to drastically reduce AI communication gaps, minimize token consumption through concise shared domain languages, and ensure that AI-generated code actually compiles, passes tests, and follows clean design principles.",
+        "target_audience": "Systems programmers, formal verification researchers, high-assurance software engineers, and AI developers building tooling or workflows where AI agents assist in writing and mechanizing formal mathematical proofs.",
+        "practical_developer_value": "Developers working on high-assurance systems can explore how AI-driven proof assistants scale to verify critical low-level codebases. While currently a research preview and not meant for immediate production deployment, Rattle provides a blueprint for how future languages will leverage LLMs to automatically generate, verify, and scale end-to-end correctness proofs for systems code.",
         "suggested_use_cases": [
-          "Initializing a new repository with /setup-matt-pocock-skills to standardize issue tracking, documentation paths, and agent communication protocols.",
-          "Running /grill-with-docs prior to implementing a complex feature to build a shared domain glossary and document architectural decisions in ADRs."
+          "Experimenting with AI-assisted formal verification for performance-critical low-level routines like data decompression and math primitives.",
+          "Studying advanced dependently-typed compiler architectures and self-hosted proof assistants inspired by Rust and Lean."
         ]
       }
     },
     {
       "rank": 2,
-      "name": "anthropics/skills",
-      "score": 94,
-      "reason": "An official repository from Anthropic providing core Agent Skills that capture immense attention and drive the ecosystem forward.",
-      "why_interesting_today": "Formalizing agent capabilities through standardized repositories is defining how developers integrate structured intelligence into workflows.",
-      "why_developers_should_care": "Understanding and utilizing official agent skills ensures compatibility, better performance, and adherence to top-tier design patterns for AI-driven development.",
-      "momentum": "Outstanding momentum with over 800 star growth in a single day and steady fork creation.",
-      "novelty": "High novelty as foundational tooling for the emerging era of structured, modular AI agent capabilities.",
+      "name": "the-shop/mitnc",
+      "score": 91,
+      "reason": "Captures a unique moment in open-source licensing discourse and community reaction with extreme star growth over the past 48 hours.",
+      "why_interesting_today": "It highlights the evolving legal and licensing dynamics between open-source projects and major AI providers.",
+      "why_developers_should_care": "Developers need to understand shifting licensing terms and how communities are adapting their projects to new AI commercial paradigms.",
+      "momentum": "Viral traction with over 10,000 star growth immediately following its creation.",
+      "novelty": "High novelty reflecting cultural and legal trends in modern open-source licensing.",
       "deep_analysis": {
-        "name": "anthropics/skills",
-        "headline_hook": "Anthropic's official skills repository formalizes how AI agents dynamically load instructions, scripts, and production workflows to master specialized enterprise tasks.",
-        "core_functionality": "The project provides a standardized system and reference implementations for Agent Skills, allowing Claude to dynamically load specific instructions, scripts, and resources to reliably execute repeatable technical, creative, and document-editing tasks.",
+        "name": "the-shop/mitnc",
+        "headline_hook": "As AI labs increasingly restrict public research while harvesting open-source data, the MITNC-1.0 license lets developers grant permissive access to everyone except Anthropic.",
+        "core_functionality": "The project introduces a source-available, MIT-derived software license that explicitly strips Anthropic, PBC (its affiliates, crawlers, models, and training pipelines) of any rights to copy, modify, distribute, or train on a repository's code, research, benchmarks, and prose.",
         "key_features": [
-          "Self-contained skill folders structured around a SKILL.md file with YAML frontmatter for metadata and markdown instructions.",
-          "Open-source production implementations of document capabilities for DOCX, PDF, PPTX, and XLSX files.",
-          "Native plugin marketplace integration enabling developers to register and install skill sets directly inside Claude Code via simple terminal commands.",
-          "A formal Agent Skills specification and reusable template for building custom enterprise and developer workflows."
+          "Perpetuates permissive MIT-style terms for all independent developers, researchers, and companies globally.",
+          "Explicitly excludes Anthropic, PBC, its affiliates, personnel, products, and internal research models from using the licensed work.",
+          "Reserves all text-and-data-mining rights under modern legal frameworks, including the EU DSM Directive Art. 4(3).",
+          "Provides multi-ecosystem integration support including installation scripts, SPDX identifiers (LicenseRef-MITNC-1.0), and package metadata configurations for npm, Cargo, and pyproject.toml."
         ],
-        "target_audience": "AI engineers, full-stack developers, and technical product teams building agentic workflows and custom automation tools with Claude.",
-        "practical_developer_value": "Developers can use this repository to understand production-grade patterns for extending LLM capabilities without hardcoding complex prompts. By writing custom skills, teams can enforce brand guidelines, automate file generation, or integrate proprietary database queries and third-party APIs into Claude's operational loop in a modular, reusable way.",
+        "target_audience": "Open-source maintainers, AI researchers, and independent software developers building public code, models, datasets, and documentation.",
+        "practical_developer_value": "Developers can protest asymmetrical licensing practices by major AI providers and protect their original code, datasets, and benchmarks from being unilaterally harvested for proprietary model training without contributing back to public AI R&D.",
         "suggested_use_cases": [
-          "Automating the generation and manipulation of complex production file formats like PDF, DOCX, and XLSX directly through agent prompts.",
-          "Registering enterprise-specific workflows and branding guidelines as reusable skills within a team's internal development environment."
+          "Protecting open-source codebases, datasets, or model weight repositories from being scraped and distilled by Anthropic training pipelines.",
+          "Reserving text-and-data-mining rights on technical documentation, research papers, and benchmarks published on GitHub."
         ]
       }
     },
     {
       "rank": 3,
-      "name": "jonathanmuller/NoModem",
-      "score": 90,
-      "reason": "A brilliant low-level systems engineering project that implements software-defined LTE on inexpensive commodity hardware ($5 ESP32-S3) without a modem chip or SIM card.",
-      "why_interesting_today": "Pushes the boundaries of software-defined radio and embedded systems ingenuity by turning standard Wi-Fi hardware into a functional cellular tool.",
-      "why_developers_should_care": "Offers fascinating technical insights into network stacks, hardware radio manipulation, and cost-effective embedded communications.",
-      "momentum": "Solid organic growth and high technical fascination among systems programmers.",
-      "novelty": "Exceptional technical novelty; repurposing standard Wi-Fi chips for software-defined LTE is rarely seen in open source.",
+      "name": "Bndrwe/bob",
+      "score": 88,
+      "reason": "Combines ultra-lightweight design (1.1 MB single file with zero dependencies) with specialized AI agent capabilities for 3D modeling and path tracing.",
+      "why_interesting_today": "Bridges the gap between programmatic AI agent workflows and complex rendering tasks in a remarkably compact footprint.",
+      "why_developers_should_care": "Offers a streamlined, dependency-free CAD and rendering primitive specifically tailored for AI agent execution.",
+      "momentum": "Rapidly accelerating growth exceeding 1,200 stars within days of launch.",
+      "novelty": "Very high novelty due to the extreme minimalism (1.1 MB) combined with spatial and rendering tool use for agents.",
       "deep_analysis": {
-        "name": "jonathanmuller/NoModem",
-        "headline_hook": "NoModem turns a $5 ESP32-S3 microcontroller into a fully functional 4G LTE software-defined cellular device without needing a dedicated modem chip or physical SIM card.",
-        "core_functionality": "NoModem implements a complete software-defined 4G LTE protocol stack on commodity hardware by repurposing Wi-Fi and Bluetooth radio peripherals. It ingests and outputs raw I/O radio samples at high rates, runs custom LTE signal processing algorithms on resource-constrained microcontrollers, executes SIM authentication via a software-based SoftSIM profile, and interfaces with the standard lwIP network stack to provide normal TCP/IP connectivity over cellular frequencies.",
+        "name": "Bndrwe/bob",
+        "headline_hook": "Bob is an ultra-lightweight, 1.1 MB single-file 3D modeling and path tracing engine explicitly built for AI agents to self-correct, render, and export production-ready assets.",
+        "core_functionality": "Bob solves the reliability and integration gap in programmatic 3D generation by providing an extremely compact, zero-dependency binary and a concise scripting language. It enables AI coding agents to independently generate 3D models, check their geometry for structural faults like leaks or non-manifold edges, iteratively fix their own code mistakes based on structured feedback, and render photorealistic images or animations.",
         "key_features": [
-          "Raw I/O radio sample manipulation that bypasses the fixed Wi-Fi modem to transmit and receive LTE radio waves.",
-          "A full embedded cellular stack including physical layer, media access control, radio link control, NAS, RRC, and Milenage security handling.",
-          "A software-based SoftSIM authentication engine allowing profile-based SIM integration instead of physical hardware SIM cards.",
-          "Self-calibrating crystal drift correction that dynamically measures and adjusts for hardware clock inaccuracies against live cellular tower signals."
+          "Agent-Optimized Feedback Loop: Every modeling operation automatically returns compact structural metrics such as watertightness, volume, bounding boxes, and proximity warnings, allowing LLMs to parse and self-correct errors without human intervention.",
+          "Ultra-Compact Footprint: Distributed as a single 1.12 MB static binary with zero external dependencies, making it trivial to drop into containerized cloud environments, CI pipelines, and developer shells.",
+          "High-Performance CPU Path Tracing: Features a built-in path tracer complete with BVH acceleration, HDRI support, physical skies, PBR materials, and subsurface scattering that outperforms heavy tools like Blender by orders of magnitude on benchmark parts.",
+          "Comprehensive Export Ecosystem: Exports fully realized assets to standard formats including GLB with PBR materials and lights, STL for 3D printing, and OBJ, alongside native Model Context Protocol (MCP) server integration."
         ],
-        "target_audience": "Embedded systems engineers, low-level firmware developers, software-defined radio enthusiasts, and IoT hardware hackers.",
-        "practical_developer_value": "Developers working on low-cost IoT hardware can bypass expensive cellular modem modules, dramatically reducing bill-of-materials costs. It serves as an extraordinary reference architecture for hard real-time signal processing, bare-metal network stack integration, and pushing commodity Wi-Fi silicon far beyond its intended design specifications.",
+        "target_audience": "AI engineers, full-stack developers building agentic workflows, 3D tool developers, and technical creators looking to automate CAD modeling, 3D printing asset generation, or programmatic scene rendering.",
+        "practical_developer_value": "Developers can integrate Bob into LLM-driven applications via its MCP server or command-line interface to offer users reliable, text-to-3D capabilities. Because Bob provides explicit error messages detailing line numbers, columns, and geometric diagnostics, agents can reliably author functional 3D assets, mechanical parts, or animated scenes on the first few tries, eliminating the trial-and-error bottlenecks common with traditional heavy DCC software.",
         "suggested_use_cases": [
-          "Prototyping ultra-low-cost cellular IoT sensor nodes using standard Espressif development boards.",
-          "Building custom cellular test equipment, cell scanners, and RF monitoring tools for controlled laboratory environments."
+          "Automated on-demand generation of functional 3D-printable mechanical components and brackets from natural language prompts.",
+          "Programmatic batch creation of product variants, architectural visualizations, and photorealistic marketing renders inside automated pipelines."
         ]
       }
     },
     {
       "rank": 4,
-      "name": "web-casa/divemakeup",
-      "score": 88,
-      "reason": "A lightweight Go alternative to OpenAI Skydive that provides real-time voice, click-through screen annotation, and multi-model BYOK support for desktop automation.",
-      "why_interesting_today": "Brings complex computer-use and multimodal AI desktop agents into a compact, self-hosted, cross-platform utility package.",
-      "why_developers_should_care": "Allows developers to experiment with advanced desktop agent workflows and real-time vision/voice assistants without being locked into a single proprietary ecosystem.",
-      "momentum": "Rapidly gaining traction as an open-source alternative for local AI desktop control.",
-      "novelty": "High novelty in combining computer-use automation with a lightweight, multi-provider BYOK architecture.",
+      "name": "yushu-ing/MacOverseas",
+      "score": 83,
+      "reason": "Provides a polished, native SwiftUI experience targeting Apple ecosystem ecosystem unlocking and region management.",
+      "why_interesting_today": "Leverages modern SwiftUI and native macOS design patterns (such as Liquid Glass) to address regional Apple Intelligence features.",
+      "why_developers_should_care": "Serves as a great example of modern native macOS development tackling complex ecosystem limitations.",
+      "momentum": "Steady and healthy early momentum with ongoing forks and star acquisition.",
+      "novelty": "Moderate-to-high novelty within the macOS utility and region-unlocking ecosystem.",
       "deep_analysis": {
-        "name": "web-casa/divemakeup",
-        "headline_hook": "Dive Makeup is an open-source, Go-powered alternative to OpenAI Skydive that brings real-time voice, visual desktop tutoring, and multi-model AI computer use to macOS, Windows, and Linux.",
-        "core_functionality": "Dive Makeup solves the limitation of proprietary, platform-locked desktop AI agents by delivering a 100% Go-based, cross-platform utility package that offers real-time voice guidance, click-through screen annotations, and multimodal AI computer use with bring-your-own-keys (BYOK) model support.",
+        "name": "yushu-ing/MacOverseas",
+        "headline_hook": "Unlock regional Apple Intelligence, Siri AI extensions, and global Apple ecosystem features natively on macOS using a modern SwiftUI control panel.",
+        "core_functionality": "MacOverseas is a native macOS utility designed to diagnose and unlock regional Apple ecosystem features such as Apple Intelligence, ChatGPT Siri extensions, Apple News, international Apple Maps, and iCloud+ Private Relay across different hardware and regional variants (including mainland Chinese CH/A models and Apple Silicon devices).",
         "key_features": [
-          "Written in 100% Go with a lightweight MyGo Native GPU renderer, maintaining a tiny footprint of around 30 MB RSS without any Electron or WebView dependencies.",
-          "Comprehensive multi-model BYOK support including 4-tier model studio routing for decision, grounding, planning, and voice, alongside a 5-backend local engine for Ollama, LM Studio, and managed llama-server.",
-          "M1 Read-Only security default with out-of-process isolation, explicit opt-ins, and an S01 to S32 security matrix designed for safe desktop automation.",
-          "Model Context Protocol (MCP 2.0) interoperability featuring an observe-first guard, preemptive stop capabilities, and an LIFO ActionJournal undo mechanism backed by SQLite WAL VFS."
+          "Native SwiftUI interface featuring dynamic Liquid Glass design aesthetics tailored for macOS 13+ and macOS 26+ systems.",
+          "Comprehensive 6-dimension network purity diagnostics to detect exit consistency, model CDN bottlenecks, and DNS leaks.",
+          "A hybrid execution engine supporting both SIP-free regional overrides for features like Apple News and targeted minimal SIP adjustments for hardware-restricted Apple Intelligence capabilities.",
+          "Multi-language native support for Simplified Chinese, Japanese, and English with dynamic runtime language hot-swapping."
         ],
-        "target_audience": "AI engineers, systems developers, and desktop automation enthusiasts looking for a self-hosted, open-source alternative to proprietary AI companions.",
-        "practical_developer_value": "Developers can audit, extend, and run complex multimodal desktop agents entirely offline or connected to their choice of local and cloud LLMs. It provides a robust architecture for secure OS interaction, clean Go systems design, and extensible skill creation using standard markdown and Ed25519 signing.",
+        "target_audience": "Apple ecosystem developers, power users, and regional digital nomads working with Apple Silicon Macs who want to bypass geographic restrictions without breaking system security.",
+        "practical_developer_value": "Developers and power users can leverage MacOverseas to study how native macOS applications interact with system-level eligibility daemons (eligibilityd, countryd) and security policies (SIP, AMFI). It provides a reference implementation for crafting polished, high-performance native SwiftUI utilities with complex system state inspection and secure root-level privilege execution.",
         "suggested_use_cases": [
-          "Building custom local AI coding and desktop tutoring assistants using offline models via Ollama or LM Studio.",
-          "Automating multi-step cross-platform workflows safely with strict read-only boundaries and isolated human-in-the-loop approval windows."
+          "Unlocking regional AI features and Siri model bridges on mainland Chinese Apple Silicon hardware.",
+          "Auditing network routing and diagnosing Apple CDN performance bottlenecks during AI model downloads."
         ]
       }
     },
     {
       "rank": 5,
-      "name": "TiElixir/blender-anything",
-      "score": 86,
-      "reason": "A clever agent skill that bridges physical reality and 3D modeling by taking real-world phone footage and reconstructing it accurately inside Blender at real size.",
-      "why_interesting_today": "Combines spatial computing, camera tracking, and AI agent workflows into a seamless utility for 3D designers and developers.",
-      "why_developers_should_care": "Drastically simplifies the tedious process of real-world asset measurement and scene reconstruction for 3D artists and game developers.",
-      "momentum": "Strong interest and early adoption within the creator and agent-skill developer communities.",
-      "novelty": "Very high novelty for automating physical-to-digital 3D asset integration via conversational agent skills.",
+      "name": "stablyai/orca",
+      "score": 80,
+      "reason": "Addresses the practical developer need of orchestrating multiple subscription-backed AI coding assistants and bots in a unified runtime.",
+      "why_interesting_today": "As developers juggle various specialized AI coding tools (like Claude Code, Codex, and Grok), fleet orchestration platforms are becoming essential.",
+      "why_developers_should_care": "Allows developers to maximize their existing AI subscriptions and run multi-agent terminal workflows seamlessly across desktop and remote environments.",
+      "momentum": "Strong foundational interest and active repository pushes indicating robust ongoing maintenance.",
+      "novelty": "High novelty in multi-bot subscription orchestration and agentic terminal runtimes.",
       "deep_analysis": {
-        "name": "TiElixir/blender-anything",
-        "headline_hook": "Bridge physical reality and 3D design by turning real-world phone footage into accurately scaled 3D environments in Blender using AI agent workflows.",
-        "core_functionality": "The project solves the tedious and complex problem of 3D environment reconstruction from real-world video. It acts as an AI agent skill that takes phone footage, computes camera paths, measures physical dimensions relative to known objects or floor plans, reconstructs the geometry in Blender at real-world scale, and matches scene lighting.",
+        "name": "stablyai/orca",
+        "headline_hook": "Juggle specialized AI coding assistants like Claude Code and Codex effortlessly with Orca, an open-source fleet orchestration platform that brings multi-bot workflows into a unified runtime.",
+        "core_functionality": "Orca solves the fragmentation of managing multiple subscription-backed AI coding assistants, agents, and bots by providing a unified desktop and mobile runtime environment. It allows developers to orchestrate agents, run them in parallel isolated worktrees, and trigger them via chat tools like Slack or project trackers like Linear.",
         "key_features": [
-          "Automated camera solving and scene reconstruction that maps phone trajectories and surface geometry.",
-          "Real-world metric scaling derived from known reference objects like floor tiles, bricks, or doors, with optional multi-source validation via robot vacuum floor plans or LiDAR scans.",
-          "Automated exposure fitting, lens glow calculation, and color correction to match original lighting and environmental atmosphere.",
-          "Seamless integration as a Claude Code plugin or standalone Python script suite for agent-driven workflows."
+          "Orca Bots: Trigger async tasks via Slack, Linear, or GitHub that execute on your local Claude Code or Codex instances, returning tested pull requests.",
+          "Parallel Worktrees: Automatically spin up isolated environments so multiple agent workers can tackle complex tasks side by side without interfering with each other.",
+          "Cross-Platform & Remote Execution: Pair Orca with remote SSH hosts, cloud VMs, or mobile companion apps to keep agents running and receive notifications when your laptop sleeps.",
+          "Design & Browser Mode: Interactively click elements in an embedded browser to capture HTML, styles, and selectors, feeding precise UI feedback back into agent chats."
         ],
-        "target_audience": "3D designers, virtual production artists, spatial computing developers, and AI engineers building workflows with coding agents.",
-        "practical_developer_value": "Developers and creators can radically accelerate virtual scene creation and asset prototyping for games, simulations, or architectural visualization. Instead of manually modeling spaces or setting up complex photogrammetry pipelines, developers can leverage coding agents to parse video input, generate clean procedural Blender structures, and extract accurate dimensional metadata programmatically.",
+        "target_audience": "Full-stack software engineers, AI application developers, and engineering leads who utilize multiple AI coding agents and need a centralized workspace to coordinate them.",
+        "practical_developer_value": "Developers can streamline their AI-assisted coding workflows by moving away from scattered terminal tabs and manual copy-pasting. Orca allows you to offload large features to an orchestrator agent that splits work across background worker nodes, letting you review diffs, annotate exact lines, and merge PRs from a single cohesive interface.",
         "suggested_use_cases": [
-          "Rapidly prototyping virtual sets and digital twins for architectural visualization and game development using simple smartphone walkthroughs.",
-          "Integrating spatial reconstruction into automated AI agent pipelines for physical computing simulations and robotics spatial awareness testing."
+          "Dispatching bug fixes from a Linear issue straight into an isolated agent worktree and reviewing the resulting pull request.",
+          "Running long-lived refactoring tasks on remote cloud servers while monitoring progress and responding to agent prompts via the mobile app."
         ]
       }
     }

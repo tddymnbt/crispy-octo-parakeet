@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "anthropics/rattle",
+      "score": 96,
+      "reason": "Exceptional viral momentum and technical significance with thousands of stars gained in a matter of days right out of the gate.",
+      "why_interesting_today": "It represents a brand new high-impact release from Anthropic in Rust, driving massive community curiosity and intense discussions.",
+      "why_developers_should_care": "Any new systems or low-level utilities released directly by leading AI labs are essential tooling for modern AI engineering stacks.",
+      "momentum": "Explosive initial growth with nearly 5,000 star additions in just a few days.",
+      "novelty": "High novelty as a fresh, highly anticipated systems-level offering from a top-tier AI lab."
+    },
+    {
+      "rank": 2,
+      "name": "the-shop/mitnc",
+      "score": 91,
+      "reason": "Captures a unique moment in open-source licensing discourse and community reaction with extreme star growth over the past 48 hours.",
+      "why_interesting_today": "It highlights the evolving legal and licensing dynamics between open-source projects and major AI providers.",
+      "why_developers_should_care": "Developers need to understand shifting licensing terms and how communities are adapting their projects to new AI commercial paradigms.",
+      "momentum": "Viral traction with over 10,000 star growth immediately following its creation.",
+      "novelty": "High novelty reflecting cultural and legal trends in modern open-source licensing."
+    },
+    {
+      "rank": 3,
+      "name": "Bndrwe/bob",
+      "score": 88,
+      "reason": "Combines ultra-lightweight design (1.1 MB single file with zero dependencies) with specialized AI agent capabilities for 3D modeling and path tracing.",
+      "why_interesting_today": "Bridges the gap between programmatic AI agent workflows and complex rendering tasks in a remarkably compact footprint.",
+      "why_developers_should_care": "Offers a streamlined, dependency-free CAD and rendering primitive specifically tailored for AI agent execution.",
+      "momentum": "Rapidly accelerating growth exceeding 1,200 stars within days of launch.",
+      "novelty": "Very high novelty due to the extreme minimalism (1.1 MB) combined with spatial and rendering tool use for agents."
+    },
+    {
+      "rank": 4,
+      "name": "yushu-ing/MacOverseas",
+      "score": 83,
+      "reason": "Provides a polished, native SwiftUI experience targeting Apple ecosystem ecosystem unlocking and region management.",
+      "why_interesting_today": "Leverages modern SwiftUI and native macOS design patterns (such as Liquid Glass) to address regional Apple Intelligence features.",
+      "why_developers_should_care": "Serves as a great example of modern native macOS development tackling complex ecosystem limitations.",
+      "momentum": "Steady and healthy early momentum with ongoing forks and star acquisition.",
+      "novelty": "Moderate-to-high novelty within the macOS utility and region-unlocking ecosystem."
+    },
+    {
+      "rank": 5,
+      "name": "stablyai/orca",
+      "score": 80,
+      "reason": "Addresses the practical developer need of orchestrating multiple subscription-backed AI coding assistants and bots in a unified runtime.",
+      "why_interesting_today": "As developers juggle various specialized AI coding tools (like Claude Code, Codex, and Grok), fleet orchestration platforms are becoming essential.",
+      "why_developers_should_care": "Allows developers to maximize their existing AI subscriptions and run multi-agent terminal workflows seamlessly across desktop and remote environments.",
+      "momentum": "Strong foundational interest and active repository pushes indicating robust ongoing maintenance.",
+      "novelty": "High novelty in multi-bot subscription orchestration and agentic terminal runtimes."
+    }
+  ]
+}

@@ -2,53 +2,53 @@
   "top_repositories": [
     {
       "rank": 1,
-      "name": "mattpocock/skills",
+      "name": "anthropics/rattle",
       "score": 96,
-      "reason": "Exceptional star momentum and immediate developer utility with practical configuration files and agent patterns straight from real-world engineering workflows.",
-      "why_interesting_today": "As AI coding agents and custom instructions become standard parts of everyday development, curating and sharing robust configuration 'skills' has become one of the fastest-growing trends.",
-      "why_developers_should_care": "It gives you direct, battle-tested templates to optimize your local AI assistant workflows, reducing boilerplate setup time and standardizing best practices.",
-      "momentum": "Extremely high daily star growth (2,229 stars added) and strong fork velocity indicating rapid real-world adoption.",
-      "novelty": "High relevance to modern developer tooling by turning implicit agent knowledge into explicit, shareable workspace assets."
+      "reason": "Exceptional viral momentum and technical significance with thousands of stars gained in a matter of days right out of the gate.",
+      "why_interesting_today": "It represents a brand new high-impact release from Anthropic in Rust, driving massive community curiosity and intense discussions.",
+      "why_developers_should_care": "Any new systems or low-level utilities released directly by leading AI labs are essential tooling for modern AI engineering stacks.",
+      "momentum": "Explosive initial growth with nearly 5,000 star additions in just a few days.",
+      "novelty": "High novelty as a fresh, highly anticipated systems-level offering from a top-tier AI lab."
     },
     {
       "rank": 2,
-      "name": "anthropics/skills",
-      "score": 94,
-      "reason": "An official repository from Anthropic providing core Agent Skills that capture immense attention and drive the ecosystem forward.",
-      "why_interesting_today": "Formalizing agent capabilities through standardized repositories is defining how developers integrate structured intelligence into workflows.",
-      "why_developers_should_care": "Understanding and utilizing official agent skills ensures compatibility, better performance, and adherence to top-tier design patterns for AI-driven development.",
-      "momentum": "Outstanding momentum with over 800 star growth in a single day and steady fork creation.",
-      "novelty": "High novelty as foundational tooling for the emerging era of structured, modular AI agent capabilities."
+      "name": "the-shop/mitnc",
+      "score": 91,
+      "reason": "Captures a unique moment in open-source licensing discourse and community reaction with extreme star growth over the past 48 hours.",
+      "why_interesting_today": "It highlights the evolving legal and licensing dynamics between open-source projects and major AI providers.",
+      "why_developers_should_care": "Developers need to understand shifting licensing terms and how communities are adapting their projects to new AI commercial paradigms.",
+      "momentum": "Viral traction with over 10,000 star growth immediately following its creation.",
+      "novelty": "High novelty reflecting cultural and legal trends in modern open-source licensing."
     },
     {
       "rank": 3,
-      "name": "jonathanmuller/NoModem",
-      "score": 90,
-      "reason": "A brilliant low-level systems engineering project that implements software-defined LTE on inexpensive commodity hardware ($5 ESP32-S3) without a modem chip or SIM card.",
-      "why_interesting_today": "Pushes the boundaries of software-defined radio and embedded systems ingenuity by turning standard Wi-Fi hardware into a functional cellular tool.",
-      "why_developers_should_care": "Offers fascinating technical insights into network stacks, hardware radio manipulation, and cost-effective embedded communications.",
-      "momentum": "Solid organic growth and high technical fascination among systems programmers.",
-      "novelty": "Exceptional technical novelty; repurposing standard Wi-Fi chips for software-defined LTE is rarely seen in open source."
+      "name": "Bndrwe/bob",
+      "score": 88,
+      "reason": "Combines ultra-lightweight design (1.1 MB single file with zero dependencies) with specialized AI agent capabilities for 3D modeling and path tracing.",
+      "why_interesting_today": "Bridges the gap between programmatic AI agent workflows and complex rendering tasks in a remarkably compact footprint.",
+      "why_developers_should_care": "Offers a streamlined, dependency-free CAD and rendering primitive specifically tailored for AI agent execution.",
+      "momentum": "Rapidly accelerating growth exceeding 1,200 stars within days of launch.",
+      "novelty": "Very high novelty due to the extreme minimalism (1.1 MB) combined with spatial and rendering tool use for agents."
     },
     {
       "rank": 4,
-      "name": "web-casa/divemakeup",
-      "score": 88,
-      "reason": "A lightweight Go alternative to OpenAI Skydive that provides real-time voice, click-through screen annotation, and multi-model BYOK support for desktop automation.",
-      "why_interesting_today": "Brings complex computer-use and multimodal AI desktop agents into a compact, self-hosted, cross-platform utility package.",
-      "why_developers_should_care": "Allows developers to experiment with advanced desktop agent workflows and real-time vision/voice assistants without being locked into a single proprietary ecosystem.",
-      "momentum": "Rapidly gaining traction as an open-source alternative for local AI desktop control.",
-      "novelty": "High novelty in combining computer-use automation with a lightweight, multi-provider BYOK architecture."
+      "name": "yushu-ing/MacOverseas",
+      "score": 83,
+      "reason": "Provides a polished, native SwiftUI experience targeting Apple ecosystem ecosystem unlocking and region management.",
+      "why_interesting_today": "Leverages modern SwiftUI and native macOS design patterns (such as Liquid Glass) to address regional Apple Intelligence features.",
+      "why_developers_should_care": "Serves as a great example of modern native macOS development tackling complex ecosystem limitations.",
+      "momentum": "Steady and healthy early momentum with ongoing forks and star acquisition.",
+      "novelty": "Moderate-to-high novelty within the macOS utility and region-unlocking ecosystem."
     },
     {
       "rank": 5,
-      "name": "TiElixir/blender-anything",
-      "score": 86,
-      "reason": "A clever agent skill that bridges physical reality and 3D modeling by taking real-world phone footage and reconstructing it accurately inside Blender at real size.",
-      "why_interesting_today": "Combines spatial computing, camera tracking, and AI agent workflows into a seamless utility for 3D designers and developers.",
-      "why_developers_should_care": "Drastically simplifies the tedious process of real-world asset measurement and scene reconstruction for 3D artists and game developers.",
-      "momentum": "Strong interest and early adoption within the creator and agent-skill developer communities.",
-      "novelty": "Very high novelty for automating physical-to-digital 3D asset integration via conversational agent skills."
+      "name": "stablyai/orca",
+      "score": 80,
+      "reason": "Addresses the practical developer need of orchestrating multiple subscription-backed AI coding assistants and bots in a unified runtime.",
+      "why_interesting_today": "As developers juggle various specialized AI coding tools (like Claude Code, Codex, and Grok), fleet orchestration platforms are becoming essential.",
+      "why_developers_should_care": "Allows developers to maximize their existing AI subscriptions and run multi-agent terminal workflows seamlessly across desktop and remote environments.",
+      "momentum": "Strong foundational interest and active repository pushes indicating robust ongoing maintenance.",
+      "novelty": "High novelty in multi-bot subscription orchestration and agentic terminal runtimes."
     }
   ]
 }
