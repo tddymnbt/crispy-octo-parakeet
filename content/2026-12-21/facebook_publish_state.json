@@ -44,8 +44,8 @@
       "caption": "Juggling multiple AI coding assistants shouldn't feel like a circus. 🎪 Meet Orca: an open-source fleet orchestration platform that brings multi-bot workflows into a single, unified runtime for your local Claude Code and Codex instances.\n\nDevelopers are drowning in fragmented tabs, manual copy-pasting, and the chaos of managing subscription-backed AI tools. Orca solves this by centralizing your entire agent workflow into one cohesive desktop and mobile environment. \n\nHere is what you can build and automate with Orca:\n\n🤖 Orca Bots: Trigger asynchronous tasks via Slack, Linear, or GitHub. Your local AI instances execute the work and return fully tested pull requests.\n🌲 Parallel Worktrees: Automatically spin up isolated environments so multiple agent workers can tackle complex features side by side without stepping on each other's toes.\n☁️ Cross-Platform & Remote Execution: Pair Orca with remote SSH hosts, cloud VMs, or mobile companion apps to keep agents running—even when your laptop goes to sleep.\n🌐 Design & Browser Mode: Interactively click elements in an embedded browser to capture HTML, styles, and selectors, feeding precise UI feedback straight back into your agent chats.\n\nOffload large refactoring tasks to background worker nodes, review diffs, annotate exact lines, and merge PRs without ever leaving the interface. \n\nCheck out the repository and start orchestrating your AI fleet today:\nhttps://github.com/stablyai/orca\n\nDrop a link in the comments or star the repo if you are ready to upgrade your AI coding workflow! 👇\n\n#SoftwareEngineering #ArtificialIntelligence #CodingAssistants #OpenSource #DeveloperTools #AICoding #GitHub",
       "image_file": "5_stablyai_orca.png",
       "photo_id": "122139876807476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122140023189476221",
+      "published_at": "2026-12-21T23:00:47.182552+08:00"
     }
   ]
 }
