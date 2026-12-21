@@ -35,8 +35,8 @@
       "caption": "Stuck with regional blocks on your Apple Silicon Mac? 🍏🤖\n\nUnlock regional Apple Intelligence, Siri AI extensions, and global Apple ecosystem features natively on macOS using a modern SwiftUI control panel.\n\nMacOverseas is a native utility designed to diagnose and unlock regional Apple ecosystem features like Apple Intelligence, ChatGPT Siri extensions, Apple News, international Apple Maps, and iCloud+ Private Relay across different hardware and regional variants—including mainland Chinese CH/A models.\n\nHere is what makes it a must-have for power users and developers:\n\n✨ Native SwiftUI Interface: Built with a dynamic Liquid Glass design aesthetic tailored for modern macOS systems.\n🔍 6-Dimension Diagnostics: Comprehensive network purity checks to detect exit consistency, model CDN bottlenecks, and DNS leaks.\n⚙️ Hybrid Execution Engine: Supports SIP-free regional overrides for features like Apple News and targeted minimal SIP adjustments for hardware-restricted Apple Intelligence.\n🌍 Multi-Language Support: Native runtime hot-swapping for Simplified Chinese, Japanese, and English.\n\nFor developers, MacOverseas serves as a brilliant reference implementation for studying how native macOS apps interact with system-level eligibility daemons (eligibilityd, countryd) and security policies (SIP, AMFI).\n\nReady to bypass geographic restrictions without breaking system security? Check out the repo, inspect the code, and star the project on GitHub today:\n\nhttps://github.com/yushu-ing/MacOverseas\n\nWhat regional Apple feature are you trying to unlock first? Drop a comment below and let us know! 👇\n\n#MacOverseas #AppleIntelligence #macOS #SwiftUI #AppleSilicon #OpenSource #DeveloperTools #TechInnovation",
       "image_file": "4_yushu-ing_MacOverseas.png",
       "photo_id": "122139876765476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122139979599476221",
+      "published_at": "2026-12-21T19:00:42.858823+08:00"
     },
     {
       "rank": 5,
