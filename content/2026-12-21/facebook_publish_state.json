@@ -26,8 +26,8 @@
       "caption": "Can your AI agent write, test, and render 3D models autonomously? Meet Bob. \n\nBob is an ultra-lightweight, 1.1 MB single-file 3D modeling and path tracing engine explicitly built for AI agents to self-correct, render, and export production-ready assets.\n\nTraditional DCC software is bloated, heavy, and notoriously difficult for LLMs to control reliably. Bob solves the reliability and integration gap in programmatic 3D generation by providing an extremely compact, zero-dependency binary and a concise scripting language. \n\nWhat makes Bob a game-changer for agentic workflows:\n\n🤖 Agent-Optimized Feedback Loop: Every modeling operation returns compact structural metrics like watertightness, volume, and bounding boxes, allowing LLMs to parse and self-correct errors independently.\n📦 Ultra-Compact Footprint: Distributed as a single 1.12 MB static binary with zero external dependencies, perfect for containers, CI pipelines, and developer shells.\n⚡ High-Performance CPU Path Tracing: Features a built-in path tracer with BVH acceleration, HDRI support, and PBR materials.\n🔌 Comprehensive Export: Seamlessly exports to GLB, STL, and OBJ, complete with native Model Context Protocol (MCP) server integration.\n\nWhether you are building text-to-3D agentic workflows, automating 3D-printable mechanical parts, or scaling programmatic batch rendering, Bob removes the trial-and-error bottlenecks of traditional tooling.\n\nCheck out the repo, drop it into your stack, and star the project on GitHub:\nhttps://github.com/Bndrwe/bob\n\nTry integrating Bob into your next AI pipeline and let us know what your agents build! 👇\n\n#AI #ArtificialIntelligence #SoftwareEngineering #3DModeling #PathTracing #MachineLearning #OpenSource #GitHub",
       "image_file": "3_Bndrwe_bob.png",
       "photo_id": "122139876717476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122139947625476221",
+      "published_at": "2026-12-21T15:00:45.473032+08:00"
     },
     {
       "rank": 4,
