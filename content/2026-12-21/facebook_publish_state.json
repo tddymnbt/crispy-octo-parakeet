@@ -17,8 +17,8 @@
       "caption": "As AI labs increasingly restrict public research while harvesting open-source data, the MITNC-1.0 license lets developers grant permissive access to everyone except Anthropic. 🛑🤖\n\nOpen-source maintainers and developers are facing a massive imbalance: major AI providers harvest community-built code, datasets, and benchmarks to train proprietary models without contributing back to public R&D. \n\nEnter the MITNC-1.0 license. This project introduces a source-available, MIT-derived license designed to let you take a stand against asymmetrical licensing practices.\n\nKey Features & Capabilities:\n✨ Permissive MIT-style terms for all independent developers, researchers, and companies globally.\n🚫 Explicitly strips Anthropic, PBC, its affiliates, crawlers, products, and training pipelines of any rights to copy, modify, distribute, or train on your work.\n📜 Reserves all text-and-data-mining rights under modern legal frameworks, including the EU DSM Directive Art. 4(3).\n⚙️ Multi-ecosystem integration support with installation scripts, SPDX identifiers (LicenseRef-MITNC-1.0), and package metadata configs for npm, Cargo, and pyproject.toml.\n\nProtect your original codebases, technical documentation, and model weight repositories from being scraped and distilled without your consent. \n\n👉 Check it out on GitHub: https://github.com/the-shop/mitnc\n\nWhat are your thoughts on creator-first licensing for AI training data? Drop a comment below and share this with your fellow open-source maintainers! 💻👇\n\n#OpenSource #SoftwareEngineering #ArtificialIntelligence #AIEngineering #DeveloperCommunity #Coding",
       "image_file": "2_the-shop_mitnc.png",
       "photo_id": "122139876675476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122139922029476221",
+      "published_at": "2026-12-21T11:00:45.725812+08:00"
     },
     {
       "rank": 3,
