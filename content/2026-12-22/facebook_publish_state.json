@@ -26,8 +26,8 @@
       "caption": "Query millions of academic papers and books completely offline—powered by SQLite, DuckDB, and BitTorrent. 🤯\n\nIf you are an academic researcher, data scientist, or engineer working with massive open-access and library database dumps, you know the pain of decentralized knowledge discovery. Enter Swarmholler: a local search engine and retrieval tool designed to bridge massive catalog metadata with peer-to-peer infrastructure.\n\nHere is what it solves: Instead of wrestling with heavy cloud infrastructure, Swarmholler turns massive metadata dumps into a lightweight, queryable local index. It lets you search locally, map records to specific torrents, selectively download exact files, and verify content integrity using cryptographic hashes—all entirely offline. \n\n🚀 Notable Features:\n\n🔍 Local-First Search: Powered by SQLite FTS5 and DuckDB for parsing Parquet metadata dumps efficiently.\n⚡ Targeted Piece-Fetching: Downloads only the specific archive shards or files you actually need, validating them against catalog hashes.\n🌐 DOI Resolution: Uses OpenAlex to automatically fetch PDFs when a direct download or open-access alternative exists.\n📚 Inventory Tracking: Comprehensive collection management to handle overlapping datasets and complex multi-source mappings.\n\nWhether you are building an air-gapped research assistant for disconnected environments or looking for a clean architectural blueprint for combining DuckDB, SQLite, and P2P libraries, this is an absolute game-changer.\n\nCheck out the repository and start building your offline knowledge base today:\nhttps://github.com/emberian/swarmholler\n\n👇 Drop a comment below: What offline-first architecture are you currently working on? \n\n#SoftwareEngineering #AIEngineering #OpenSource #DataScience #DuckDB #SQLite #BitTorrent #P2P #LocalFirst",
       "image_file": "3_emberian_swarmholler.png",
       "photo_id": "122140125777476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122140177743476221",
+      "published_at": "2026-12-22T15:00:42.583970+08:00"
     },
     {
       "rank": 4,
