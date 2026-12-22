@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "firecrawl/firecrawl",
+      "score": 96,
+      "reason": "Exceptional star momentum and high practical utility as essential knowledge infrastructure for modern AI agents and LLM web data extraction.",
+      "why_interesting_today": "Web scrapers and traditional tools struggle with dynamic, JS-heavy single-page applications and clean markdown conversion needed for LLMs. Firecrawl bridges this gap effectively, capturing significant developer interest.",
+      "why_developers_should_care": "It simplifies turning websites into clean markdown or structured data, saving hours of custom parser maintenance when building RAG pipelines and autonomous web agents.",
+      "momentum": "Extremely strong star growth (+382) and steady fork activity, showing widespread adoption in production AI stacks.",
+      "novelty": "High novelty in combining traditional crawling techniques with AI-first data structuring, HTML-to-markdown conversion, and knowledge infrastructure."
+    },
+    {
+      "rank": 2,
+      "name": "n8n-io/n8n",
+      "score": 92,
+      "reason": "Combines a mature low-code workflow automation engine with cutting-edge AI agent integrations and Model Context Protocol (MCP) support.",
+      "why_interesting_today": "Workflow automation tools are evolving to natively support complex LLM reasoning and agent loops, positioning self-hosted platforms like n8n at the center of enterprise AI integration.",
+      "why_developers_should_care": "Developers can blend visual node-based orchestration with custom code and native MCP client/server capabilities without locking into proprietary cloud solutions.",
+      "momentum": "Solid daily star growth (+113) and strong fork momentum (+21) driven by continuous feature additions and active pushing.",
+      "novelty": "Bridges the gap between traditional enterprise integration platforms (iPaaS) and modern local-first AI agent workflows."
+    },
+    {
+      "rank": 3,
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "score": 88,
+      "reason": "Remains an evergreen community resource, experiencing a notable surge in star growth as developers increasingly prioritize data privacy and self-hosted infrastructure.",
+      "why_interesting_today": "With rising privacy concerns and cloud costs, self-hosting alternative network services and web applications is seeing a massive resurgence in developer interest.",
+      "why_developers_should_care": "It serves as the definitive directory for replacing proprietary SaaS tools with open-source, self-hosted equivalents ranging from media servers to productivity apps.",
+      "momentum": "Remarkable star growth (+314) for a curated list, indicating sustained and rising community demand for ownership of developer infrastructure.",
+      "novelty": "While curation lists are common, the sheer depth and meticulous categorization of self-hosted alternatives make it uniquely valuable."
+    },
+    {
+      "rank": 4,
+      "name": "vinta/awesome-python",
+      "score": 85,
+      "reason": "The quintessential Python resource list, capturing strong daily star momentum as Python continues to dominate data science, backend systems, and AI development.",
+      "why_interesting_today": "As developers rapidly spin up new AI, machine learning, and automation projects, reliable pointers to high-quality Python libraries remain indispensable.",
+      "why_developers_should_care": "It cuts through package fatigue by highlighting the most robust, well-maintained tools and frameworks available in the Python ecosystem.",
+      "momentum": "Strong and steady daily star growth (+255) and healthy fork activity (+20), demonstrating continuous discovery by new and veteran developers alike.",
+      "novelty": "Low novelty in concept, but exceptionally high curation quality and ongoing relevance in the AI era."
+    },
+    {
+      "rank": 5,
+      "name": "codecrafters-io/build-your-own-x",
+      "score": 82,
+      "reason": "A phenomenal educational repository that teaches core computer science and systems programming through hands-on recreation.",
+      "why_interesting_today": "Developers continuously seek deep, project-based learning methods to understand internals like databases, Git, Docker, and compilers from scratch.",
+      "why_developers_should_care": "Building complex technologies from scratch drastically improves debugging skills, architectural intuition, and low-level systems understanding.",
+      "momentum": "Consistent high star growth (+186) and steady fork engagement, cementing its status as a staple resource for professional growth.",
+      "novelty": "Transforms abstract theoretical computer science topics into structured, highly actionable engineering challenges."
+    }
+  ]
+}
