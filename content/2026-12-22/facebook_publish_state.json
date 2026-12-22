@@ -44,8 +44,8 @@
       "caption": "Ever wanted macOS on an 8.8-inch Android tablet? \n\nAn ambitious new systems engineering project is making waves by running native, hardware-accelerated ARM64e macOS 27.3 directly on the Snapdragon 8 Gen 5, complete with full touch and sensor integration.\n\nFor years, running Apple's desktop OS meant sticking to proprietary Apple Silicon. This project completely bridges that gap, enabling native bare-metal execution on alternative ARM64 hardware without relying on slow emulation or remote desktop layers. \n\nHere is what is under the hood:\n\n⚡ Bare-metal execution of macOS 27.3 on Qualcomm Snapdragon 8 Gen 5 featuring Adreno 829 Metal GPU acceleration.\n👆 Comprehensive touch and sensor integration unlocking native macOS trackpad gestures, 5-point multitouch, a Liquid Glass virtual keyboard, and a 6-axis IMU for auto screen rotation.\n📱 Advanced display enablement including a 144Hz OLED high-refresh-rate, Display P3 wide color gamut, WCN7750 Wi-Fi with AirDrop, and native Bluetooth.\n🔄 Zero-write RAM boot options via fastboot and a dual-boot layout for seamless switching between macOS and stock Android.\n\nFor low-level engineers, kernel developers, and hardware hackers, this repo is a masterclass in platform bring-up, device tree management, display pipeline hacking, and HAL development. It proves how to adapt desktop graphics and input stacks to mobile SoC architectures.\n\nCheck out the code and dive into the architecture here:\nhttps://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release\n\nWhat do you think of this cross-platform hardware hack? Drop your thoughts in the comments below and share this with a fellow embedded systems enthusiast!\n\n#SoftwareEngineering #KernelDevelopment #SystemsProgramming #OpenSource #ARM64 #macOS #HardwareHacking #Snapdragon",
       "image_file": "5_GuangYiDing_OPPO-Pad-Mini-macOS-Release.png",
       "photo_id": "122140125861476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122140249161476221",
+      "published_at": "2026-12-22T23:00:44.307908+08:00"
     }
   ]
 }
