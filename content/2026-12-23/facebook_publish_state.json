@@ -26,8 +26,8 @@
       "caption": "Tired of renting your digital life to expensive SaaS providers and trusting big tech with your data? 🛑 Take back your data and cut cloud costs with this definitive, community-curated directory of free self-hosted web applications and network services.\n\nDevelopers, sysadmins, and homelab builders know the pain of relying on third-party tools that drain budgets and compromise privacy. awesome-selfhosted solves this by providing a massive, community-vetted list of Free Software network services and web applications you can run directly on your own infrastructure.\n\n✨ What makes it an essential bookmark:\n• Extensively categorized tools for analytics, databases, CI/CD pipelines, media streaming, and password managers\n• 100% Free and Open Source Software with clear licensing tags and deployment prerequisites like Docker and Kubernetes\n• Automated maintenance workflows that prune dead links and unmaintained projects to keep recommendations fresh\n• A gorgeous interactive HTML-rendered web version alongside the core Markdown list for seamless browsing\n\nWhether you want to spin up a private CI/CD stack to keep source code entirely in-house or replace pricey cloud storage with lightweight self-managed containers, this repository is your ultimate blueprint for independent infrastructure.\n\n👉 Explore the directory and build your stack here: https://github.com/awesome-selfhosted/awesome-selfhosted\n\nWhat is the absolute number one tool you refuse to host with a third party? Drop it in the comments below! 👇\n\n#SelfHosted #DevOps #OpenSource #SysAdmin #Homelab #Privacy #Docker #CloudCosts #SoftwareEngineering",
       "image_file": "3_awesome-selfhosted_awesome-selfhosted.png",
       "photo_id": "122140313943476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122140365399476221",
+      "published_at": "2026-12-23T15:00:43.205138+08:00"
     },
     {
       "rank": 4,
