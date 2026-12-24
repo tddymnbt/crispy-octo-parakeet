@@ -44,8 +44,8 @@
       "caption": "Stop guessing how top-tier apps handle micro-interactions: Open UI gives you 2,400+ real-world motion patterns and design guides for both humans and AI agents. 🚀\n\nEver tried to replicate a buttery-smooth swipe, drag, or spring physics transition from a competitor app, only to spend hours buried in trial and error? Translating high-end motion design into performant frontend code is notoriously painful. \n\nOpen UI solves this friction entirely. It delivers a massive, searchable library of real-world UI behaviors extracted from over 500 popular applications, bridging the gap between design and implementation.\n\n✨ Key Features:\n• 2,400+ UI interactions and motion patterns captured from 500+ mainstream web and mobile apps.\n• Accompanying DESIGN.md files detailing triggers, anchoring elements, and exact transition mechanics.\n• Built-in AI agent compatibility for prompting LLMs with repository references to auto-adapt patterns into your codebase.\n• Deep categorization using reference codes, interaction tags, and motion taxonomies.\n\nWhether you are building custom carousels in React, fine-tuning native-feeling mobile web apps, or prompting your AI coding assistant to scaffold complex touch behaviors, this toolkit saves you countless hours of guesswork. \n\n👉 Check it out on GitHub: https://github.com/21ar/open-ui\n\nDrop a link to your favorite micro-interaction in the comments, and let us know how you plan to use this in your next build! 👇\n\n#WebDev #Frontend #UIUX #AIEngineering #Coding #OpenSource",
       "image_file": "5_21ar_open-ui.png",
       "photo_id": "122140538871476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122140738917476221",
+      "published_at": "2026-12-24T23:00:43.566948+08:00"
     }
   ]
 }
