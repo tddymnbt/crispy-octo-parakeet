@@ -3,136 +3,136 @@
   "repositories": [
     {
       "rank": 1,
-      "name": "affaan-m/ECC",
+      "name": "deepseek-ai/deepseek-harness",
       "score": 96,
-      "reason": "Exceptional recent momentum with high star growth targeting the rapidly expanding ecosystem of AI agent harnesses like Claude Code and Codex.",
-      "why_interesting_today": "As developers adopt coding agents en masse, optimizing agent performance, memory, and security has become the premier developer workflow challenge.",
-      "why_developers_should_care": "It provides ready-to-use skills, instincts, and security frameworks to supercharge existing AI coding tools without custom boilerplate.",
-      "momentum": "Extremely high star growth (633+ recent growth) with active daily pushes reflecting strong ecosystem resonance.",
-      "novelty": "High; bridges the gap between raw LLMs and structured, persistent engineering agent workflows.",
+      "reason": "An innovative AI plugin harness framework from DeepSeek that shows massive daily star growth and strong architectural ambition.",
+      "why_interesting_today": "It introduces a modular 'Everything is a Plugin' approach for AI agents, driving intense engagement and discussion across the developer community.",
+      "why_developers_should_care": "Provides a robust, extensible foundation for building modular AI agent plugins and expanding LLM workflow orchestration.",
+      "momentum": "Exceptional star growth (+545) with strong fork momentum indicating heavy adoption and testing.",
+      "novelty": "High novelty in its plugin-first agent architecture design.",
       "deep_analysis": {
-        "name": "affaan-m/ECC",
-        "headline_hook": "ECC serves as an operating system harness for AI coding agents, providing a coordinated engineering framework that optimizes context windows, enforces planning, and automates multi-agent review.",
-        "core_functionality": "ECC solves the lack of structured engineering workflows in raw AI coding assistants. Rather than letting agents jump straight into ad-hoc coding, ECC provides a disciplined lifecycle system spanning planning, test-driven development, implementation, self-review, verification, memory persistence, and continuous skill improvement.",
+        "name": "deepseek-ai/deepseek-harness",
+        "headline_hook": "DeepSeek Harness rearchitects AI agent development with an innovative everything is a plugin framework built on spatiotemporal composability.",
+        "core_functionality": "DeepSeek Harness solves the tight coupling and monolithic scaling issues inherent in traditional AI agent frameworks by providing a modular plugin-based harness. It allows developers to compose and manage agent behaviors, tools, and UI components dynamically through a unified runtime architecture.",
         "key_features": [
-          "Comprehensive agent and skill library providing 72 specialized agents and 329 domain-specific skills for planning, code review, build repair, and security.",
-          "Context optimization and long-term memory management that persists essential information outside the limited context window.",
-          "AgentShield security scanning and guardrails to safeguard workflows against unintended code vulnerabilities.",
-          "Broad harness ecosystem integration offering native plugin support for Claude Code, Codex, and Qoder, alongside adapters for Cursor, Gemini, and GitHub Copilot."
+          "Everything is a Plugin architecture enabling seamless composability of agent capabilities.",
+          "Powered by Cordis and the programming paradigm of spatiotemporal composability.",
+          "Out-of-the-box local Web UI accessible via simple npx commands or source builds.",
+          "Rapid development workflow supporting hot-reloading client bundles and extensive plugin discoverability via custom GitHub topics."
         ],
-        "target_audience": "AI engineers, full-stack developers, and technical leads who actively integrate AI coding agents like Claude Code and Codex into their day-to-day software development workflows.",
-        "practical_developer_value": "Developers can dramatically reduce the friction of managing AI coding tools by dropping ECC into their harness. Instead of constantly writing repetitive prompt guardrails or dealing with agents that lose context, developers get an out-of-the-box system that forces planning, automates code review from a fresh context, and turns repeated wins into reusable skills.",
+        "target_audience": "AI engineers, full-stack developers building custom autonomous agents, and researchers exploring modular agent harness architectures.",
+        "practical_developer_value": "Developers gain a highly flexible, open-source foundation to build, test, and scale AI agents without rewriting core infrastructure. By leveraging the plugin ecosystem, teams can easily swap out models, tools, and interfaces, accelerating prototyping and production deployment alike.",
         "suggested_use_cases": [
-          "Enforcing strict test-driven development (TDD) and architectural planning before an AI agent writes implementation code.",
-          "Running automated security scans and self-code reviews using specialized sub-agents to catch bugs before opening pull requests."
+          "Building modular autonomous coding assistants with hot-swappable tool plugins.",
+          "Deploying local Web UI dashboards for custom multi-agent workflows."
         ]
       }
     },
     {
       "rank": 2,
-      "name": "whstudio123/ChipCell",
+      "name": "qybaihe/skyphone",
       "score": 92,
-      "reason": "Remarkable engineering feat turning a cheap microcontroller into an LTE base station.",
-      "why_interesting_today": "Pushing cellular networking capabilities down to ultra-low-cost single-chip microcontrollers like the ESP32 demonstrates immense technical ingenuity.",
-      "why_developers_should_care": "Offers fascinating insights into protocol implementation and hardware hacking for embedded systems and telecommunications enthusiasts.",
-      "momentum": "Strong interest and rapid fork-to-star ratio for a specialized low-level hardware project.",
-      "novelty": "Exceptionally high; running an authenticated LTE base station serving modern smartphones from an ESP32 is wildly unconventional.",
+      "reason": "A cutting-edge single-binary Rust CLI that integrates Android screen streaming with ChatGPT's real-time computer-use engines over WebRTC.",
+      "why_interesting_today": "Bridges local device automation with advanced voice and computer-use AI models in a lightweight, native Rust utility.",
+      "why_developers_should_care": "Demonstrates practical local-device control, WebRTC streaming, and real-time AI agent interactions on mobile platforms.",
+      "momentum": "Solid initial traction with healthy fork and star metrics for a newly emerged systems tool.",
+      "novelty": "Very high novelty combining ADB screen management, Rust, and real-time AI multimodal control.",
       "deep_analysis": {
-        "name": "whstudio123/ChipCell",
-        "headline_hook": "Imagine turning a cheap, ultra-low-cost ESP32 microcontroller into a fully functioning single-chip LTE base station capable of handling real phone authentication, radio timing, and web page serving without any external SDR.",
-        "core_functionality": "ChipCell solves the extreme engineering challenge of compressing an entire LTE base station and core network stack onto a single ultra-low-cost microcontroller (the ESP32-S31). By utilizing precomputed waveform lookup tables, optimized parallel core processing, and reverse-engineered TX RC filters, it enables commercial smartphones to register, authenticate via a test SIM, and load a local web page entirely over cellular frequencies in a shielded environment.",
+        "name": "qybaihe/skyphone",
+        "headline_hook": "Control your Android phone entirely by voice using a single Rust CLI integrated with ChatGPT real-time computer-use engines over WebRTC.",
+        "core_functionality": "Skyphone bridges local Android device automation with advanced AI models by streaming phone screens over WebRTC and processing real-time voice and text instructions through ChatGPT Skydive engines. It operates either as a standalone Android app for devices running Android 13+ without needing a computer, or as a native Rust CLI and desktop app communicating with the phone via USB or wireless ADB.",
         "key_features": [
-          "Single-Chip LTE Base Station: Combines radio timing, baseband processing, subscriber authentication, and an lwIP web server onto one ESP32-S31 chip without an external SDR.",
-          "Reverse-Engineered TX RC Filter: Identifies and maps the precise register pairs and mode bits governing transmit bandwidth on the S31 chip.",
-          "Precomputed Waveform Replay & XOR Masking: Bypasses heavy real-time digital signal processing by utilizing reusable waveform pages and lightweight XOR combinations for random access responses.",
-          "Dual-Core Parallel Pipeline: Allocates radio timing and waveform staging to CPU1 while CPU0 processes baseband decoding and network traffic to maintain strict feedback deadlines."
+          "Standalone Android execution on Android 13+ that eliminates the need for USB connections, computer setups, or ADB commands, allowing direct in-browser ChatGPT authentication.",
+          "Real-time local device discovery and signed-out preview telemetry for USB, wireless ADB, and emulator devices that consume zero ChatGPT quota until explicit sign-in.",
+          "Advanced Android screen annotations that stream live visual feedback directly onto the screen without blocking touch events.",
+          "Seamless AI agent integration supporting Model Context Protocol (MCP) device tools like screenshot, tap, swipe, and app launching."
         ],
-        "target_audience": "Embedded systems engineers, RF communications researchers, low-level firmware developers, and wireless security enthusiasts.",
-        "practical_developer_value": "This repository demonstrates elite-tier hardware-software co-design, extreme resource optimization, and low-level peripheral manipulation on constrained silicon. Developers gain masterclass insights into custom baseband scheduling, cache utilization, and working around memory limitations in IoT chips, which can inspire creative approaches to high-performance real-time processing on low-cost microcontrollers.",
+        "target_audience": "AI engineers, mobile automation developers, and Rust enthusiasts looking to build or experiment with agentic workflows and computer-use models on physical hardware.",
+        "practical_developer_value": "Developers can leverage Skyphone to test and execute multimodal AI agents directly on real mobile hardware via a lightweight, native Rust utility. It provides a robust architecture combining WebRTC streaming, ADB management, and MCP tool execution, serving as a powerful reference implementation for custom device-control automation pipelines.",
         "suggested_use_cases": [
-          "Building hyper-localized, isolated private cellular test environments for IoT hardware debugging.",
-          "Researching ultra-low-power software-defined radio and baseband implementations on consumer-grade silicon."
+          "Automated mobile app regression and UI testing driven entirely by natural language AI agents.",
+          "Hands-free accessibility testing and device navigation using real-time voice commands."
         ]
       }
     },
     {
       "rank": 3,
-      "name": "PycKamil/skyfall",
+      "name": "yt-dlp/yt-dlp",
       "score": 89,
-      "reason": "A localized, privacy-first computer-use agent leveraging on-device models like Gemma and Apple Core AI.",
-      "why_interesting_today": "Privacy concerns surrounding cloud-based computer use and screen-scraping agents make local-first architectures crucial.",
-      "why_developers_should_care": "Provides a clean Swift-based architecture for building native macOS AI workflows that respect user privacy and eliminate API roundtrip latency.",
-      "momentum": "Solid early adoption and steady push activity highlighting continuous local-first engineering.",
-      "novelty": "High; combining Apple Core AI and Gemma for local macOS computer-use automation hits the current sweet spot of on-device AI.",
+      "reason": "The quintessential media downloading powerhouse maintaining incredible ongoing momentum and reliability updates.",
+      "why_interesting_today": "Continues to see massive daily star gains (+274) due to constant upstream maintenance and broad utility.",
+      "why_developers_should_care": "Essential utility for developers building media ingestion pipelines, scraping scripts, or handling media content programmatically.",
+      "momentum": "Remarkable and steady daily star accumulation for a mature project.",
+      "novelty": "Low structural novelty, but exceptionally high practical usefulness.",
       "deep_analysis": {
-        "name": "PycKamil/skyfall",
-        "headline_hook": "Skyfall is an open-source, local-first computer-use agent for macOS that reads your screen and plans actions entirely on the Apple Neural Engine using Gemma and LiteRT-LM without ever sending data to the cloud.",
-        "core_functionality": "Skyfall solves the privacy and trust issues inherent in cloud-based AI agents and screen-scraping tools by running all screen comprehension, planning, and vision grounding locally on Apple silicon. It sits quietly in the macOS menu bar, interprets text or voice commands, visually grounds user interface elements that the accessibility tree cannot expose, and executes clicks, typing, and navigation while requiring explicit user confirmation before touching allowed applications.",
+        "name": "yt-dlp/yt-dlp",
+        "headline_hook": "Keeping media extraction reliable across thousands of sites when upstream APIs constantly shift.",
+        "core_functionality": "yt-dlp is an advanced, highly maintained command-line tool and Python library for downloading audio and video content from thousands of websites, serving as a robust successor to the inactive youtube-dl project.",
         "key_features": [
-          "Local-First Apple Neural Engine Inference: Executes fine-tuned Gemma models via LiteRT-LM and Apple Core AI dispatch entirely on-device, completely rejecting hosted inference endpoints and keeping all screen frames, prompts, and action logs local.",
-          "Granular Decision Cascade and Safety Controls: Combines instant heuristic rules, vision grounding, and model reasoning while enforcing strict user permissions, requiring explicit confirmation for actions, and maintaining an immutable blacklist of restricted applications.",
-          "Native macOS Accessory Architecture: Built with Swift 6 as a menu bar extra with non-activating floating panels, ensuring the agent never steals focus from the active user application and remains entirely absent from window captures and application switchers.",
-          "Dual-Engine Voice and Vision Pipeline: Integrates Parakeet TDT and Silero VAD alongside Apple SpeechAnalyzer for optional offline voice input, paired with custom cursor rendering overlays and persistent state caching."
+          "Broad site compatibility supporting thousands of media platforms beyond just YouTube",
+          "Extensive format selection, filtering, and sorting capabilities for fine-grained control over downloaded quality",
+          "Built-in SponsorBlock integration to automatically skip or remove sponsored segments in videos",
+          "Support for embedding yt-dlp directly into custom Python applications as a library"
         ],
-        "target_audience": "Mac power users, privacy-conscious developers, local-AI enthusiasts, and macOS native software engineers looking to build on-device automation tools.",
-        "practical_developer_value": "Skyfall serves as a production-grade blueprint for building zero-trust, local-first desktop AI agents in Swift. Developers can examine its implementation of in-process LiteRT-LM runtimes, core device compilation caching, non-activating panel architecture, and safe human-in-the-loop permission cascades to safely integrate edge LLMs and vision models into native desktop applications.",
+        "target_audience": "Software engineers, DevOps automation scripters, AI/ML engineers scraping media datasets, and backend developers building media ingestion pipelines.",
+        "practical_developer_value": "Developers can embed yt-dlp directly into backend services via its Python API or invoke it programmatically via shell scripts to ingest, convert, and archive audio-visual datasets reliably without writing custom scrapers for every platform.",
         "suggested_use_cases": [
-          "Building proprietary desktop automation tools that must comply with strict corporate or medical privacy regulations prohibiting cloud data transmission.",
-          "Implementing on-device multimodal agents that combine native macOS accessibility trees with vision grounding models to control legacy or electron apps."
+          "Automating the collection and preprocessing of large audio/video datasets for machine learning model training",
+          "Building custom web applications or Discord bots that fetch and process media on demand for users"
         ]
       }
     },
     {
       "rank": 4,
-      "name": "RitOnchain/opentick",
-      "score": 85,
-      "reason": "An ultra-lightweight, zero-dependency, native binary alternative to TradingView.",
-      "why_interesting_today": "Developers and traders increasingly reject heavy, bloated Electron apps in favor of high-performance native binaries.",
-      "why_developers_should_care": "Demonstrates extreme optimization (~8 MB RAM footprint and 130 KB UI) built using innovative paradigms.",
-      "momentum": "Strong initial interest with a healthy fork count reflecting utility for self-hosted dashboards.",
-      "novelty": "Moderate-to-high; achieving a full TradingView alternative with virtually zero dependencies is a stellar engineering exercise.",
+      "name": "openclaw/openclaw",
+      "score": 88,
+      "reason": "A prominent, cross-platform personal AI assistant ecosystem that emphasizes data ownership ('the lobster way').",
+      "why_interesting_today": "Maintains robust daily engagement and demonstrates how personal AI assistants can scale across multiple operating systems.",
+      "why_developers_should_care": "Offers a compelling blueprint for self-hosted, privacy-focused AI assistants that interface deeply with local user data.",
+      "momentum": "Strong, consistent daily growth in both stars and forks.",
+      "novelty": "Moderate-high novelty in personal agent positioning and cross-platform architecture.",
       "deep_analysis": {
-        "name": "RitOnchain/opentick",
-        "headline_hook": "OpenTick is an ultra-lightweight, zero-dependency native trading terminal written in Anthropic's Rattle that packs a charting engine, technical indicators, and paper trading into a 130 KB binary using about 8 MB of RAM.",
-        "core_functionality": "OpenTick solves the problem of heavy, resource-bloated trading interfaces and desktop applications (such as Electron-based TradingView alternatives) by providing a self-hosted, high-performance financial charting and paper-trading terminal compiled into a single zero-dependency native binary.",
+        "name": "openclaw/openclaw",
+        "headline_hook": "Take full ownership of your personal AI assistant with OpenClaw, a cross-platform ecosystem that runs locally on your devices and integrates directly into your favorite messaging apps.",
+        "core_functionality": "OpenClaw solves the problem of data privacy and fragmentation in AI assistants by providing an open-source, self-hosted control plane (the Gateway) that keeps your state, memory, and credentials entirely on your own hardware while connecting seamlessly to dozens of chat platforms and native OS applications.",
         "key_features": [
-          "Zero external runtime dependencies with a 130 KB compiled terminal UI binary that consumes roughly 8 MB of RAM for multiple live markets.",
-          "Comprehensive built-in trading suite featuring 8 timeframes, 8 indicators, 11 drawing tools, depth-of-market order books, bar replay, and a complete paper trading simulator with fixed-point math to prevent balance drift.",
-          "Rattle-backed code safety featuring strict memory-safe compilation down to x86-64 executables and core domain types validated with contracts checked by the AnTT proof assistant.",
-          "Extensible architecture supporting a reproducible data generator for offline testing as well as a clean trait implementation to plug in real-world exchange data providers."
+          "Local Gateway architecture that manages sessions, tools, and events while ensuring your credentials and personal state stay entirely on your hardware.",
+          "Native cross-platform support spanning macOS, Windows, Linux, iOS, and Android with companion apps and device nodes for local actions.",
+          "Extensive messaging integrations allowing you to interact with your AI assistant across Discord, iMessage, Slack, Teams, Telegram, WhatsApp, and more.",
+          "Swappable model providers and agent harnesses enabling you to easily plug in Claude, Codex, or local models without modifying your underlying setup."
         ],
-        "target_audience": "Systems engineers, performance-focused backend developers, quantitative traders, and self-hosted software enthusiasts who prefer lightweight native binaries over resource-heavy web wrappers.",
-        "practical_developer_value": "Developers gain a masterclass in extreme software minimalism, memory safety, and zero-dependency architecture. It serves as an exceptional template for building blazingly fast, self-hosted financial dashboards, algorithmic trading backends, or custom market monitoring tools without the overhead of heavy npm ecosystems or bloated application runtimes.",
+        "target_audience": "AI engineers, privacy-conscious developers, and power users looking to build, self-host, and customize their own cross-platform AI assistant infrastructure.",
+        "practical_developer_value": "Developers can leverage OpenClaw's modular plugin SDK and tool ecosystem to build custom AI skills, enforce strict security policies through code, and orchestrate automated workflows across multiple devices and messaging channels without relying on centralized, closed SaaS providers.",
         "suggested_use_cases": [
-          "Deploying a lightweight, self-hosted personal crypto trading terminal on a low-resource VPS or Raspberry Pi.",
-          "Building custom quantitative trading systems by plugging proprietary exchange feeds directly into the extensible data provider architecture."
+          "Hosting a private, multi-channel personal assistant that manages your daily schedule, developer tools, and smart home actions securely from your local machine.",
+          "Building and testing custom AI-driven automation workflows and plugins that interact safely with local host environments and external APIs."
         ]
       }
     },
     {
       "rank": 5,
-      "name": "21ar/open-ui",
-      "score": 82,
-      "reason": "A timely and rapidly growing collection of real-world UI interactions and motion patterns.",
-      "why_interesting_today": "Modern frontend development places an immense premium on micro-interactions and high-polish motion design.",
-      "why_developers_should_care": "Saves UI/UX designers and frontend engineers countless hours by aggregating production-grade interaction patterns in one place.",
-      "momentum": "Explosive initial star growth (928 growth) signaling immediate community desire for high-quality frontend patterns.",
-      "novelty": "Moderate; while UI repositories are common, focusing specifically on nuanced motion patterns and interactions meets a distinct current demand.",
+      "name": "adaptyteam/paywall-expert",
+      "score": 84,
+      "reason": "A specialized Claude Code skill designed to bring data-driven pricing, revenue, and paywall decision-making directly into the coding workflow.",
+      "why_interesting_today": "Highlights the emerging trend of packaging business intelligence and domain expertise into reusable AI coding assistant skills.",
+      "why_developers_should_care": "Allows indie hackers and mobile developers to integrate financial optimization and paywall logic directly via AI-assisted workflows.",
+      "momentum": "Strong early interest and adoption within the niche Claude Code ecosystem.",
+      "novelty": "High novelty as an early example of domain-specific business logic embedded directly into AI coding skills.",
       "deep_analysis": {
-        "name": "21ar/open-ui",
-        "headline_hook": "Stop guessing how top-tier apps handle micro-interactions: Open UI gives you 2,400+ real-world motion patterns and design guides for both humans and AI agents.",
-        "core_functionality": "Open UI solves the friction of implementing high-polish micro-interactions and motion design by providing a massive, searchable library of real-world UI behaviors extracted from over 500 popular applications. Instead of guessing physics, spring configurations, or transition mechanics, developers and AI coding agents can inspect actual recordings and structured DESIGN.md guides to replicate production-grade user experiences.",
+        "name": "adaptyteam/paywall-expert",
+        "headline_hook": "Bring data-driven subscription pricing and paywall decision-making directly into your AI coding workflow with this specialized Claude Code skill.",
+        "core_functionality": "This project acts as a domain-expert AI coding assistant skill that evaluates paywall designs, analyzes A/B pricing tests, calculates sample sizes, and audits App Store compliance without requiring developers to context-switch away from their development environment.",
         "key_features": [
-          "Comprehensive inventory of 2,400+ UI interactions and motion patterns captured from over 500 mainstream mobile and web applications.",
-          "Accompanying DESIGN.md files and metadata guides that detail triggers, anchoring elements, and transition mechanics for every recorded interaction.",
-          "Built-in AI agent compatibility, allowing developers to prompt LLMs using repository references to automatically adapt complex motion patterns into existing codebases.",
-          "Extensive categorization through reference codes, interaction tags, app-specific directories, and motion taxonomies."
+          "Hybrid reasoning architecture combining deterministic Python math scripts for break-even, sample size, and significance calculations with LLM-driven qualitative analysis.",
+          "Comprehensive toolkit providing specialized commands for paywall audits, A/B test verdicts, price-sensitivity analysis, market comparisons, and App Review risk assessment.",
+          "Persistent decision-making framework and custom rule enforcement via local markdown files that survive updates.",
+          "Cross-agent compatibility supporting Claude Code, Cursor, Codex, and other AI agents via npm or direct git clones."
         ],
-        "target_audience": "Frontend developers, UI/UX motion designers, and AI-assisted software engineers building polished consumer-grade applications.",
-        "practical_developer_value": "Developers often struggle to translate high-fidelity design prototypes or competitor interactions into performant frontend code, particularly when dealing with complex gestures like drags, swipes, and spring-based transitions. Open UI bridges the gap between design and implementation by offering concrete architectural blueprints and visual references. By feeding these guides to AI coding assistants or referencing them directly, developers can accurately implement production-ready touch behaviors, accessibility features like reduced motion, and fluid micro-interactions without costly trial and error.",
+        "target_audience": "Mobile app developers, indie hackers, and full-stack engineers building subscription-based software who need to make data-driven monetization decisions.",
+        "practical_developer_value": "It prevents developers from relying on raw intuition or hallucinated LLM guesses when making critical monetization changes. By embedding Adapty's benchmark data and rigid statistical math into an AI skill, developers can instantly evaluate whether an A/B test has reached statistical significance or calculate how much a price hike can impact user conversion before shipping code.",
         "suggested_use_cases": [
-          "Prompting an AI coding assistant to reference a specific app interaction guide in the repository to build a custom swipe-to-reveal or carousel component in a React or Vue project.",
-          "Studying real-world transition mechanics and anchor states when designing native-feeling mobile web apps or cross-platform interfaces."
+          "Evaluating an active A/B pricing test directly in the terminal to determine whether to ship, hold, or rollback the change based on net revenue per user.",
+          "Auditing a newly coded paywall screenshot or layout to identify conversion drop-offs, UX issues, and potential App Store review rejection risks."
         ]
       }
     }

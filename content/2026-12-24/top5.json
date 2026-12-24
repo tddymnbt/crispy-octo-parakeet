@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "deepseek-ai/deepseek-harness",
+      "score": 96,
+      "reason": "An innovative AI plugin harness framework from DeepSeek that shows massive daily star growth and strong architectural ambition.",
+      "why_interesting_today": "It introduces a modular 'Everything is a Plugin' approach for AI agents, driving intense engagement and discussion across the developer community.",
+      "why_developers_should_care": "Provides a robust, extensible foundation for building modular AI agent plugins and expanding LLM workflow orchestration.",
+      "momentum": "Exceptional star growth (+545) with strong fork momentum indicating heavy adoption and testing.",
+      "novelty": "High novelty in its plugin-first agent architecture design."
+    },
+    {
+      "rank": 2,
+      "name": "qybaihe/skyphone",
+      "score": 92,
+      "reason": "A cutting-edge single-binary Rust CLI that integrates Android screen streaming with ChatGPT's real-time computer-use engines over WebRTC.",
+      "why_interesting_today": "Bridges local device automation with advanced voice and computer-use AI models in a lightweight, native Rust utility.",
+      "why_developers_should_care": "Demonstrates practical local-device control, WebRTC streaming, and real-time AI agent interactions on mobile platforms.",
+      "momentum": "Solid initial traction with healthy fork and star metrics for a newly emerged systems tool.",
+      "novelty": "Very high novelty combining ADB screen management, Rust, and real-time AI multimodal control."
+    },
+    {
+      "rank": 3,
+      "name": "yt-dlp/yt-dlp",
+      "score": 89,
+      "reason": "The quintessential media downloading powerhouse maintaining incredible ongoing momentum and reliability updates.",
+      "why_interesting_today": "Continues to see massive daily star gains (+274) due to constant upstream maintenance and broad utility.",
+      "why_developers_should_care": "Essential utility for developers building media ingestion pipelines, scraping scripts, or handling media content programmatically.",
+      "momentum": "Remarkable and steady daily star accumulation for a mature project.",
+      "novelty": "Low structural novelty, but exceptionally high practical usefulness."
+    },
+    {
+      "rank": 4,
+      "name": "openclaw/openclaw",
+      "score": 88,
+      "reason": "A prominent, cross-platform personal AI assistant ecosystem that emphasizes data ownership ('the lobster way').",
+      "why_interesting_today": "Maintains robust daily engagement and demonstrates how personal AI assistants can scale across multiple operating systems.",
+      "why_developers_should_care": "Offers a compelling blueprint for self-hosted, privacy-focused AI assistants that interface deeply with local user data.",
+      "momentum": "Strong, consistent daily growth in both stars and forks.",
+      "novelty": "Moderate-high novelty in personal agent positioning and cross-platform architecture."
+    },
+    {
+      "rank": 5,
+      "name": "adaptyteam/paywall-expert",
+      "score": 84,
+      "reason": "A specialized Claude Code skill designed to bring data-driven pricing, revenue, and paywall decision-making directly into the coding workflow.",
+      "why_interesting_today": "Highlights the emerging trend of packaging business intelligence and domain expertise into reusable AI coding assistant skills.",
+      "why_developers_should_care": "Allows indie hackers and mobile developers to integrate financial optimization and paywall logic directly via AI-assisted workflows.",
+      "momentum": "Strong early interest and adoption within the niche Claude Code ecosystem.",
+      "novelty": "High novelty as an early example of domain-specific business logic embedded directly into AI coding skills."
+    }
+  ]
+}
