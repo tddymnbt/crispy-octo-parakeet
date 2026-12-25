@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "obra/superpowers",
+      "score": 96,
+      "reason": "An innovative agentic skills framework and software development methodology addressing modern AI-driven SDLC workflows with massive organic star growth.",
+      "why_interesting_today": "As developers increasingly move toward agent-led software development, structured frameworks that define reliable subagent behaviors and methodologies are in high demand.",
+      "why_developers_should_care": "It provides concrete practices and a framework to harness AI coding assistants more systematically, minimizing hallucinations and improving multi-step task execution.",
+      "momentum": "Extremely high star growth and active daily pushes indicating strong current adoption.",
+      "novelty": "High; bridges traditional software engineering workflows with cutting-edge agentic sub-development paradigms."
+    },
+    {
+      "rank": 2,
+      "name": "thom-heinrich/piratecontextprotocol",
+      "score": 90,
+      "reason": "Introduces the 'Pirate Context Protocol' (PCP), a creative capability-URL approach enabling LLMs to connect to external systems without heavy SDKs or plugin approvals.",
+      "why_interesting_today": "Rethinks agent connectivity by leveraging simple HTTP GET requests—something nearly all LLMs can inherently handle—challenging more complex enterprise protocols.",
+      "why_developers_should_care": "Offers a lightweight, frictionless alternative for letting AI agents interact with local or self-hosted systems using only standard links.",
+      "momentum": "Strong early developer interest and high conceptual engagement across AI engineering circles.",
+      "novelty": "Very high; subverts traditional heavy plugin architecture in favor of a hypermedia-based hack."
+    },
+    {
+      "rank": 3,
+      "name": "Sujalx77/Rustyrar",
+      "score": 87,
+      "reason": "A fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2.",
+      "why_interesting_today": "Showcases the power of combining Rust with Tauri v2 for building blazing-fast, lightweight cross-platform desktop utility tools.",
+      "why_developers_should_care": "Serves as an excellent reference architecture for modern desktop app development outside of Electron, focusing on performance and security.",
+      "momentum": "Steady momentum for a niche systems utility built with modern tooling.",
+      "novelty": "Moderate-high; refreshes traditional utility software with modern systems programming and GUI frameworks."
+    },
+    {
+      "rank": 4,
+      "name": "yetone/alma",
+      "score": 84,
+      "reason": "A comprehensive multi-platform AI agent harness and GUI client supporting macOS, Windows, Linux, iPhone, and Android.",
+      "why_interesting_today": "Cross-device AI agent clients are becoming essential as developers want continuous, uniform interactions with their local or cloud agents anywhere.",
+      "why_developers_should_care": "Provides a ready-to-use open-source GUI client harness across desktop and mobile form factors for running and managing AI agents.",
+      "momentum": "Active release and push cycles right out of creation with solid foundational traction.",
+      "novelty": "High; multi-platform parity for AI agent harnesses remains relatively scarce in open-source."
+    },
+    {
+      "rank": 5,
+      "name": "fursonek/smooth",
+      "score": 82,
+      "reason": "A modern replacement bar, home panel, Start menu, and window switcher for Windows 11 written entirely in Rust.",
+      "why_interesting_today": "Windows customization and shell enhancement tools built in memory-safe languages like Rust continue to capture systems programmer attention.",
+      "why_developers_should_care": "Demonstrates advanced Windows API integration and shell manipulation using Rust for high performance and low resource overhead.",
+      "momentum": "Freshly pushed and maintained codebase addressing a dedicated niche of power users.",
+      "novelty": "Moderate-high; brings modern systems engineering to standard OS shell components."
+    }
+  ]
+}

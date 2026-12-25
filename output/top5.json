@@ -2,53 +2,53 @@
   "top_repositories": [
     {
       "rank": 1,
-      "name": "deepseek-ai/deepseek-harness",
+      "name": "obra/superpowers",
       "score": 96,
-      "reason": "An innovative AI plugin harness framework from DeepSeek that shows massive daily star growth and strong architectural ambition.",
-      "why_interesting_today": "It introduces a modular 'Everything is a Plugin' approach for AI agents, driving intense engagement and discussion across the developer community.",
-      "why_developers_should_care": "Provides a robust, extensible foundation for building modular AI agent plugins and expanding LLM workflow orchestration.",
-      "momentum": "Exceptional star growth (+545) with strong fork momentum indicating heavy adoption and testing.",
-      "novelty": "High novelty in its plugin-first agent architecture design."
+      "reason": "An innovative agentic skills framework and software development methodology addressing modern AI-driven SDLC workflows with massive organic star growth.",
+      "why_interesting_today": "As developers increasingly move toward agent-led software development, structured frameworks that define reliable subagent behaviors and methodologies are in high demand.",
+      "why_developers_should_care": "It provides concrete practices and a framework to harness AI coding assistants more systematically, minimizing hallucinations and improving multi-step task execution.",
+      "momentum": "Extremely high star growth and active daily pushes indicating strong current adoption.",
+      "novelty": "High; bridges traditional software engineering workflows with cutting-edge agentic sub-development paradigms."
     },
     {
       "rank": 2,
-      "name": "qybaihe/skyphone",
-      "score": 92,
-      "reason": "A cutting-edge single-binary Rust CLI that integrates Android screen streaming with ChatGPT's real-time computer-use engines over WebRTC.",
-      "why_interesting_today": "Bridges local device automation with advanced voice and computer-use AI models in a lightweight, native Rust utility.",
-      "why_developers_should_care": "Demonstrates practical local-device control, WebRTC streaming, and real-time AI agent interactions on mobile platforms.",
-      "momentum": "Solid initial traction with healthy fork and star metrics for a newly emerged systems tool.",
-      "novelty": "Very high novelty combining ADB screen management, Rust, and real-time AI multimodal control."
+      "name": "thom-heinrich/piratecontextprotocol",
+      "score": 90,
+      "reason": "Introduces the 'Pirate Context Protocol' (PCP), a creative capability-URL approach enabling LLMs to connect to external systems without heavy SDKs or plugin approvals.",
+      "why_interesting_today": "Rethinks agent connectivity by leveraging simple HTTP GET requests—something nearly all LLMs can inherently handle—challenging more complex enterprise protocols.",
+      "why_developers_should_care": "Offers a lightweight, frictionless alternative for letting AI agents interact with local or self-hosted systems using only standard links.",
+      "momentum": "Strong early developer interest and high conceptual engagement across AI engineering circles.",
+      "novelty": "Very high; subverts traditional heavy plugin architecture in favor of a hypermedia-based hack."
     },
     {
       "rank": 3,
-      "name": "yt-dlp/yt-dlp",
-      "score": 89,
-      "reason": "The quintessential media downloading powerhouse maintaining incredible ongoing momentum and reliability updates.",
-      "why_interesting_today": "Continues to see massive daily star gains (+274) due to constant upstream maintenance and broad utility.",
-      "why_developers_should_care": "Essential utility for developers building media ingestion pipelines, scraping scripts, or handling media content programmatically.",
-      "momentum": "Remarkable and steady daily star accumulation for a mature project.",
-      "novelty": "Low structural novelty, but exceptionally high practical usefulness."
+      "name": "Sujalx77/Rustyrar",
+      "score": 87,
+      "reason": "A fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2.",
+      "why_interesting_today": "Showcases the power of combining Rust with Tauri v2 for building blazing-fast, lightweight cross-platform desktop utility tools.",
+      "why_developers_should_care": "Serves as an excellent reference architecture for modern desktop app development outside of Electron, focusing on performance and security.",
+      "momentum": "Steady momentum for a niche systems utility built with modern tooling.",
+      "novelty": "Moderate-high; refreshes traditional utility software with modern systems programming and GUI frameworks."
     },
     {
       "rank": 4,
-      "name": "openclaw/openclaw",
-      "score": 88,
-      "reason": "A prominent, cross-platform personal AI assistant ecosystem that emphasizes data ownership ('the lobster way').",
-      "why_interesting_today": "Maintains robust daily engagement and demonstrates how personal AI assistants can scale across multiple operating systems.",
-      "why_developers_should_care": "Offers a compelling blueprint for self-hosted, privacy-focused AI assistants that interface deeply with local user data.",
-      "momentum": "Strong, consistent daily growth in both stars and forks.",
-      "novelty": "Moderate-high novelty in personal agent positioning and cross-platform architecture."
+      "name": "yetone/alma",
+      "score": 84,
+      "reason": "A comprehensive multi-platform AI agent harness and GUI client supporting macOS, Windows, Linux, iPhone, and Android.",
+      "why_interesting_today": "Cross-device AI agent clients are becoming essential as developers want continuous, uniform interactions with their local or cloud agents anywhere.",
+      "why_developers_should_care": "Provides a ready-to-use open-source GUI client harness across desktop and mobile form factors for running and managing AI agents.",
+      "momentum": "Active release and push cycles right out of creation with solid foundational traction.",
+      "novelty": "High; multi-platform parity for AI agent harnesses remains relatively scarce in open-source."
     },
     {
       "rank": 5,
-      "name": "adaptyteam/paywall-expert",
-      "score": 84,
-      "reason": "A specialized Claude Code skill designed to bring data-driven pricing, revenue, and paywall decision-making directly into the coding workflow.",
-      "why_interesting_today": "Highlights the emerging trend of packaging business intelligence and domain expertise into reusable AI coding assistant skills.",
-      "why_developers_should_care": "Allows indie hackers and mobile developers to integrate financial optimization and paywall logic directly via AI-assisted workflows.",
-      "momentum": "Strong early interest and adoption within the niche Claude Code ecosystem.",
-      "novelty": "High novelty as an early example of domain-specific business logic embedded directly into AI coding skills."
+      "name": "fursonek/smooth",
+      "score": 82,
+      "reason": "A modern replacement bar, home panel, Start menu, and window switcher for Windows 11 written entirely in Rust.",
+      "why_interesting_today": "Windows customization and shell enhancement tools built in memory-safe languages like Rust continue to capture systems programmer attention.",
+      "why_developers_should_care": "Demonstrates advanced Windows API integration and shell manipulation using Rust for high performance and low resource overhead.",
+      "momentum": "Freshly pushed and maintained codebase addressing a dedicated niche of power users.",
+      "novelty": "Moderate-high; brings modern systems engineering to standard OS shell components."
     }
   ]
 }
