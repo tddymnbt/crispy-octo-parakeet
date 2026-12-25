@@ -17,8 +17,8 @@
       "caption": "Control your Android phone entirely by voice using a single Rust CLI integrated with ChatGPT real-time computer-use engines over WebRTC! 🚀\n\nTired of clunky setups just to test mobile AI workflows? Skyphone bridges local Android device automation with advanced AI models by streaming phone screens over WebRTC and processing real-time voice and text instructions through ChatGPT Skydive engines. \n\nWhether you run it as a standalone Android app on Android 13+ without needing a computer, or as a native Rust CLI communicating via USB or wireless ADB, Skyphone unlocks true agentic mobile control. 📱⚡\n\nNotable features:\n• Standalone Android execution that eliminates USB connections, computer setups, or ADB commands, with direct in-browser ChatGPT authentication.\n• Real-time local device discovery and signed-out preview telemetry for USB, wireless ADB, and emulator devices that consume zero ChatGPT quota until explicit sign-in.\n• Advanced Android screen annotations that stream live visual feedback directly onto the screen without blocking touch events.\n• Seamless AI agent integration supporting Model Context Protocol (MCP) device tools like screenshot, tap, swipe, and app launching.\n\nPerfect for automated mobile app regression testing driven by natural language AI agents, or hands-free accessibility testing using real-time voice commands. \n\nCheck out the repository and start building agentic workflows on physical hardware today:\nhttps://github.com/qybaihe/skyphone\n\nDrop a comment below: What would you build first with a voice-controlled Android AI agent? 👇\n\n#RustLang #ArtificialIntelligence #AndroidDev #MachineLearning #OpenSource #TechCommunity",
       "image_file": "2_qybaihe_skyphone.png",
       "photo_id": "122140811475476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122140835739476221",
+      "published_at": "2026-12-25T11:00:52.478154+08:00"
     },
     {
       "rank": 3,
