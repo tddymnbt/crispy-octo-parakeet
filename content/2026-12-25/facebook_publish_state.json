@@ -44,8 +44,8 @@
       "caption": "Stop guessing your paywall math and pricing strategies inside your AI coding workflow! 🚀\n\nBuilding mobile subscriptions means making high-stakes monetization choices, but relying on raw intuition or hallucinated LLM guesses can cost you revenue. \n\nMeet Paywall Expert: a specialized AI coding assistant skill that brings data-driven subscription pricing and paywall decision-making directly into your terminal or editor. 💻\n\nHere is how it solves your monetization bottlenecks:\n• Hybrid reasoning architecture combining exact Python math scripts for break-even, sample size, and significance calculations with LLM-driven qualitative analysis.\n• Comprehensive toolkit for paywall audits, A/B test verdicts, price-sensitivity analysis, and App Review risk assessment.\n• Persistent decision-making via local markdown files that survive updates.\n• Cross-agent compatibility supporting Claude Code, Cursor, Codex, and more via npm or git clone.\n\nWhether you need to evaluate an active A/B pricing test directly in the terminal to determine whether to ship or rollback, or audit a paywall screenshot for App Store rejection risks, this tool keeps you in the flow without context-switching.\n\nCheck it out on GitHub and level up your app monetization today:\nhttps://github.com/adaptyteam/paywall-expert\n\n👇 Drop a comment if you are building subscription apps right now, and let us know how you handle your A/B test statistics!\n\n#MobileDev #IndieHacker #AIEnthusiasts #SoftwareDevelopment #Coding #AppMonetization",
       "image_file": "5_adaptyteam_paywall-expert.png",
       "photo_id": "122140811601476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122140938753476221",
+      "published_at": "2026-12-25T23:00:44.395720+08:00"
     }
   ]
 }
