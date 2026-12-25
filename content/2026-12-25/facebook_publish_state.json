@@ -26,8 +26,8 @@
       "caption": "Tired of writing and maintaining custom scrapers every time a video platform updates its API? \n\nMeet yt-dlp: the ultimate, highly maintained command-line tool and Python library built to handle media extraction reliably across thousands of websites. As the robust successor to the inactive youtube-dl project, it keeps your media pipelines running smoothly without the constant firefighting.\n\n🔥 Why developers and AI engineers rely on it:\n\n• Massive Site Compatibility: Pull audio and video from thousands of platforms, far beyond just YouTube.\n• Granular Quality Control: Advanced format selection, filtering, and sorting give you precise control over your downloads.\n• SponsorBlock Integration: Automatically skip or remove sponsored segments in videos out of the box.\n• Python API Integration: Seamlessly embed yt-dlp directly into your backend services, custom web apps, or Discord bots.\n\nWhether you are automating the collection and preprocessing of massive audio/video datasets for machine learning training, or building backend ingestion pipelines, yt-dlp saves you countless hours of boilerplate coding.\n\n👉 Check out the repo and start building: https://github.com/yt-dlp/yt-dlp\n\nDrop a comment below: What are you using yt-dlp for in your current tech stack?\n\n#SoftwareEngineering #Python #MachineLearning #DevOps #OpenSource #WebScraping #Developers",
       "image_file": "3_yt-dlp_yt-dlp.png",
       "photo_id": "122140811517476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122140866135476221",
+      "published_at": "2026-12-25T15:00:39.034322+08:00"
     },
     {
       "rank": 4,
