@@ -44,8 +44,8 @@
       "caption": "Tired of bloated Windows shells that drain your RAM? Meet Smooth: a modern, memory-safe replacement for the Windows 11 shell written entirely in Rust! 🚀\n\nThe Problem:\nStandard Windows shell components like the taskbar, Start menu, and Alt+Tab switcher can be heavy, sluggish, and rigid. \n\nThe Solution:\nSmooth replaces them with a unified, lightweight, and native application that leverages the OS compositor to render a stunning floating bar of glass islands and interactive widgets. Best of all, it features a built-in crash guard process that automatically and cleanly restores the native Windows taskbar if anything goes wrong.\n\nKey Features You'll Love:\n🦀 Built in Rust: Minimal footprint, consuming just 25-37MB of private memory and negligible CPU usage at rest.\n✨ Dynamic Pill Interface: Expands into a rich home panel with media controls, clipboard history (supporting files and pictures), to-do lists, and calendar integration.\n🛠️ Dev Utilities & System Monitoring: Includes live window previews, AI plan limit trackers for tools like Claude Code and T3 Code, and command-line testing options like --try and --restore.\n🛡️ Bulletproof Recovery: Never worry about getting locked out of your desktop thanks to automatic crash recovery.\n\nWhether you are a systems programmer looking for an architectural reference on low-level Windows API interactions, or a power user wanting a distraction-free development workstation, Smooth is a must-try. \n\nCheck out the code and try it out on GitHub:\nhttps://github.com/fursonek/smooth\n\nWhat's your go-to desktop customization tool? Let us know in the comments below, and drop a star on the repo if you love seeing high-performance Rust UI projects! 👇\n\n#RustLang #Windows11 #SoftwareEngineering #DeveloperTools #OpenSource #SystemsProgramming #DesktopCustomization",
       "image_file": "5_fursonek_smooth.png",
       "photo_id": "122141024667476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122141176707476221",
+      "published_at": "2026-12-26T23:00:49.255941+08:00"
     }
   ]
 }
