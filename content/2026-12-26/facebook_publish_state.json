@@ -26,8 +26,8 @@
       "caption": "Tired of bloated, sluggish archive managers that track your data? Meet RustyRAR—the high-performance, memory-safe desktop archive manager and CLI tool built for developers who demand speed and security.\n\nRustyRAR combines Rust safety and Tauri v2 performance to deliver a blazing-fast, memory-safe, multi-threaded cross-platform archive manager.\n\nIt tackles the common frustrations of handling compressed assets by offering seamless browsing, previewing, creating, and extracting across multiple formats like ZIP, 7Z, RAR, TAR, GZ, and ZST without telemetry or unnecessary bloat.\n\nHere is what makes it stand out:\n- Blazing Multi-Threading: Powered by a core Rust engine optimized with Rayon and multi-threaded Zstd for high-throughput, non-blocking operations.\n- Bulletproof Security: Features built-in Zip-Slip protection to sanitize paths and prevent directory traversal vulnerabilities during extraction.\n- Dual-Interface Delivery: A sleek Tauri v2 desktop GUI with a React and Tailwind frontend, alongside a zero-dependency CLI executable for automation.\n- Native OS Integration: Includes Windows shell integration with per-user registry shortcuts, custom context menu handlers, and one-click in-app updates.\n\nWhy developers love it: You can study its clean workspace architecture to master the separation of concerns between a heavy backend Rust core and a modern Tauri v2 frontend, or leverage the standalone CLI engine for automated backup pipelines and CI/CD artifact handling.\n\nCheck out the source code and try it out today:\nhttps://github.com/Sujalx77/Rustyrar\n\nDrop a star if you love open-source Rust tooling, and let us know in the comments how you plan to use it in your workflow!\n\n#Rust #Tauri #OpenSource #SystemsProgramming #DeveloperTools #DevOps",
       "image_file": "3_Sujalx77_Rustyrar.png",
       "photo_id": "122141024583476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122141100915476221",
+      "published_at": "2026-12-26T15:00:43.011453+08:00"
     },
     {
       "rank": 4,
