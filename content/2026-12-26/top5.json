@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "pingdotgg/t3os",
+      "score": 94,
+      "reason": "An innovative operating system tailored specifically for managing autonomous AI agents and local infrastructure hardware.",
+      "why_interesting_today": "AI agent workflows are moving beyond simple chat interfaces into physical and local execution environments; t3os provides a dedicated sandbox for running agents locally on mini-PCs and homelabs.",
+      "why_developers_should_care": "Developers building agentic workflows need dedicated control planes and self-hosted environments to manage tool execution securely and efficiently.",
+      "momentum": "Strong early developer interest and adoption in the agentic systems and self-hosted niche.",
+      "novelty": "Bridges the gap between physical local hardware (homelabs/mini-PCs) and autonomous agent orchestration."
+    },
+    {
+      "rank": 2,
+      "name": "BreadJS/elnino",
+      "score": 89,
+      "reason": "A high-momentum systems and security project delivering an explicit jailbreak suite for recent PS5 firmware versions.",
+      "why_interesting_today": "Showing massive daily star growth and significant traction in the hardware hacking and console security research communities.",
+      "why_developers_should_care": "Offers fascinating technical insights into low-level firmware security, vulnerability research, and systems exploitation engineering.",
+      "momentum": "Exceptional surge in star and fork growth over a very short window.",
+      "novelty": "Addresses cutting-edge hardware firmware vulnerabilities for modern mainstream consoles."
+    },
+    {
+      "rank": 3,
+      "name": "context-dot-dev/blood-browser",
+      "score": 88,
+      "reason": "A unique headless browser implementation designed for scraping, automation, and Model Context Protocol (MCP) integrations.",
+      "why_interesting_today": "Combines multiple automation paradigms—including Playwright, Puppeteer, Selenium, and CDP—into a single compact architecture.",
+      "why_developers_should_care": "Simplifies web scraping and browser automation stacks by uniting fragmented tooling into an integrated, lightweight interface.",
+      "momentum": "Solid organic interest from developers working on web automation and LLM tool use.",
+      "novelty": "Consolidates diverse browser automation frameworks and MCP support into a unified tool."
+    },
+    {
+      "rank": 4,
+      "name": "khang99kl/ai-pentest",
+      "score": 85,
+      "reason": "An AI-powered web security evaluation and penetration testing toolkit featuring automated fuzzing, AST analysis, and compliance report generation.",
+      "why_interesting_today": "Automated security tooling is shifting toward LLM-driven reconnaissance and passive vulnerability discovery.",
+      "why_developers_should_care": "Provides security engineers and developers with a comprehensive toolkit to audit web applications and generate structured compliance reports automatically.",
+      "momentum": "Steady growth in security and penetration testing circles.",
+      "novelty": "Integrates AST parsing with AI-driven parameter fuzzing and multi-format security reporting."
+    },
+    {
+      "rank": 5,
+      "name": "vunokfertoas/codex-jailbreak",
+      "score": 82,
+      "reason": "A targeted repository exploring LLM security boundaries, system prompt engineering, and security evasion vectors for Codex models.",
+      "why_interesting_today": "LLM safety guardrails and prompt security remain a critical point of research and ongoing evaluation for AI developers.",
+      "why_developers_should_care": "Highlights how model instructions can be tested, bypassed, or hardened against advanced prompt injection vectors.",
+      "momentum": "Consistent activity and community contributions around AI security research.",
+      "novelty": "Focuses specifically on the vulnerability assessment and prompt boundary testing of code-generation models."
+    }
+  ]
+}
