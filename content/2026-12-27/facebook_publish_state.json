@@ -26,8 +26,8 @@
       "caption": "Tired of Chromium eating all your RAM just to scrape a few pages? 🛑\n\nMeet Blood Browser: an entire headless browser packed into a single 26 MB file written completely from scratch in Blood. It is designed to give you lightning-fast scraping, automation, and AI workflows without the massive resource bloat of standard browsers. 🚀\n\n🔥 Key Features:\n• Ultra-Lightweight: Weighs in at just 26 MB on disk and uses a fraction of the memory required by Chromium during scale crawls.\n• Drop-In Compatibility: Reuse your existing Playwright, Puppeteer, and Selenium scripts by connecting over standard CDP or WebDriver endpoints.\n• Built-In MCP Server: Empowers AI assistants like Claude Code, Codex, and Cursor to natively browse and interact with web pages.\n• Powerful CLI: Instantly extract HTML, clean markdown, pull links, evaluate scripts, and capture PDFs from the command line.\n\nWhether you are running high-density web crawling operations that render complex JavaScript without exhausting server memory, or building agentic AI workflows, Blood Browser drops right into your existing pipelines. \n\nCheck it out on GitHub:\nhttps://github.com/context-dot-dev/blood-browser\n\n👇 Drop a comment below: What is the most memory-heavy browser automation task you are currently dealing with? Let us know and share this with a fellow developer who needs to slim down their tech stack!\n\n#WebScraping #Automation #AI #SoftwareDevelopment #DevOps #OpenSource",
       "image_file": "3_context-dot-dev_blood-browser.png",
       "photo_id": "122141242443476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122141316189476221",
+      "published_at": "2026-12-27T15:00:52.803806+08:00"
     },
     {
       "rank": 4,
