@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "morluto/rea",
+      "score": 96,
+      "reason": "An exceptionally ambitious reverse engineering and app analysis framework integrating with modern AI agent skills and MCP (Model Context Protocol).",
+      "why_interesting_today": "It bridges traditional low-level binary and app analysis with modern LLM workflows (like Claude Code and custom agent skills), driving massive engagement.",
+      "why_developers_should_care": "Allows developers and security researchers to orchestrate complex reverse engineering tasks automatically across Android, Linux, and native binaries via AI agents.",
+      "momentum": "Extremely high star and fork growth with active pushes and robust topic integration.",
+      "novelty": "High; successfully merging deep reverse engineering down to native binaries with modern AI agent protocols."
+    },
+    {
+      "rank": 2,
+      "name": "everettjf/PocketNT",
+      "score": 91,
+      "reason": "A fascinating user-mode NT kernel implementation designed to run Windows ARM64 programs natively on Android without virtual machines, translation, or JIT.",
+      "why_interesting_today": "Pushing the boundaries of cross-architecture compatibility layers with zero-overhead execution approaches.",
+      "why_developers_should_care": "Offers deep systems-level insights into kernel architecture, OS emulation, and running native binaries across divergent mobile and desktop runtimes.",
+      "momentum": "Solid early traction and active development momentum for a systems engineering project.",
+      "novelty": "Very high; native execution of NT binaries on Android without emulation overhead is a distinct technical feat."
+    },
+    {
+      "rank": 3,
+      "name": "anomalyco/bloodshot",
+      "score": 88,
+      "reason": "A novel, code-first film studio project written in C under the quirky guise of 'Blood'.",
+      "why_interesting_today": "Capturing massive organic star growth and curiosity due to its unusual premise and domain-specific approach.",
+      "why_developers_should_care": "Demonstrates creative application of low-level systems programming to media pipelines and programmatic film production.",
+      "momentum": "Explosive initial star velocity and consistent updates since its recent creation.",
+      "novelty": "High; combining low-level systems programming with a programmatic film studio concept is uniquely unconventional."
+    },
+    {
+      "rank": 4,
+      "name": "superdesk-one/superdesk",
+      "score": 85,
+      "reason": "An AI analytic desk and hybrid terminal built for tokenized assets, crypto, and real-world assets (RWA), complete with MCP server capabilities for AI agents.",
+      "why_interesting_today": "Directly taps into the convergence of financial trading terminals, real-world asset tracking, and Model Context Protocol (MCP) agent tooling.",
+      "why_developers_should_care": "Provides ready-made patterns for integrating LLM agents with multi-exchange financial data streams and custom screening tools.",
+      "momentum": "Strong interest from developers exploring agentic trading and financial MCP implementations.",
+      "novelty": "Moderate-high; synthesizing multi-market crypto/RWA data with agentic MCP servers into a unified terminal interface."
+    },
+    {
+      "rank": 5,
+      "name": "cihataykas/talktofit-3d-exercises",
+      "score": 82,
+      "reason": "A comprehensive open-source collection of 680 3D exercise models covering male and female anatomies, complete with cross-platform players for web, iOS, and Android.",
+      "why_interesting_today": "Fills a major practical gap for developers building fitness, health, or physical therapy applications requiring detailed 3D visual assets.",
+      "why_developers_should_care": "Saves hundreds of hours of design and modeling work by providing ready-to-use 3D exercise assets and multi-platform rendering setups.",
+      "momentum": "Healthy fork and star activity driven by immediate practical utility in the health-tech space.",
+      "novelty": "Moderate; providing a large-scale open asset library with multi-platform players for fitness developers."
+    }
+  ]
+}
