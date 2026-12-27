@@ -44,8 +44,8 @@
       "caption": "Want to see how local configuration switch tools manipulate system prompt layers, execution overrides, and sandbox boundaries in command-line LLM interfaces? 🤖⚡️\n\nBuilding or securing CLI AI agents often means fighting rigid safety defaults when you need to run experimental research. \n\nEnter codex-jailbreak: a local command-line utility designed to manage and toggle four distinct configuration layers of the OpenAI Codex CLI—approval policies, sandbox modes, model instructions, and execution overrides. By modifying these four switches through a local state file, developers can quickly alternate between strict safety defaults and unrestricted execution states.\n\nKey Features:\n⚙️ Four-stage configuration toggles controlling approval policies, sandbox modes, model instructions, and execution overrides\n📂 Local state management that writes adjustments to a local JSON configuration file without making network requests\n💻 Simple CLI interface supporting straightforward commands for status inspection, enabling, and disabling configuration states\n🌐 Cross-host architecture designed to fit multiple developer environments and harness configurations\n\nWhy it matters: Understanding how command-line agents handle configuration overrides and sandbox modes helps developers design more resilient guardrails and robust client-side validation logic. It offers a practical reference for managing local configuration states and testing system prompt boundaries programmatically.\n\nCheck it out on GitHub:\nhttps://github.com/vunokfertoas/codex-jailbreak\n\nDrop a comment below: How do you handle configuration switches and guardrails in your AI CLI workflows? 👇 Star the repo and start testing your system prompt boundaries today!\n\n#ArtificialIntelligence #AISafety #LLM #PromptEngineering #DeveloperTools #OpenSource #Coding",
       "image_file": "5_vunokfertoas_codex-jailbreak.png",
       "photo_id": "122141242533476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122141391483476221",
+      "published_at": "2026-12-27T23:00:45.661115+08:00"
     }
   ]
 }
