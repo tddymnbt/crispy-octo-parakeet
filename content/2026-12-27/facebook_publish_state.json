@@ -35,8 +35,8 @@
       "caption": "Tired of spending hours on manual security audits and false positives in your web apps? 🛡️\n\nMeet ai-pentest, a comprehensive Python toolkit built to automate authorized web security testing, JS AST analysis, and multi-format vulnerability reporting! 🚀\n\nThe Problem:\nTraditional security testing often involves tedious manual code reviews, endless configuration checks, and noisy scanners that flood you with false positives. Securing modern SPAs, APIs, and complex auth flows requires a smarter, automated approach before code hits production.\n\nHow ai-pentest Solves It:\nThis toolkit streamlines your security workflow by combining passive checks, static analysis of frontend JavaScript using tree-sitter AST, API endpoint enumeration, and advanced fuzzing into a single pipeline. \n\n🔥 Key Features:\n• Deep Coverage: Test for XSS, DOMXSS, OAuth flaws, race conditions, WebSocket security, cache issues, and rate-limiting enforcement.\n• Smart Verification: Built-in verification and replay module minimizes false positives so you only focus on real risks.\n• Flexible Reporting: Export analysis results instantly to HTML, JSON, DOCX, SARIF, and PDF formats for compliance and internal audits.\n\n👨‍💻 Built for Devs & Security Engineers:\nIntegrate this toolkit directly into your local testing environments or CI/CD pre-release pipelines using SARIF to catch misconfigurations and broken authorization logic early.\n\n👉 Check out the repo and start automating your security testing today:\nhttps://github.com/khang99kl/ai-pentest\n\nDrop a comment below or tag a security teammate who needs to see this! 👇\n\n#CyberSecurity #AppSec #PenetrationTesting #Python #DevSecOps #OpenSource #SoftwareEngineering",
       "image_file": "4_khang99kl_ai-pentest.png",
       "photo_id": "122141242485476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122141351685476221",
+      "published_at": "2026-12-27T19:00:42.039951+08:00"
     },
     {
       "rank": 5,
