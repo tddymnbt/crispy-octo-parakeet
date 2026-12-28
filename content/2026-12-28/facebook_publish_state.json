@@ -35,8 +35,8 @@
       "caption": "🚀 Superdesk bridges real-world financial assets and crypto markets into a single hybrid trading terminal with native Model Context Protocol support for AI agents.\n\nBuilding financial tools means dealing with fragmented data silos. TradFi stocks, real-world assets (RWA), pre-IPO markets, and crypto data live in completely separate ecosystems, making unified analysis a massive headache.\n\nSuperdesk solves this fragmentation by aggregating everything into a unified analytic desk featuring 20 distinct market radars, live charts, and real-time alerts. \n\n🔥 Key Developer Features:\n• Unified TradFi and Crypto Screening: Track tokenized stocks and perpetuals alongside real share prices across multiple providers in one place.\n• Native MCP Server Integration: Enable AI agents and assistants like Claude and Cursor to query real-time market radars directly.\n• Comprehensive Monitoring: Utilize 20 specialized radars spanning market dynamics, technical signals, capital flows, and crowd sentiment.\n• Multi-Channel Access: Access via web browsers, Telegram bot alert integrations, and programmatic live WebSocket data feeds.\n\n💡 Why Fintech Devs & AI Engineers Love It:\nLeverage the repository's MCP server capabilities and free Claude skills to immediately hook AI agents into live financial datasets without needing complex custom API integrations. Build autonomous trading assistants that analyze token unlocks and whale accumulation, or set up automated Telegram notification pipelines for market regime shifts.\n\n📂 Check out the repository:\nhttps://github.com/superdesk-one/superdesk\n\n👇 Drop a comment below if you are building autonomous trading bots or integrating AI assistants into your financial stack!\n\n#Fintech #AI #TradingBots #OpenSource #DeveloperTools #MCP #Crypto #TradFi",
       "image_file": "4_superdesk-one_superdesk.png",
       "photo_id": "122141469435476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122141561673476221",
+      "published_at": "2026-12-28T19:00:43.996461+08:00"
     },
     {
       "rank": 5,
