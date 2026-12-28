@@ -1,0 +1,54 @@
+{
+  "top_repositories": [
+    {
+      "rank": 1,
+      "name": "NousResearch/hermes-agent",
+      "score": 96,
+      "reason": "High-velocity AI agent framework built by a respected research lab, showing massive star growth and strong developer engagement.",
+      "why_interesting_today": "Autonomous coding agents and personalized AI workflows are dominating technical conversations, and Hermes Agent positions itself directly in this space.",
+      "why_developers_should_care": "Provides an adaptable, evolving AI agent architecture that can integrate with various foundational models (Claude, GPT, etc.) for advanced coding and automation tasks.",
+      "momentum": "Extremely high daily star and fork growth (284 stars, 121 forks).",
+      "novelty": "High; represents the bleeding edge of self-growing, modular AI agent systems."
+    },
+    {
+      "rank": 2,
+      "name": "anomalyco/opencode",
+      "score": 93,
+      "reason": "An open-source coding agent written in Rust, combining high-performance tooling with modern LLM workflows.",
+      "why_interesting_today": "Developers are eagerly looking for fast, open-source alternatives to proprietary coding assistants.",
+      "why_developers_should_care": "Written in Rust, it promises high performance and memory safety while serving as a fully extensible coding agent.",
+      "momentum": "Outstanding momentum with 368 new stars and 73 forks.",
+      "novelty": "Moderate-high; bridges low-level systems programming (Rust) with high-level AI coding workflows."
+    },
+    {
+      "rank": 3,
+      "name": "rysana-os/ftlc",
+      "score": 88,
+      "reason": "A newly emerged C and C++ compiler capturing significant attention from systems programmers and compiler enthusiasts.",
+      "why_interesting_today": "New compiler tooling always generates intense curiosity among systems engineers looking for speed, alternative architectures, or cleaner codebases.",
+      "why_developers_should_care": "Offers a fresh take on C/C++ compilation, which could impact build times, diagnostic messages, or toolchain flexibility.",
+      "momentum": "Rapid breakout momentum with over 302 star growth right out of the gate.",
+      "novelty": "High; building a modern C/C++ compiler is a massive technical undertaking."
+    },
+    {
+      "rank": 4,
+      "name": "imetn/homelab-os",
+      "score": 82,
+      "reason": "A self-hosted OpenWrt gateway console targeting the rapidly growing homelab and networking community.",
+      "why_interesting_today": "Self-hosting and home network optimization continue to be passionate hobbyist spaces where developers love clean dashboards.",
+      "why_developers_should_care": "Streamlines router management and gateway controls with a modern dashboard built in Go.",
+      "momentum": "Solid organic adoption within the self-hosted niche.",
+      "novelty": "Moderate; a well-packaged solution for an existing workflow."
+    },
+    {
+      "rank": 5,
+      "name": "brocketdesign/cat-cursor",
+      "score": 79,
+      "reason": "A delightful macOS menubar application that replaces the standard pointer with an animated animal.",
+      "why_interesting_today": "Adds a touch of whimsy and customization to the developer desktop experience, proving popular for its playful UX.",
+      "why_developers_should_care": "Showcases clean Swift menubar application development and native macOS UI customization.",
+      "momentum": "Steady appeal and strong community interest for macOS power users.",
+      "novelty": "Moderate-high; highly unique utility focused purely on developer delight and aesthetic customization."
+    }
+  ]
+}
