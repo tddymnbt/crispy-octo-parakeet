@@ -44,8 +44,8 @@
       "caption": "Building a fitness or physical therapy app and tired of bloating your bundle size with massive video files for every single workout? 🏋️‍♂️📱\n\nCheck out TalkToFit 3D Exercises: an open-source library of 680 programmatic 3D exercise models with cross-platform players built specifically for web, iOS, and Android! 🚀\n\nInstead of relying on heavy videos or bulky motion capture data, this project renders movements programmatically at roughly 160 KB per exercise. It gives mobile and frontend developers everything needed to drop lightweight, GPU-accelerated 3D animations directly into production apps.\n\n🔥 Key Features:\n• Programmatic 3D animation system generating ultra-lightweight files (~160 KB each)\n• Dedicated native players for Web (Three.js), iOS (Swift/RealityKit), and Android (OpenGL ES/Jetpack Compose)\n• Anatomical visualizers for male and female body models, single-muscle highlighting, and side-by-side comparisons of correct form versus common mistakes\n• Automated testing pipelines validating every exercise across multiple environments\n\nWhether you are building a commercial personal training app or a web-based physical therapy prescription portal, this library saves hundreds of hours of design and video production work. Plus, it comes under a permissive MIT license for commercial use!\n\n👉 Explore the repo and integrate it today:\nhttps://github.com/cihataykas/talktofit-3d-exercises\n\nWhat's the most annoying performance bottleneck you've faced when building fitness apps? Drop a comment below and let's discuss! 👇\n\n#OpenSource #WebDev #iOSDev #AndroidDev #ThreeJS #Swift #JetpackCompose #FitnessTech #SoftwareEngineering",
       "image_file": "5_cihataykas_talktofit-3d-exercises.png",
       "photo_id": "122141469477476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122141604933476221",
+      "published_at": "2026-12-28T23:00:46.825181+08:00"
     }
   ]
 }
