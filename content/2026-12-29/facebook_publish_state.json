@@ -26,8 +26,8 @@
       "caption": "Tired of waiting around for GCC and Clang to compile your massive C and C++ codebases? Meet FTLC, a high-performance C23 and C++23 compiler built to eliminate slow build cycles, heavy toolchain dependencies, and frustrating error messages once and for all. 🚀\n\nFTLC is a blazing-fast, drop-in modern compiler featuring its own integrated runtime and library. It leverages multi-core compilation out of the box to compile natively straight to machine code, while shipping as a completely standalone static executable with zero external dependencies for Linux, macOS, Windows, and WebAssembly. ⚡\n\nHere is why systems programmers, game developers, and performance-critical software architects are making the switch:\n\n🔥 Multi-Core Optimization: Compiles utilizing all available CPU cores by default to drastically shrink your CI/CD pipelines and local build loops.\n🧩 Zero-Cost Native Plugins: Extend the compilation pipeline with custom logic running at native speeds before the optimizer kicks in—perfect for custom AST transformations, schemas, or DSL rules.\n💡 Advanced Diagnostics: Get clean error handling featuring automated fixes, built-in lints, and JSON output formatting for seamless integration with your favorite external tools.\n\nReady to supercharge your C and C++ development workflow? Check out the repo, drop a star, and try it out today:\n\nhttps://github.com/rysana-os/ftlc\n\nWhat is the longest part of your current build pipeline? Let us know in the comments below! 👇\n\n#SoftwareEngineering #SystemsProgramming #Cpp #C23 #DevTools #OpenSource #GitHub",
       "image_file": "3_rysana-os_ftlc.png",
       "photo_id": "122141683713476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122141749509476221",
+      "published_at": "2026-12-29T15:00:56.054095+08:00"
     },
     {
       "rank": 4,
