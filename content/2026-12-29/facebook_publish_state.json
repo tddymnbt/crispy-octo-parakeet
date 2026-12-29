@@ -44,8 +44,8 @@
       "caption": "Tired of the same boring system mouse pointer during those long coding sessions? Inject some playful whimsy into your daily workflow! 🐾\n\nMeet Cat Cursor, a desktop app that replaces your standard pointer with a responsive, animated animal companion—like a cat, fox, or bunny—that chases your mouse, interacts with toys, and reacts to your clicks and scrolling. \n\nBeyond adding a touch of delight to your workstation, this repo is a goldmine for desktop and frontend devs. It serves as a lightweight, clean reference implementation for building native screen-overlay tools using Swift (macOS) and C# (Windows) without heavy framework overhead.\n\n✨ Notable Features:\n• GPU-accelerated rendering and custom rigging engines via native Swift and C# implementations\n• Extensive character customization (colors, patterns, ears, tails, accessories, or custom emojis/images)\n• Interactive toy system where idle animals play with yarn, wind-up mice, and feathers\n• Superpower mechanics triggering lightning, fire, ice, and shadow smoke effects during fast movement\n\nWhether you want to personalize your local dev environment to reduce fatigue or study clean native rendering architecture and screen utility structures, this project is worth a spin.\n\nCheck it out on GitHub:\nhttps://github.com/brocketdesign/cat-cursor\n\nWhat's your favorite way to customize your local dev setup? Drop a comment below and star the repo if you're adding this to your machine today! 👇\n\n#SoftwareDevelopment #Swift #CSharp #OpenSource #DeveloperExperience #UIDesign #MacOS #WindowsDev",
       "image_file": "5_brocketdesign_cat-cursor.png",
       "photo_id": "122141683815476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122141823051476221",
+      "published_at": "2026-12-29T23:00:42.179814+08:00"
     }
   ]
 }
