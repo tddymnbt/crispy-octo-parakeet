@@ -17,8 +17,8 @@
       "caption": "Tired of relying on closed-source, proprietary AI coding assistants that lock you into their ecosystem? Take full control of your AI-assisted development with OpenCode, a high-performance open-source coding agent designed to replace them! 🚀\n\nDevelopers often struggle with AI tools that lack flexibility, run too slow, or risk modifying code without permission. OpenCode solves this by providing a high-performance, open-source AI coding agent and terminal user interface that combines modern LLM workflows directly with your local development environment, helping you write, analyze, and refactor code seamlessly.\n\n🔥 Notable Features:\n• Dual-Agent Architecture: Instantly switch between a full-access build agent and a read-only plan agent using the Tab key.\n• Cross-Platform Support: Run natively via desktop applications or through a versatile CLI available via npm, Homebrew, Arch Linux, Nix, and custom installation scripts.\n• Internal General Subagents: Invoke `@general` for complex searches and multi-step execution tasks.\n• Extensive Multilingual Support: Documentation available in over twenty languages.\n\nWhether you want to explore unfamiliar codebases safely using the read-only plan agent to analyze logic without accidental file modifications, or accelerate feature implementation locally using the full-access build agent, OpenCode gives you ultimate freedom and granular safety controls.\n\nCheck it out on GitHub:\nhttps://github.com/anomalyco/opencode\n\n👇 Drop a comment below: What is your current go-to setup for AI-assisted coding, and what would you build first with a fully open-source agent? Like and share with your dev network!\n\n#OpenSource #AI #SoftwareEngineering #CodingCommunity #Developers #OpenCode",
       "image_file": "2_anomalyco_opencode.png",
       "photo_id": "122141683677476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122141717301476221",
+      "published_at": "2026-12-29T11:00:41.812742+08:00"
     },
     {
       "rank": 3,
