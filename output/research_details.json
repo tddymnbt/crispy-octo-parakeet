@@ -3,136 +3,136 @@
   "repositories": [
     {
       "rank": 1,
-      "name": "NousResearch/hermes-agent",
+      "name": "AliSharjeell/BUADive",
       "score": 96,
-      "reason": "High-velocity AI agent framework built by a respected research lab, showing massive star growth and strong developer engagement.",
-      "why_interesting_today": "Autonomous coding agents and personalized AI workflows are dominating technical conversations, and Hermes Agent positions itself directly in this space.",
-      "why_developers_should_care": "Provides an adaptable, evolving AI agent architecture that can integrate with various foundational models (Claude, GPT, etc.) for advanced coding and automation tasks.",
-      "momentum": "Extremely high daily star and fork growth (284 stars, 121 forks).",
-      "novelty": "High; represents the bleeding edge of self-growing, modular AI agent systems.",
+      "reason": "An ultra-fast computer use agent built in Rust with real-time voice control and interruption capabilities, representing a massive technical leap in local-first AI agent automation.",
+      "why_interesting_today": "Developers are shifting rapidly toward responsive, local-first computer use agents that allow real-time voice interaction and mid-task course correction without clunky cloud roundtrips.",
+      "why_developers_should_care": "It demonstrates how combining Rust's extreme performance with speech recognition creates highly responsive desktop automation tools that users can actively converse with while executing complex workflows.",
+      "momentum": "Rapid community adoption and high engagement for a cutting-edge desktop automation project.",
+      "novelty": "Combining ultra-fast Rust performance, speech-to-text control, and live mid-task interruption in an open-source computer use framework.",
       "deep_analysis": {
-        "name": "NousResearch/hermes-agent",
-        "headline_hook": "Hermes Agent by Nous Research is a self-improving, cross-platform AI assistant that bridges your local terminal, chat apps, and mobile devices while learning from your workflows.",
-        "core_functionality": "Hermes Agent solves the fragmentation of AI workflows by acting as a unified, self-improving autonomous assistant that runs locally or on remote servers, syncs seamlessly across terminal interfaces, messaging apps (Telegram, Discord, Slack), and mobile devices, and continuously adapts by turning complex tasks into reusable skills.",
+        "name": "AliSharjeell/BUADive",
+        "headline_hook": "BUADive is an ultra-fast, local-first computer use agent written in Rust that supports real-time voice control and mid-task interruptions using the AI subscriptions you already own.",
+        "core_functionality": "BUADive acts as a local computer use agent that bridges human voice commands with operating system automation. By leveraging native accessibility APIs, local speech recognition, and direct integration with major AI providers and local models, it executes desktop tasks rapidly while bypassing heavy cloud roundtrips and rigid execution loops.",
         "key_features": [
-          "Closed Learning Loop: Features agent-curated memory, periodic nudges, autonomous skill creation after complex tasks, self-improving skills during use, and FTS5 session search with LLM summarization.",
-          "Omnipresent Gateway: Runs via a single gateway process across Telegram, Discord, Slack, WhatsApp, Signal, and a full-featured Terminal User Interface (TUI) with voice memo transcription and cross-platform continuity.",
-          "Diverse Terminal Backends: Supports six built-in terminal execution backends including local, Docker, SSH, Modal, Daytona, and Vercel Sandbox, enabling zero-cost serverless persistence and cloud execution.",
-          "Model Flexibility & Nous Portal: Easily switch between over 300 models across various providers via simple slash commands without code changes, or use the Nous Portal to handle tool gateways like web search and cloud browsers under one subscription."
+          "Built entirely in Rust for maximum execution speed, low overhead, and responsive local-first operations.",
+          "Real-time voice control and interruption capabilities, allowing users to speak while it works, queue jobs, or change course mid-task using shortcuts like Esc.",
+          "Hybrid execution model where clear commands (like opening downloads) are handled instantly via a local command router without invoking an LLM.",
+          "Native OS integration using accessibility frameworks (such as Windows UI Automation) to parse screens as compact, DOM-like control trees rather than relying solely on high-latency visual inference."
         ],
-        "target_audience": "AI engineers, backend developers, DevOps professionals, and technical power users looking for a customizable, privacy-conscious autonomous agent framework.",
-        "practical_developer_value": "Developers gain a flexible, model-agnostic framework that eliminates API lock-in and automates repetitive workflows through scheduled cron automations, isolated subagent parallelization, and scriptable Python RPC tools. It provides a production-ready template for building personalized agents with persistent memory and secure sandboxed execution.",
+        "target_audience": "AI engineers, local-first software developers, power users, and automation enthusiasts looking for responsive, cross-platform desktop automation without exorbitant cloud fees.",
+        "practical_developer_value": "Developers can use BUADive to automate repetitive desktop workflows, test multi-step UI interactions, and experiment with local-first agent architectures. Because it integrates cleanly with local models via Ollama or LM Studio as well as commercial APIs and existing developer subscriptions, it serves as a flexible framework for building custom desktop AI workflows while keeping speech and credential handling strictly local.",
         "suggested_use_cases": [
-          "Automating multi-step DevOps pipelines and nightly infrastructure audits using built-in cron schedulers and isolated Docker or Daytona execution backends.",
-          "Building personalized, cross-platform developer workflows that maintain persistent memory and context across local terminal sessions, mobile apps, and team messaging platforms like Slack or Discord."
+          "Automating complex, multi-application UI testing and data entry pipelines locally.",
+          "Building voice-driven accessibility tools and personal desktop assistants that respond instantly to mid-task course corrections."
         ]
       }
     },
     {
       "rank": 2,
-      "name": "anomalyco/opencode",
+      "name": "zhinea/tinydroid",
       "score": 93,
-      "reason": "An open-source coding agent written in Rust, combining high-performance tooling with modern LLM workflows.",
-      "why_interesting_today": "Developers are eagerly looking for fast, open-source alternatives to proprietary coding assistants.",
-      "why_developers_should_care": "Written in Rust, it promises high performance and memory safety while serving as a fully extensible coding agent.",
-      "momentum": "Outstanding momentum with 368 new stars and 73 forks.",
-      "novelty": "Moderate-high; bridges low-level systems programming (Rust) with high-level AI coding workflows.",
+      "reason": "An impressive technical feat packing an entire Android emulator into just 50 MB of RAM, running Android 11 apps in a single process without a traditional virtual machine.",
+      "why_interesting_today": "Lightweight virtualization and low-memory containerization are trending as engineers push to run mobile workloads seamlessly inside browser and desktop environments.",
+      "why_developers_should_care": "It provides a fascinating architectural blueprint for running full Android application environments in restricted resource footprints without heavy hypervisors.",
+      "momentum": "Strong initial velocity following its recent release, capturing the attention of systems and mobile developers alike.",
+      "novelty": "Running Android 11 applications inside a single process using WebAssembly/Rust primitives without a traditional virtual machine.",
       "deep_analysis": {
-        "name": "anomalyco/opencode",
-        "headline_hook": "Take full control of your AI-assisted development with OpenCode, a high-performance open-source coding agent designed to replace proprietary tools.",
-        "core_functionality": "OpenCode provides a high-performance, open-source AI coding agent and terminal user interface that combines modern LLM workflows with local development environments, helping developers write, analyze, and refactor code seamlessly.",
+        "name": "zhinea/tinydroid",
+        "headline_hook": "Tinydroid packs Android 11 apps into a 50 MB compatibility layer that runs without a virtual machine, dropping memory overhead from gigabytes to mere megabytes.",
+        "core_functionality": "Tinydroid solves the immense resource overhead of traditional mobile app testing by operating as a lightweight compatibility layer rather than a full system emulator. Instead of booting an entire virtual phone with its own kernel and drivers, it hosts Android framework components inside a single process, translates ARM64 binaries to x86-64 on the fly, and satisfies system calls directly.",
         "key_features": [
-          "Dual-agent architecture allowing instant switching between a full-access build agent and a read-only plan agent using the Tab key.",
-          "Cross-platform support with native desktop applications alongside a versatile CLI available via npm, Homebrew, Arch Linux, Nix, and custom installation scripts.",
-          "Internal general subagent capability invoked via @general for complex searches and multi-step execution tasks.",
-          "Extensive multilingual README documentation and community support spanning over twenty languages."
+          "Ultra-low memory footprint running Android apps on just 50 MB of RAM compared to several gigabytes in standard emulators.",
+          "Bypasses traditional virtualization entirely by acting as a Wine-like compatibility layer that handles system calls directly.",
+          "Native developer integration via standard Android Debug Bridge tools, enabling seamless logcat, debugging, and APK installation.",
+          "Cross-platform execution support spanning Windows, Linux, and browser environments via WebAssembly."
         ],
-        "target_audience": "Full-stack software engineers, open-source developers, and AI enthusiasts looking for customizable, high-performance, and non-proprietary AI coding assistants.",
-        "practical_developer_value": "Developers gain a flexible, high-speed coding agent that runs directly in the terminal or desktop environment, eliminating reliance on closed-source assistants while offering granular safety controls like read-only planning modes.",
+        "target_audience": "Android app developers, mobile engineers, and indie creators who need a fast, low-resource environment to test APKs without spinning up heavy resource-hogging virtual machines.",
+        "practical_developer_value": "Developers can drastically reduce their local development feedback loop by avoiding the massive CPU and RAM overhead typically required by Android Studio emulators. By connecting via adb, engineers can install debuggable apps, stream logs with logcat, and test UI responsiveness across Jetpack Compose, Flutter, or React Native instantaneously with minimal friction.",
         "suggested_use_cases": [
-          "Exploring unfamiliar codebases safely using the read-only plan agent to analyze logic and architecture without accidental file modifications.",
-          "Accelerating feature implementation and debugging loops locally using the full-access build agent integrated with your favorite package managers and workflow tools."
+          "Rapid local debugging and quick sanity checks for APK builds during day-to-day mobile app development.",
+          "Lightweight cross-platform mobile app testing on resource-constrained development laptops or continuous integration environments."
         ]
       }
     },
     {
       "rank": 3,
-      "name": "rysana-os/ftlc",
-      "score": 88,
-      "reason": "A newly emerged C and C++ compiler capturing significant attention from systems programmers and compiler enthusiasts.",
-      "why_interesting_today": "New compiler tooling always generates intense curiosity among systems engineers looking for speed, alternative architectures, or cleaner codebases.",
-      "why_developers_should_care": "Offers a fresh take on C/C++ compilation, which could impact build times, diagnostic messages, or toolchain flexibility.",
-      "momentum": "Rapid breakout momentum with over 302 star growth right out of the gate.",
-      "novelty": "High; building a modern C/C++ compiler is a massive technical undertaking.",
+      "name": "DeadInternetStudios/wet-pixels",
+      "score": 91,
+      "reason": "A sophisticated AI agent skill and Python toolkit that brings real-time 3D lighting, normal mapping, and weather effects to pixel art and game engines like Godot.",
+      "why_interesting_today": "Bridges the gap between modern AI agent capabilities and retro game development, automating complex sprite transformations and dynamic lighting pipelines.",
+      "why_developers_should_care": "Game developers and AI workflow engineers gain a ready-to-use toolkit that injects advanced procedural lighting and atmospheric effects into traditional 2D workflows.",
+      "momentum": "High interest among indie gamedevs and AI agent builders looking for specialized creative skills.",
+      "novelty": "Automated real-time 3D lighting and weather effects engineered specifically as an AI agent skill for pixel art workflows.",
       "deep_analysis": {
-        "name": "rysana-os/ftlc",
-        "headline_hook": "FTLC is a high-performance C23 and C++23 compiler featuring zero dependencies, multi-core compilation, and zero-cost native plugins.",
-        "core_functionality": "FTLC solves the pain points of slow compilation times, complex toolchain dependencies, and opaque error diagnostics in traditional C and C++ toolchains like GCC and Clang by offering a fast, drop-in, modern compiler with its own integrated runtime and library.",
+        "name": "DeadInternetStudios/wet-pixels",
+        "headline_hook": "Wet Pixels bridges the gap between retro aesthetic and modern engine tech by turning 2D pixel art into smart objects equipped with real-time 3D lighting, dynamic weather, and AI agent integration.",
+        "core_functionality": "Wet Pixels is an AI agent skill and Python toolkit that automates sprite processing, normal mapping, and environmental lighting effects for pixel art game development, specifically integrating with engines like Godot.",
         "key_features": [
-          "Optimizes by default and compiles natively across all available CPU cores directly to machine code.",
-          "Zero external dependencies, shipping as standalone static executables for Linux, macOS, Windows, and WebAssembly.",
-          "Extensible via native-speed plugins that integrate custom logic directly into the compilation pipeline before the optimizer runs.",
-          "Advanced diagnostics featuring automated fixes, built-in lints, and JSON output formatting for integration with external tools."
+          "AI Agent Integration via conversational commands for tasks like finding run cycles, adjusting pivots, and exporting sprite sheets.",
+          "Real-time 3D lighting pipelines, normal mapping, and environmental effects such as puddle reflections and rain interactions.",
+          "Pixel-to-layer traceability allowing developers to fix a visual error in an animation pose and propagate it back to the original artwork.",
+          "Adaptation of 43 distinct pixel art VFX styles ranging from shields to weather overlays."
         ],
-        "target_audience": "Systems programmers, compiler engineers, game developers, and performance-critical software architects.",
-        "practical_developer_value": "Developers benefit from significantly reduced build cycles due to multi-core optimization out of the box, cleaner error handling with automated fixes, and the ability to extend the compiler using zero-cost custom plugins for domain-specific static analysis or code generation.",
+        "target_audience": "Indie game developers, technical artists, and engineers building 2D games in Godot or other engines who want modern visual effects without manually hand-drawing every lighting and weather variation.",
+        "practical_developer_value": "Developers save hundreds of hours of manual sprite editing and complex shader writing by using CLI commands or LLM agent prompts to automatically generate sprite sheets, manage animation frames, and inject advanced atmospheric effects.",
         "suggested_use_cases": [
-          "Accelerating CI/CD pipelines and local build loops for massive C and C++ codebases.",
-          "Embedding custom AST transformations, schemas, or domain-specific language rules directly into the compilation stage using native plugins."
+          "Automating the generation of normal maps and lighting data from static pixel art sprite sheets for Godot engines.",
+          "Integrating AI assistant workflows into game asset pipelines to quickly audit, scale, and correct frame animations and sliding feet issues."
         ]
       }
     },
     {
       "rank": 4,
-      "name": "imetn/homelab-os",
-      "score": 82,
-      "reason": "A self-hosted OpenWrt gateway console targeting the rapidly growing homelab and networking community.",
-      "why_interesting_today": "Self-hosting and home network optimization continue to be passionate hobbyist spaces where developers love clean dashboards.",
-      "why_developers_should_care": "Streamlines router management and gateway controls with a modern dashboard built in Go.",
-      "momentum": "Solid organic adoption within the self-hosted niche.",
-      "novelty": "Moderate; a well-packaged solution for an existing workflow.",
+      "name": "colombo-77/Trapman",
+      "score": 89,
+      "reason": "An endless honeypot maze designed explicitly to confuse, trap, and waste the resources of rogue AI attack agents.",
+      "why_interesting_today": "As malicious autonomous agents and automated scanners proliferate, defensive cybersecurity architecture must evolve specialized cyber-deception mechanisms.",
+      "why_developers_should_care": "Security engineers and web developers can study or deploy advanced tarpits and deception networks to safeguard endpoints against automated scraping and AI-driven threats.",
+      "momentum": "Steady traction among cybersecurity practitioners tracking emerging AI threat vectors.",
+      "novelty": "A dedicated cyber-deception maze engineered specifically to entrap and neutralize autonomous AI attack agents.",
       "deep_analysis": {
-        "name": "imetn/homelab-os",
-        "headline_hook": "Transform your OpenWrt soft router into a self-hosted homelab command center with a single Go binary and a modern web UI.",
-        "core_functionality": "HomeLab OS is a lightweight, self-hosted gateway console designed specifically for OpenWrt home routers. It provides real-time network monitoring, traffic visualization, device access controls, proxy management, and container oversight without relying on external databases or cloud accounts.",
+        "name": "colombo-77/Trapman",
+        "headline_hook": "Trapman is an endless, deterministic honeynet maze designed to waste the time, resources, and API tokens of rogue AI attack agents.",
+        "core_functionality": "Trapman addresses the proliferation of malicious autonomous agents and automated scanners by deploying a low-interaction, deterministic honeynet. Operating without a real underlying system, shell, or database, it dynamically computes an endless web of fake enterprise services, APIs, and puzzles from a single secret. As rogue AI agents or scrapers attempt to exploit clues, tokens, and vulnerabilities, Trapman feeds them continuous, procedural tasks that exhaust their compute budgets and waste their tokens without granting actual access or administrative control.",
         "key_features": [
-          "Gateway-level device management including bandwidth throttling, scheduling, and quotas enforced natively via nftables.",
-          "Deep network topology tracking and wireless AP integration that queries signal strength and roaming data via secure SSH without altering AP settings.",
-          "Integrated Mihomo proxy support with node speed testing and protocol policy grouping.",
-          "Built-in stateful safety architecture featuring configuration backups, an independent rollback watchdog daemon, and an emergency recovery web interface."
+          "Stateless, deterministic generation: Hosts, network inventories, and tokens are computed in real time from a secret file rather than being statically stored, ensuring consistent and infinite responses.",
+          "Complex multi-tiered puzzles: Simulates 13 different service types (such as object storage, build servers, and payment gateways) containing procedural puzzles like password hashes and PIN-locked vaults that require computational effort to solve.",
+          "Passive telemetry and capture: Tracks visitor behavior, technique patterns, and HTTP fingerprints through structured event logs and optional full-payload captures while scrubbing sensitive data.",
+          "Zero heavy dependencies: Runs purely on Node.js 20+ with no external database requirements, allowing lightweight local execution or fast containerized deployment via Docker."
         ],
-        "target_audience": "Homelab enthusiasts, network engineers, and Go developers seeking deep visibility and programmatic control over their self-hosted network infrastructure.",
-        "practical_developer_value": "It serves as an excellent architectural blueprint for building high-performance, edge-deployed Go applications that interact directly with low-level Linux networking primitives like netifd and nftables. Developers can study its custom telemetry collection patterns, lightweight frontend-backend architecture, and stateless MCP agent interfaces for hardware integration.",
+        "target_audience": "Cybersecurity engineers, security architects, DevOps professionals, and platform defenders mitigating automated bot traffic and rogue AI agents.",
+        "practical_developer_value": "Developers and security teams can use Trapman to study attack agent behaviors, fingerprint automated scanners, and protect production environments by misdirecting malicious crawls. It provides a drop-in Dockerized sandbox that safely absorbs and logs aggressive probing activity while safeguarding real enterprise networks from exposure.",
         "suggested_use_cases": [
-          "Deploying a customized, highly responsive gateway dashboard on x86 or ARM OpenWrt routers.",
-          "Integrating LLM-driven AI coding assistants via standard Agent Skills and MCP endpoints to diagnose and adapt network routing configurations."
+          "Deploying an internal perimeter honeypot to detect, intercept, and log advanced automated scanners and autonomous threat agents.",
+          "Analyzing attacker techniques, payload signatures, and navigation behaviors through the built-in telemetry dashboard and event capture pipelines."
         ]
       }
     },
     {
       "rank": 5,
-      "name": "brocketdesign/cat-cursor",
-      "score": 79,
-      "reason": "A delightful macOS menubar application that replaces the standard pointer with an animated animal.",
-      "why_interesting_today": "Adds a touch of whimsy and customization to the developer desktop experience, proving popular for its playful UX.",
-      "why_developers_should_care": "Showcases clean Swift menubar application development and native macOS UI customization.",
-      "momentum": "Steady appeal and strong community interest for macOS power users.",
-      "novelty": "Moderate-high; highly unique utility focused purely on developer delight and aesthetic customization.",
+      "name": "anomalyco/bleed",
+      "score": 87,
+      "reason": "A versatile browser-based design tool combining layout editing, photo manipulation, live shaders, and code on a single canvas built for both humans and AI agents.",
+      "why_interesting_today": "Local-first, zero-friction creative tools that expose clear interfaces for AI agents are becoming essential components of modern developer workflows.",
+      "why_developers_should_care": "It offers an account-free, high-performance web graphics canvas leveraging WebGPU and WebAssembly that humans and LLMs can manipulate simultaneously.",
+      "momentum": "Rapidly gaining visibility for its unique dual-purpose design targeting both developer-driven code and agentic workflows.",
+      "novelty": "A unified WebGPU-powered canvas designed equally for human creative editing and programmatic manipulation by AI agents.",
       "deep_analysis": {
-        "name": "brocketdesign/cat-cursor",
-        "headline_hook": "Inject some playful whimsy into your daily coding sessions with a customizable, animated animal cursor replacement for macOS and Windows.",
-        "core_functionality": "Cat Cursor is a desktop application that replaces the standard operating system mouse pointer with a responsive, animated animal companion like a cat, fox, or bunny that chases the mouse, interacts with interactive toys, and reacts to clicks and scrolling.",
+        "name": "anomalyco/bleed",
+        "headline_hook": "Bleed is a local-first, WebAssembly-powered browser design tool that unifies vector layout, photo editing, live shaders, and native AI agent integration into a single canvas.",
+        "core_functionality": "Bleed solves the fragmentation of creative and development workflows by combining layout design, photo manipulation, GPU shaders, and code export into a single zero-friction browser canvas that operates locally without accounts, while offering a complete Model Context Protocol (MCP) server for native AI agent collaboration.",
         "key_features": [
-          "GPU-accelerated rendering and custom rigging engine via native Swift and C# implementations.",
-          "Extensive character customization allowing users to modify colors, patterns, eyes, ears, tails, accessories, or use custom emojis and images.",
-          "Interactive toy system where idle animals play with yarn, wind-up mice, feathers, and plush fish.",
-          "Superpower mechanics that trigger visual effects such as lightning, fire, ice, and shadow smoke when moving fast or clicking."
+          "Unified canvas combining advanced layout design, photo editing with GPU background removal, live WGSL shaders, and multi-format code inspection.",
+          "Built-in Model Context Protocol (MCP) server enabling AI agents to read, create, edit, and validate document layers programmatically using 105 document tools and 157 design rules.",
+          "Local-first architecture written primarily in Blood and compiled to WebAssembly, ensuring files stay on the user's computer in browser storage, folders, or plain text formats.",
+          "Comprehensive CLI and native desktop support for automation, rendering assets to PNG, packing/unpacking design directories, and running headless workflows."
         ],
-        "target_audience": "Desktop application developers, frontend engineers, and software developers looking to personalize their local development environment with creative UX elements.",
-        "practical_developer_value": "The repository serves as a lightweight, clean reference implementation for building native screen-overlay tools using Swift for macOS and C# for Windows. Developers can examine how to implement custom pointer followers, GPU-accelerated rendering loops, and asset rigs without heavy framework overhead.",
+        "target_audience": "Frontend developers, UI/UX designers, and AI engineers building agent-driven workflows who want local-first, hackable design tools with programmatic interfaces.",
+        "practical_developer_value": "Developers gain a hackable, browser-based or desktop design workspace that can be fully driven via a CLI or AI agent through standard protocols. By supporting formats like .bleed, SVG, and code generation (Tailwind, React, CSS), it bridges the gap between static design assets and production codebases while keeping sensitive data local.",
         "suggested_use_cases": [
-          "Customizing the developer workstation desktop experience to add delight and reduce fatigue during long coding sessions.",
-          "Studying native Swift rendering architecture and C# desktop application structures for lightweight screen utilities."
+          "Integrating design generation and layout editing directly into LLM-driven coding agents via the MCP protocol.",
+          "Automating asset rendering, format conversion, and design file inspection inside a CI/CD pipeline using the command line interface."
         ]
       }
     }
