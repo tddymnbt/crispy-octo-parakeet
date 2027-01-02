@@ -17,8 +17,8 @@
       "caption": "Tired of Android Studio emulators eating up all your RAM just to test a simple APK? 🛑\n\nMeet Tinydroid: a 50 MB compatibility layer that runs Android 11 apps without a virtual machine, dropping memory overhead from gigabytes to mere megabytes! 🚀\n\n🔥 The Problem Solved:\nTraditional mobile testing forces you to boot a heavy system emulator with its own kernel and drivers, destroying your local development feedback loop. Tinydroid bypasses virtualization entirely by acting as a Wine-like compatibility layer—hosting Android framework components in a single process, translating ARM64 binaries to x86-64 on the fly, and satisfying system calls directly.\n\n⚡ Key Features:\n• Ultra-Low Footprint: Run Android apps on just 50 MB of RAM.\n• Native Dev Integration: Connect via standard ADB tools for seamless logcat, debugging, and APK installation.\n• Cross-Platform Support: Run smoothly across Windows, Linux, and even browser environments via WebAssembly.\n• Instant Feedback: Test Jetpack Compose, Flutter, or React Native UI responsiveness instantly without resource-hogging VMs.\n\nWhether you need rapid local debugging on a resource-constrained laptop or lightweight testing in CI environments, Tinydroid cuts out the bloat. 💻\n\n👉 Check out the repo and drop a star: https://github.com/zhinea/tinydroid\n\nWhat is your current go-to workaround for heavy mobile emulators? Let us know in the comments below! 👇\n\n#AndroidDev #MobileDevelopment #SoftwareEngineering #OpenSource #DeveloperTools #TechInnovation",
       "image_file": "2_zhinea_tinydroid.png",
       "photo_id": "122142586467476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122142618189476221",
+      "published_at": "2027-01-02T11:00:57.489338+08:00"
     },
     {
       "rank": 3,
