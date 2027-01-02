@@ -26,8 +26,8 @@
       "caption": "🎮 What if your retro 2D pixel art could look like it was built in a modern engine, without you having to hand-draw a single lighting variation? \n\nMeet Wet Pixels: the ultimate bridge between nostalgic aesthetics and next-gen tech. \n\n🛠️ The Problem: \nBuilding atmospheric 2D games usually means spending hundreds of painful hours manually drawing normal maps, setting up complex shaders, and animating lighting, rain, and puddle reflections frame by frame. \n\n🚀 The Solution:\nWet Pixels is a powerful Python toolkit and AI agent skill designed to automate sprite processing and environmental effects. You can literally use conversational AI commands or CLI tools to manage your asset pipelines.\n\n✨ Key Features:\n• AI Agent Integration: Use natural language commands to find run cycles, adjust pivots, audit frames, and export sprite sheets.\n• Next-Gen Lighting: Real-time 3D lighting pipelines, normal mapping, and atmospheric effects like rain interactions and puddle reflections.\n• Pixel-to-Layer Traceability: Fix a visual error in an animation pose and effortlessly propagate it back to the original artwork.\n• 43+ VFX Styles: Adapt distinct pixel art visual effects ranging from glowing shields to dynamic weather overlays.\n• Perfect for Godot: Seamlessly integrate modern lighting and automated normal maps into your Godot workflow.\n\nStop wasting time on tedious sprite editing and complex shader writing. Scale your game asset pipeline today!\n\n🔗 Check out the repo and drop a star:\nhttps://github.com/DeadInternetStudios/wet-pixels\n\n💬 How are you currently handling lighting and normal maps in your 2D games? Let us know in the comments below!\n\n#GameDev #IndieDev #GodotEngine #PixelArt #AIagents #Python #GameArt #TechArtists",
       "image_file": "3_DeadInternetStudios_wet-pixels.png",
       "photo_id": "122142586509476221",
-      "published_post_id": null,
-      "published_at": null
+      "published_post_id": "1410193715501138_122142648027476221",
+      "published_at": "2027-01-02T15:00:37.477591+08:00"
     },
     {
       "rank": 4,
